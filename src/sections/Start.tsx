@@ -3,7 +3,7 @@ import { useSaga } from '../app/saga-context';
 import { Chips, Header, Panel, Bar } from '../components/ui';
 import { WorkCard } from '../components/WorkCard';
 import { Icon } from '../components/Icon';
-import { t } from '../i18n/es-AR';
+import { t } from '../i18n/en';
 import { compareInUniverse, resolveOrder } from '../core/orders';
 import { setOrder } from '../core/storage';
 
@@ -11,7 +11,7 @@ export function Start({ orderId }: { orderId?: string }) {
   const { data, progress } = useSaga();
   const { saga, orders, works, eras, calendar } = data;
   const [, navigate] = useLocation();
-  const base = `/${saga.id}/empezar`;
+  const base = `/${saga.id}/start`;
   const showLegends = orderId === 'legends';
   const order = showLegends ? null : orders.find((o) => o.id === orderId) ?? orders.find((o) => o.id === progress.order) ?? orders[0];
   const hasLegends = works.some((w) => w.continuity === 'legends');
@@ -22,7 +22,7 @@ export function Start({ orderId }: { orderId?: string }) {
       {hasLegends && (
         <div class="filters">
           <Chips
-            label="Continuidad"
+            label={t.labels.continuity}
             options={[
               { value: 'canon', label: t.start.canon },
               { value: 'legends', label: t.start.legends },
@@ -70,7 +70,7 @@ export function Start({ orderId }: { orderId?: string }) {
             <WorkCard
               work={w}
               index={i + 1}
-              href={`/${saga.id}/obras/${w.id}`}
+              href={`/${saga.id}/works/${w.id}`}
               cal={calendar}
               seen={!!progress.seen[w.id]}
               sagaId={saga.id}
@@ -101,7 +101,7 @@ export function Start({ orderId }: { orderId?: string }) {
                 {list.map((w) => (
                   <WorkCard
                     work={w}
-                    href={`/${saga.id}/obras/${w.id}`}
+                    href={`/${saga.id}/works/${w.id}`}
                     cal={calendar}
                     seen={!!progress.seen[w.id]}
                     sagaId={saga.id}

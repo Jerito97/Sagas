@@ -6,14 +6,14 @@ import { WorkArt } from '../components/WorkArt';
 import { SeenButton } from '../components/SeenButton';
 import { VerdictBadge, workYears } from '../components/WorkCard';
 import { Icon } from '../components/Icon';
-import { t, formatDate } from '../i18n/es-AR';
+import { t, formatDate } from '../i18n/en';
 
 export function WorkDetail({ id }: { id: string }) {
   const { data, progress } = useSaga();
   const { saga, worksById, erasById, calendar } = data;
   const [spoilers, setSpoilers] = useState(false);
   const work = worksById.get(id);
-  const back = `/${saga.id}/obras`;
+  const back = `/${saga.id}/works`;
 
   if (!work) {
     return (
@@ -56,7 +56,7 @@ export function WorkDetail({ id }: { id: string }) {
           </div>
           {era && (
             <div>
-              <dt>Era</dt>
+              <dt>{t.labels.era}</dt>
               <dd>{era.name}</dd>
             </div>
           )}
@@ -69,7 +69,7 @@ export function WorkDetail({ id }: { id: string }) {
           </div>
           {work.creators && (
             <div>
-              <dt>Creación</dt>
+              <dt>{t.labels.creators}</dt>
               <dd>{work.creators.join(', ')}</dd>
             </div>
           )}
@@ -131,7 +131,7 @@ export function WorkDetail({ id }: { id: string }) {
           <ul class="related">
             {related.map((r) => (
               <li>
-                <Link href={`/${saga.id}/obras/${r!.id}`}>
+                <Link href={`/${saga.id}/works/${r!.id}`}>
                   {r!.title} <span class="dim">· {t.typeSingular[r!.type]}</span>
                 </Link>
               </li>

@@ -1,7 +1,7 @@
 import { Link } from 'wouter-preact';
 import { useEffect } from 'preact/hooks';
 import { sagas } from '../core/data';
-import { t } from '../i18n/es-AR';
+import { t } from '../i18n/en';
 import { Icon } from '../components/Icon';
 
 export function SagaPicker() {

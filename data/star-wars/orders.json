@@ -1,38 +1,56 @@
 [
   {
     "id": "chronological",
-    "name": "Orden cronológico",
-    "description": "Todo el Canon en el orden del universo",
+    "name": "Chronological order",
+    "description": "All of Canon in in-universe order",
     "icon": "calendar",
     "kind": "computed",
     "sortBy": "inUniverse",
-    "filter": { "continuity": ["canon"] }
+    "filter": {
+      "continuity": [
+        "canon"
+      ]
+    }
   },
   {
     "id": "release",
-    "name": "Por estreno",
-    "description": "Como se fue lanzando",
+    "name": "Release order",
+    "description": "The way it came out",
     "icon": "clapper",
     "kind": "computed",
     "sortBy": "release",
-    "filter": { "continuity": ["canon"] }
+    "filter": {
+      "continuity": [
+        "canon"
+      ]
+    }
   },
   {
     "id": "essential",
-    "name": "Lo mínimo indispensable",
-    "description": "Lo esencial, sin vueltas",
+    "name": "The bare essentials",
+    "description": "Just the essentials, no detours",
     "icon": "star",
     "kind": "computed",
     "sortBy": "release",
-    "filter": { "continuity": ["canon"], "essentialOnly": true }
+    "filter": {
+      "continuity": [
+        "canon"
+      ],
+      "essentialOnly": true
+    }
   },
   {
     "id": "completist",
-    "name": "Completista",
-    "description": "Todo, incluso lo que está al margen",
+    "name": "Completist",
+    "description": "Everything, side content included",
     "icon": "trophy",
     "kind": "computed",
     "sortBy": "inUniverse",
-    "filter": { "continuity": ["canon"], "includeFringe": true }
+    "filter": {
+      "continuity": [
+        "canon"
+      ],
+      "includeFringe": true
+    }
   }
 ]

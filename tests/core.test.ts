@@ -17,7 +17,7 @@ describe('calendario BBY/ABY', () => {
     expect(bbyAby.range(-22, -19)).toBe('22–19 BBY');
     expect(bbyAby.range(9, 10)).toBe('9–10 ABY');
     expect(bbyAby.range(0, 4)).toBe('0 BBY – 4 ABY');
-    expect(bbyAby.range(-1000, -990)).toBe('1.000–990 BBY');
+    expect(bbyAby.range(-1000, -990)).toBe('1,000–990 BBY');
   });
 });
 

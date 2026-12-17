@@ -31,7 +31,7 @@ export const gregorian: Calendar = {
   range: (s, e) => (s === e ? String(s) : `${s}–${e}`),
 };
 
-const fmt = (n: number) => (n === 0 ? 0 : n).toLocaleString('es-AR', { maximumFractionDigits: 1 });
+const fmt = (n: number) => (n === 0 ? 0 : n).toLocaleString('en-US', { maximumFractionDigits: 1 });
 
 const calendars: Record<Saga['calendar'], Calendar> = {
   'bby-aby': bbyAby,

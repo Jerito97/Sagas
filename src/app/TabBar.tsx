@@ -1,18 +1,18 @@
 import { Link, useLocation } from 'wouter-preact';
 import { Icon } from '../components/Icon';
-import { t } from '../i18n/es-AR';
+import { t } from '../i18n/en';
 
 export function TabBar({ sagaId }: { sagaId: string }) {
   const [loc] = useLocation();
   const base = `/${sagaId}`;
   const tabs = [
     { href: base, icon: 'home', label: t.tabs.home, match: (p: string) => p === base },
-    { href: `${base}/obras`, icon: 'works', label: t.tabs.works, match: (p: string) => p.startsWith(`${base}/obras`) },
-    { href: `${base}/empezar`, icon: 'start', label: t.tabs.start, match: (p: string) => p.startsWith(`${base}/empezar`) },
-    { href: `${base}/progreso`, icon: 'progress', label: t.tabs.progress, match: (p: string) => p.startsWith(`${base}/progreso`) },
+    { href: `${base}/works`, icon: 'works', label: t.tabs.works, match: (p: string) => p.startsWith(`${base}/works`) },
+    { href: `${base}/start`, icon: 'start', label: t.tabs.start, match: (p: string) => p.startsWith(`${base}/start`) },
+    { href: `${base}/progress`, icon: 'progress', label: t.tabs.progress, match: (p: string) => p.startsWith(`${base}/progress`) },
   ];
   return (
-    <nav class="tabbar" aria-label="Secciones">
+    <nav class="tabbar" aria-label={t.labels.sections}>
       {tabs.map((tab) => {
         const active = tab.match(loc);
         return (

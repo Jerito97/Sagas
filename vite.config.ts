@@ -13,8 +13,8 @@ export default defineConfig({
       manifest: {
         name: 'Sagas',
         short_name: 'Sagas',
-        description: 'Guía personal de mis sagas favoritas',
-        lang: 'es-AR',
+        description: 'A personal guide to my favorite sagas',
+        lang: 'en',
         start_url: './',
         scope: './',
         display: 'standalone',

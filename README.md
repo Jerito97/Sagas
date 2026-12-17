@@ -2,7 +2,7 @@
 
 Guía personal (PWA, instalable en iPhone) de mis sagas favoritas. Arranca con **Star Wars**; Harry Potter y El Señor de los Anillos se suman reusando todo.
 
-- Sin cuentas ni backend: el progreso se guarda en el dispositivo (localStorage) y se puede exportar/importar desde **Progreso**.
+- Sin cuentas ni backend: el progreso se guarda en el dispositivo (localStorage) y se puede exportar/importar desde **Progress**.
 - Funciona offline una vez abierta.
 - Todo el arte es propio (CSS/SVG). Sin logos, pósters ni tipografías oficiales.
 
@@ -36,7 +36,7 @@ src/
   components/ piezas de UI reusables
   sections/   pantallas (Inicio, Obras, Ficha, Por dónde empezar, Progreso)
   sagas/      tema (variables CSS) y arte SVG de cada saga
-  i18n/       todos los textos de la interfaz (es-AR)
+  i18n/       todos los textos de la interfaz (en)
 scripts/validate.ts
 ```
 
@@ -53,18 +53,18 @@ scripts/validate.ts
 - **`id`**: slug en minúsculas con guiones (`a-new-hope`, `luke-skywalker`). **Único en toda la saga**, no solo en su archivo, así cualquier referencia es solo el id.
 - **Años en el universo**: siempre número. En Star Wars, **negativo = BBY**, **positivo = ABY**, y `0` es el año de la batalla de Yavin (se muestra "0 BBY"). Se aceptan decimales (`6.5`).
 - **Fechas reales**: `"AAAA-MM-DD"`. Si no sabés el día, `"AAAA-MM"` o `"AAAA"`. Convención: estreno original en EE.UU. (cine o Disney+).
-- **Títulos y nombres**: en inglés original. Resúmenes y notas: en español, escritos de cero.
+- **Idioma**: toda la app está en inglés: títulos y nombres originales, y resúmenes, notas y descripciones escritos de cero en inglés.
 - **Valores fijos** (`type`, `continuity`, `verdict`…): en inglés, tal cual la tabla. La app los traduce.
 
 ### Campos opcionales que tiene cualquier entidad
 
 | Campo | Para qué |
 |---|---|
-| `needsReview` | `true` si el dato es dudoso. Se ve un ⚠ en la app y el validador lo lista. |
-| `reviewNote` | Por qué está en duda, o cualquier aclaración (se muestra en la ficha). |
+| `needsReview` | `true` si el dato es dudoso. Se ve un ⚠ ("Needs review") en la app y el validador lo lista. |
+| `reviewNote` | Por qué está en duda, o cualquier aclaración (se muestra en la ficha, en inglés). |
 | `authorNote` | **Tu** recomendación: `{ "verdict": "...", "text": "..." }` (uno de los dos o ambos). |
 
-`verdict` puede ser `essential` (Esencial), `recommended` (Recomendado), `optional` (Opcional) o `skippable` (Salteable). Se muestra como badge en la tarjeta; `text` aparece como "Nota del autor" en la ficha.
+`verdict` puede ser `essential`, `recommended`, `optional` o `skippable` (se ven como Essential, Recommended, Optional, Skippable). Se muestra como badge en la tarjeta; `text` aparece como "Author’s note" en la ficha.
 
 ## `works.json`: obras
 
@@ -86,10 +86,10 @@ scripts/validate.ts
     { "n": 2, "releaseDate": "2025-04-22", "inUniverseStart": -4, "inUniverseEnd": -1, "title": "…", "needsReview": true }
   ],
   "creators": ["…"],                // opcional
-  "summary": "Sin spoilers…",       // obligatorio
-  "spoilerSummary": "…",            // opcional: se ve detrás de "Mostrar spoilers"
+  "summary": "Spoiler-free…",       // obligatorio
+  "spoilerSummary": "…",            // opcional: se ve detrás de "Show spoilers"
   "essential": true,                // obligatorio: alimenta "Lo mínimo indispensable"
-  "fringe": true,                   // opcional: obra al margen (infantil, cortos, no canon). Solo entra en "Completista".
+  "fringe": true,                   // opcional: obra al margen (infantil, cortos, no canon). Solo entra en "Completist".
   "entryPoint": true,               // opcional (Legends): buen punto para arrancar esa era
   "related": ["rogue-one"],         // opcional: ids de otras entradas
   "needsReview": false, "reviewNote": "…", "authorNote": { "verdict": "essential", "text": "…" }
@@ -105,22 +105,22 @@ scripts/validate.ts
 
 Las obras de Legends tienen que usar eras de Legends (prefijo `legends-`), y las de Canon, eras de Canon.
 
-## `orders.json`: órdenes de "Por dónde empezar"
+## `orders.json`: órdenes de "Where to start"
 
 Hay dos tipos:
 
 ```jsonc
 // Calculado: se arma solo a partir de works.json
-{ "id": "chronological", "name": "Orden cronológico", "description": "…", "icon": "calendar",
+{ "id": "chronological", "name": "Chronological order", "description": "…", "icon": "calendar",
   "kind": "computed", "sortBy": "inUniverse",          // inUniverse | release
   "filter": { "continuity": ["canon"], "types": ["film"], "essentialOnly": false, "includeFringe": false } }
 
 // Curado: lista a mano, en el orden que quieras
-{ "id": "mi-maraton", "name": "Mi maratón", "icon": "star",
+{ "id": "my-marathon", "name": "My marathon", "icon": "star",
   "kind": "curated", "items": ["a-new-hope", "the-empire-strikes-back", "andor"] }
 ```
 
-`icon` puede ser `calendar`, `clapper`, `star`, `trophy` o `book`. Hoy "Lo mínimo indispensable" sale de las obras con `essential: true`; si preferís armarlo vos a mano, cambialo a `curated`.
+`icon` puede ser `calendar`, `clapper`, `star`, `trophy` o `book`. Hoy "The bare essentials" sale de las obras con `essential: true`; si preferís armarlo vos a mano, cambialo a `curated`.
 
 ## `sagas.json`: registro de sagas
 

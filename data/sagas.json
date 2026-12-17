@@ -2,7 +2,7 @@
   {
     "id": "star-wars",
     "name": "Star Wars",
-    "tagline": "Explorá · Seguí · Descubrí",
+    "tagline": "Explore · Follow · Discover",
     "enabled": true,
     "calendar": "bby-aby",
     "workTypes": ["film", "series", "animated", "book", "comic", "game"]

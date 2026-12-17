@@ -2,7 +2,7 @@ import { useMemo } from 'preact/hooks';
 import { useSaga } from '../app/saga-context';
 import { Chips, Header, Select } from '../components/ui';
 import { WorkCard } from '../components/WorkCard';
-import { t } from '../i18n/es-AR';
+import { t } from '../i18n/en';
 import { compareInUniverse } from '../core/orders';
 import type { Continuity, WorkType } from '../core/schema';
 import { useSessionState } from '../core/session-state';
@@ -46,10 +46,10 @@ export function Works() {
     <main class="page">
       <Header title={t.works.title} back={`/${saga.id}`} />
       <div class="filters">
-        <Chips label="Tipo" options={typeOptions} value={type} onChange={setType} />
+        <Chips label={t.labels.type} options={typeOptions} value={type} onChange={setType} />
         <div class="filter-row">
-          <Select label="Continuidad" options={contOptions} value={cont} onChange={setCont} />
-          <Select label="Era" options={eraOptions} value={eraValue} onChange={setEra} />
+          <Select label={t.labels.continuity} options={contOptions} value={cont} onChange={setCont} />
+          <Select label={t.labels.era} options={eraOptions} value={eraValue} onChange={setEra} />
         </div>
         <p class="count mono">{t.works.count(list.length)}</p>
       </div>
@@ -57,7 +57,7 @@ export function Works() {
         {list.map((w) => (
           <WorkCard
             work={w}
-            href={`/${saga.id}/obras/${w.id}`}
+            href={`/${saga.id}/works/${w.id}`}
             cal={calendar}
             seen={!!progress.seen[w.id]}
             sagaId={saga.id}

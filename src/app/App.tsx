@@ -12,7 +12,7 @@ import { WorkDetail } from '../sections/WorkDetail';
 import { Start } from '../sections/Start';
 import { Tracker } from '../sections/Tracker';
 import { sagas } from '../core/data';
-import { t } from '../i18n/es-AR';
+import { t } from '../i18n/en';
 
 function SagaShell({ children }: { children: ComponentChildren }) {
   const { saga } = useParams<{ saga: string }>();
@@ -44,26 +44,26 @@ export function App() {
             <Home />
           </SagaShell>
         </Route>
-        <Route path="/:saga/obras">
+        <Route path="/:saga/works">
           <SagaShell>
             <Works />
           </SagaShell>
         </Route>
-        <Route path="/:saga/obras/:id">
+        <Route path="/:saga/works/:id">
           {(p: { id: string }) => (
             <SagaShell>
               <WorkDetail id={p.id} />
             </SagaShell>
           )}
         </Route>
-        <Route path="/:saga/empezar/:order?">
+        <Route path="/:saga/start/:order?">
           {(p: { order?: string }) => (
             <SagaShell>
               <Start orderId={p.order} />
             </SagaShell>
           )}
         </Route>
-        <Route path="/:saga/progreso">
+        <Route path="/:saga/progress">
           <SagaShell>
             <Tracker />
           </SagaShell>

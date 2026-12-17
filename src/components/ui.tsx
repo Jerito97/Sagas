@@ -1,7 +1,7 @@
 import type { ComponentChildren } from 'preact';
 import { Link, useLocation } from 'wouter-preact';
 import { Icon } from './Icon';
-import { t } from '../i18n/es-AR';
+import { t } from '../i18n/en';
 
 export function Header({ title, back, right }: { title: string; back?: string; right?: ComponentChildren }) {
   const [, navigate] = useLocation();

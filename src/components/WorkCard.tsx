@@ -1,7 +1,7 @@
 import { Link } from 'wouter-preact';
 import type { Work } from '../core/schema';
 import type { Calendar } from '../core/calendar';
-import { t, formatDate } from '../i18n/es-AR';
+import { t, formatDate } from '../i18n/en';
 import { WorkArt } from './WorkArt';
 import { Badge } from './ui';
 import { Icon } from './Icon';

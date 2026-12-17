@@ -2,7 +2,7 @@ import { Link } from 'wouter-preact';
 import { useSaga } from '../app/saga-context';
 import { Panel, ProgressRing, RowLink } from '../components/ui';
 import { Icon } from '../components/Icon';
-import { t } from '../i18n/es-AR';
+import { t } from '../i18n/en';
 import { mainStat, pct } from '../core/stats';
 import { nextUp, resolveOrder } from '../core/orders';
 import { sagaHeroes } from '../sagas';
@@ -32,13 +32,13 @@ export function Home() {
         </div>
         <div class="rows">
           {orders.map((o) => (
-            <RowLink href={`${base}/empezar/${o.id}`} icon={o.icon ?? 'star'} title={o.name} subtitle={o.description} />
+            <RowLink href={`${base}/start/${o.id}`} icon={o.icon ?? 'star'} title={o.name} subtitle={o.description} />
           ))}
         </div>
       </Panel>
 
       <div class="home-grid">
-        <Link href={`${base}/progreso`} class="panel progress-panel">
+        <Link href={`${base}/progress`} class="panel progress-panel">
           <h2 class="panel-title">{t.home.yourProgress}</h2>
           <div class="progress-body">
             <ProgressRing value={pct(stat)} />
@@ -52,7 +52,7 @@ export function Home() {
         </Link>
 
         <Link
-          href={next ? `${base}/obras/${next.id}` : order ? `${base}/empezar/${order.id}` : `${base}/empezar`}
+          href={next ? `${base}/works/${next.id}` : order ? `${base}/start/${order.id}` : `${base}/start`}
           class="panel next-panel"
         >
           <h2 class="panel-title amber">{t.home.whatsNext}</h2>

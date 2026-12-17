@@ -2,7 +2,7 @@ import { useState } from 'preact/hooks';
 import { useSaga } from '../app/saga-context';
 import { Bar, Header, Panel, ProgressRing } from '../components/ui';
 import { Icon } from '../components/Icon';
-import { t } from '../i18n/es-AR';
+import { t } from '../i18n/en';
 import { mainStat, pct, statsByContinuity, statsByType } from '../core/stats';
 import { exportAll, importAll, resetProgress } from '../core/storage';
 
@@ -18,7 +18,7 @@ export function Tracker() {
     const blob = new Blob([exportAll()], { type: 'application/json' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = `sagas-progreso-${new Date().toISOString().slice(0, 10)}.json`;
+    a.download = `sagas-progress-${new Date().toISOString().slice(0, 10)}.json`;
     a.click();
     URL.revokeObjectURL(a.href);
   }

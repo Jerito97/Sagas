@@ -1,6 +1,6 @@
 import type { Work } from '../core/schema';
 import { toggleSeen } from '../core/storage';
-import { t } from '../i18n/es-AR';
+import { t } from '../i18n/en';
 import { Icon } from './Icon';
 
 function labels(work: Work) {
