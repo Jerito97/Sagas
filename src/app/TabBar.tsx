@@ -8,8 +8,9 @@ export function TabBar({ sagaId }: { sagaId: string }) {
   const tabs = [
     { href: base, icon: 'home', label: t.tabs.home, match: (p: string) => p === base },
     { href: `${base}/works`, icon: 'works', label: t.tabs.works, match: (p: string) => p.startsWith(`${base}/works`) },
+    { href: `${base}/characters`, icon: 'users', label: t.tabs.characters, match: (p: string) => p.startsWith(`${base}/characters`) },
+    { href: `${base}/trees`, icon: 'tree', label: t.tabs.trees, match: (p: string) => p.startsWith(`${base}/trees`) },
     { href: `${base}/start`, icon: 'start', label: t.tabs.start, match: (p: string) => p.startsWith(`${base}/start`) },
-    { href: `${base}/progress`, icon: 'progress', label: t.tabs.progress, match: (p: string) => p.startsWith(`${base}/progress`) },
   ];
   return (
     <nav class="tabbar" aria-label={t.labels.sections}>

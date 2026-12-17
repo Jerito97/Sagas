@@ -6,11 +6,12 @@ import { WorkArt } from '../components/WorkArt';
 import { SeenButton } from '../components/SeenButton';
 import { VerdictBadge, workYears } from '../components/WorkCard';
 import { Icon } from '../components/Icon';
+import { CharacterRow } from '../components/CharacterRow';
 import { t, formatDate } from '../i18n/en';
 
 export function WorkDetail({ id }: { id: string }) {
   const { data, progress } = useSaga();
-  const { saga, worksById, erasById, calendar } = data;
+  const { saga, worksById, erasById, calendar, charactersByWork } = data;
   const [spoilers, setSpoilers] = useState(false);
   const work = worksById.get(id);
   const back = `/${saga.id}/works`;
@@ -123,6 +124,20 @@ export function WorkDetail({ id }: { id: string }) {
             </p>
           )}
           {work.reviewNote && <p class="dim">{work.reviewNote}</p>}
+        </Panel>
+      )}
+
+      {(charactersByWork.get(work.id)?.length ?? 0) > 0 && (
+        <Panel title={t.characters.inWork}>
+          <div class="list compact">
+            {charactersByWork
+              .get(work.id)!
+              .slice()
+              .sort((a, b) => a.name.localeCompare(b.name))
+              .map((c) => (
+                <CharacterRow character={c} href={`/${saga.id}/characters/${c.id}`} />
+              ))}
+          </div>
         </Panel>
       )}
 

@@ -29,7 +29,10 @@ data/
   star-wars/
     works.json             obras
     eras.json              eras (Canon y Legends)
-    orders.json            órdenes de "Por dónde empezar"
+    orders.json            órdenes de "Where to start"
+    characters.json        personajes
+    relations.json         familia y maestro/aprendiz
+    trees.json             árboles a dibujar
 src/
   app/        shell, ruteo (hash), contexto de saga, tab bar
   core/       esquemas (Zod), calendario, carga de datos, órdenes, progreso
@@ -131,6 +134,58 @@ Hay dos tipos:
 
 `calendar` define cómo se muestran los años: `bby-aby` (Star Wars), `gregorian` (Harry Potter) y `ages` (Edades de la Tierra Media, a definir). `workTypes` define qué tipos se aceptan y el orden de los filtros.
 
+## `characters.json`: personajes
+
+```jsonc
+{
+  "id": "anakin-skywalker",                 // obligatorio
+  "name": "Anakin Skywalker",               // obligatorio
+  "aliases": ["Ani"],                       // opcional: siempre visibles
+  "spoilerAliases": ["Darth Vader"],        // opcional: solo con "Spoilers on"
+  "species": "Human",
+  "homeworld": "Tatooine",                  // texto libre por ahora (en la fase 5 pasa a id de planets.json)
+  "affiliations": ["Jedi Order"],           // texto libre por ahora (en la fase 5 pasan a ids de factions.json)
+  "role": "Jedi Knight",
+  "forceSensitive": true,                   // opcional: anillo en el avatar y filtro "Force users"
+  "born": -41, "died": 4,                   // opcionales, mismo formato de años que las obras
+  "continuity": "canon",                    // canon | legends | non-canon | both
+  "summary": "Spoiler-free…",               // obligatorio
+  "spoilerSummary": "…",                    // opcional: solo con "Spoilers on"
+  "appearsIn": ["the-phantom-menace"],      // obligatorio (puede ser []): ids de works.json
+  "needsReview": false, "reviewNote": "…", "authorNote": { "text": "…" }
+}
+```
+
+"Appears in" de cada obra (la lista de personajes en su ficha) se arma sola a partir de `appearsIn`.
+
+## `relations.json`: familia y maestros
+
+Cada entrada es una relación entre dos personajes (no llevan `id`):
+
+```jsonc
+{ "from": "anakin-skywalker", "to": "luke-skywalker", "type": "parent", "spoiler": true }
+{ "from": "owen-lars", "to": "luke-skywalker", "type": "parent", "adoptive": true, "note": "Raised him on Tatooine as his uncle." }
+{ "from": "han-solo", "to": "leia-organa", "type": "partner" }
+{ "from": "obi-wan-kenobi", "to": "anakin-skywalker", "type": "master" }
+```
+
+- `type`: `parent` (from es padre o madre de to), `partner` (pareja: da igual el orden) o `master` (from entrenó a to).
+- Hermanos se deducen (comparten un padre); no hace falta cargarlos.
+- `adoptive: true`: crianza o adopción; se dibuja con línea punteada.
+- `spoiler: true`: la relación es una revelación de la trama. Se oculta hasta que el usuario activa "Spoilers on" (el árbol avisa cuántas conexiones hay ocultas).
+- El validador rechaza duplicados, personajes inexistentes y ciclos (alguien que sea su propio ancestro o maestro).
+
+## `trees.json`: árboles
+
+```json
+{ "id": "skywalker-family", "name": "Skywalker · Solo · Organa", "kind": "family",
+  "description": "…", "members": ["shmi-skywalker", "anakin-skywalker", "…"] }
+```
+
+- `kind`: `family` (usa `parent` y `partner`) o `lineage` (usa `master`).
+- `members`: quiénes entran. El dibujo (generaciones, parejas, posiciones) se calcula solo: para sumar a alguien al árbol, agregalo a `members` y cargá sus relaciones.
+- Ojo con los ids: son únicos en toda la saga, así que un árbol no puede llamarse igual que un personaje (por eso `palpatine-family`), ni una obra igual que un personaje (por eso la serie es `obi-wan-kenobi-series`).
+
 ## Sumar una saga nueva
 
 1. Entrada en `data/sagas.json` (con `enabled: false` mientras se arma).
@@ -139,4 +194,4 @@ Hay dos tipos:
 4. `src/sagas/<id>/Hero.tsx` (arte de cabecera), registrado en `src/sagas/index.ts`.
 5. Si hace falta, un calendario nuevo en `src/core/calendar`.
 
-Próximos archivos (fases siguientes): `characters.json`, `relations.json`, `trees.json`, `timeline.json`, `factions.json`, `planets.json`, `ships.json`, `glossary.json`, `quiz.json`. Su esquema se documenta acá cuando entren.
+Próximos archivos (fases siguientes): `timeline.json`, `factions.json`, `planets.json`, `ships.json`, `glossary.json`, `quiz.json`. Su esquema se documenta acá cuando entren.

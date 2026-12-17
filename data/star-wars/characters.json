@@ -1,0 +1,707 @@
+[
+  {
+    "id": "shmi-skywalker",
+    "name": "Shmi Skywalker",
+    "species": "Human",
+    "homeworld": "Tatooine",
+    "role": "Moisture farmer",
+    "born": -72,
+    "died": -22,
+    "continuity": "canon",
+    "summary": "Anakin's mother. An enslaved woman on Tatooine who raised her son alone and with great courage.",
+    "appearsIn": [
+      "the-phantom-menace",
+      "attack-of-the-clones"
+    ]
+  },
+  {
+    "id": "cliegg-lars",
+    "name": "Cliegg Lars",
+    "species": "Human",
+    "homeworld": "Tatooine",
+    "role": "Moisture farmer",
+    "continuity": "canon",
+    "summary": "Moisture farmer on Tatooine who freed Shmi Skywalker and married her.",
+    "appearsIn": [
+      "attack-of-the-clones"
+    ]
+  },
+  {
+    "id": "owen-lars",
+    "name": "Owen Lars",
+    "species": "Human",
+    "homeworld": "Tatooine",
+    "role": "Moisture farmer",
+    "died": 0,
+    "continuity": "canon",
+    "summary": "Cliegg's son and Anakin's stepbrother. A hardworking moisture farmer who raises his nephew Luke on Tatooine.",
+    "appearsIn": [
+      "attack-of-the-clones",
+      "revenge-of-the-sith",
+      "obi-wan-kenobi-series",
+      "a-new-hope"
+    ]
+  },
+  {
+    "id": "beru-whitesun-lars",
+    "name": "Beru Whitesun Lars",
+    "species": "Human",
+    "homeworld": "Tatooine",
+    "role": "Moisture farmer",
+    "died": 0,
+    "continuity": "canon",
+    "summary": "Owen's wife. Warm and protective, she raises Luke as if he were her own son.",
+    "appearsIn": [
+      "attack-of-the-clones",
+      "revenge-of-the-sith",
+      "obi-wan-kenobi-series",
+      "a-new-hope"
+    ]
+  },
+  {
+    "id": "anakin-skywalker",
+    "name": "Anakin Skywalker",
+    "spoilerAliases": [
+      "Darth Vader"
+    ],
+    "species": "Human",
+    "homeworld": "Tatooine",
+    "affiliations": [
+      "Jedi Order",
+      "Galactic Republic"
+    ],
+    "role": "Jedi Knight",
+    "forceSensitive": true,
+    "born": -41,
+    "died": 4,
+    "continuity": "canon",
+    "summary": "A boy from Tatooine with an extraordinary connection to the Force, taken in by the Jedi Order. A gifted pilot and warrior, torn between his attachments and the Jedi Code.",
+    "appearsIn": [
+      "the-phantom-menace",
+      "attack-of-the-clones",
+      "the-clone-wars-film",
+      "the-clone-wars",
+      "tales-of-the-jedi",
+      "revenge-of-the-sith",
+      "obi-wan-kenobi-series",
+      "rogue-one",
+      "rebels",
+      "a-new-hope",
+      "the-empire-strikes-back",
+      "return-of-the-jedi",
+      "ahsoka",
+      "the-rise-of-skywalker"
+    ]
+  },
+  {
+    "id": "padme-amidala",
+    "name": "Padmé Amidala",
+    "species": "Human",
+    "homeworld": "Naboo",
+    "affiliations": [
+      "Galactic Republic"
+    ],
+    "role": "Queen, then Senator of Naboo",
+    "born": -46,
+    "died": -19,
+    "continuity": "canon",
+    "summary": "Elected queen of Naboo as a teenager and later its senator. A tireless defender of democracy and diplomacy during the Republic's last years.",
+    "appearsIn": [
+      "the-phantom-menace",
+      "attack-of-the-clones",
+      "the-clone-wars",
+      "revenge-of-the-sith"
+    ]
+  },
+  {
+    "id": "luke-skywalker",
+    "name": "Luke Skywalker",
+    "species": "Human",
+    "homeworld": "Tatooine",
+    "affiliations": [
+      "Rebel Alliance",
+      "Jedi Order"
+    ],
+    "role": "Jedi Master",
+    "forceSensitive": true,
+    "born": -19,
+    "died": 34,
+    "continuity": "canon",
+    "summary": "A farm boy from Tatooine who dreams of leaving his planet and ends up at the center of the galaxy's fate. Pilot, rebel and Jedi.",
+    "appearsIn": [
+      "revenge-of-the-sith",
+      "a-new-hope",
+      "the-empire-strikes-back",
+      "return-of-the-jedi",
+      "the-mandalorian",
+      "the-book-of-boba-fett",
+      "the-force-awakens",
+      "the-last-jedi",
+      "the-rise-of-skywalker"
+    ]
+  },
+  {
+    "id": "leia-organa",
+    "name": "Leia Organa",
+    "species": "Human",
+    "homeworld": "Alderaan",
+    "affiliations": [
+      "Rebel Alliance",
+      "New Republic",
+      "Resistance"
+    ],
+    "role": "Princess, senator and general",
+    "forceSensitive": true,
+    "born": -19,
+    "died": 35,
+    "continuity": "canon",
+    "summary": "Princess of Alderaan, senator and one of the Rebellion's key leaders. Sharp, brave and impossible to intimidate.",
+    "appearsIn": [
+      "revenge-of-the-sith",
+      "obi-wan-kenobi-series",
+      "rogue-one",
+      "a-new-hope",
+      "the-empire-strikes-back",
+      "return-of-the-jedi",
+      "the-force-awakens",
+      "the-last-jedi",
+      "the-rise-of-skywalker"
+    ]
+  },
+  {
+    "id": "bail-organa",
+    "name": "Bail Organa",
+    "species": "Human",
+    "homeworld": "Alderaan",
+    "affiliations": [
+      "Galactic Republic",
+      "Rebel Alliance"
+    ],
+    "role": "Senator of Alderaan",
+    "died": 0,
+    "continuity": "canon",
+    "summary": "Senator of Alderaan and one of the Republic's most principled voices. Secretly helps lay the foundations of the Rebellion.",
+    "appearsIn": [
+      "attack-of-the-clones",
+      "the-clone-wars",
+      "revenge-of-the-sith",
+      "obi-wan-kenobi-series",
+      "rebels",
+      "rogue-one"
+    ]
+  },
+  {
+    "id": "breha-organa",
+    "name": "Breha Organa",
+    "species": "Human",
+    "homeworld": "Alderaan",
+    "role": "Queen of Alderaan",
+    "died": 0,
+    "continuity": "canon",
+    "summary": "Queen of Alderaan and Bail's wife. Raises Leia alongside him.",
+    "appearsIn": [
+      "revenge-of-the-sith",
+      "obi-wan-kenobi-series"
+    ]
+  },
+  {
+    "id": "han-solo",
+    "name": "Han Solo",
+    "species": "Human",
+    "homeworld": "Corellia",
+    "affiliations": [
+      "Rebel Alliance"
+    ],
+    "role": "Smuggler, then general",
+    "born": -32,
+    "died": 34,
+    "continuity": "canon",
+    "summary": "A Corellian smuggler and ace pilot of the Millennium Falcon, inseparable from his copilot Chewbacca. Cynical on the surface, loyal underneath.",
+    "appearsIn": [
+      "solo",
+      "a-new-hope",
+      "the-empire-strikes-back",
+      "return-of-the-jedi",
+      "the-force-awakens",
+      "the-rise-of-skywalker"
+    ]
+  },
+  {
+    "id": "kylo-ren",
+    "name": "Kylo Ren",
+    "spoilerAliases": [
+      "Ben Solo"
+    ],
+    "species": "Human",
+    "affiliations": [
+      "First Order",
+      "Knights of Ren"
+    ],
+    "role": "Commander of the First Order",
+    "forceSensitive": true,
+    "born": 5,
+    "died": 35,
+    "continuity": "canon",
+    "summary": "A masked warrior of the dark side who commands the First Order's forces, with a temper as unstable as his crackling lightsaber.",
+    "appearsIn": [
+      "the-force-awakens",
+      "the-last-jedi",
+      "the-rise-of-skywalker"
+    ],
+    "spoilerSummary": "Born Ben Solo, son of Han Solo and Leia Organa, he trained as a Jedi under his uncle Luke before turning to the dark side."
+  },
+  {
+    "id": "palpatine",
+    "name": "Sheev Palpatine",
+    "aliases": [
+      "The Emperor"
+    ],
+    "spoilerAliases": [
+      "Darth Sidious"
+    ],
+    "species": "Human",
+    "homeworld": "Naboo",
+    "affiliations": [
+      "Galactic Republic",
+      "Galactic Empire"
+    ],
+    "role": "Chancellor, then Emperor",
+    "forceSensitive": true,
+    "born": -84,
+    "died": 35,
+    "continuity": "canon",
+    "summary": "Senator of Naboo who rises to Supreme Chancellor during the Republic's crisis. A patient, ambitious politician.",
+    "appearsIn": [
+      "the-phantom-menace",
+      "attack-of-the-clones",
+      "the-clone-wars-film",
+      "the-clone-wars",
+      "revenge-of-the-sith",
+      "the-bad-batch",
+      "the-empire-strikes-back",
+      "return-of-the-jedi",
+      "the-rise-of-skywalker"
+    ]
+  },
+  {
+    "id": "dathan",
+    "name": "Dathan",
+    "species": "Human",
+    "continuity": "canon",
+    "summary": "Rey's father, who hid with his family on Jakku.",
+    "appearsIn": [
+      "the-rise-of-skywalker"
+    ],
+    "needsReview": true,
+    "reviewNote": "Name comes from the film's tie-in material; not said on screen."
+  },
+  {
+    "id": "miramir",
+    "name": "Miramir",
+    "species": "Human",
+    "continuity": "canon",
+    "summary": "Rey's mother, who hid with her family on Jakku.",
+    "appearsIn": [
+      "the-rise-of-skywalker"
+    ],
+    "needsReview": true,
+    "reviewNote": "Name comes from tie-in material; not said on screen."
+  },
+  {
+    "id": "rey",
+    "name": "Rey",
+    "species": "Human",
+    "homeworld": "Jakku",
+    "affiliations": [
+      "Resistance"
+    ],
+    "role": "Scavenger, then Jedi",
+    "forceSensitive": true,
+    "born": 15,
+    "continuity": "canon",
+    "summary": "A scavenger on Jakku waiting for a family that never returns, until she gets caught up in the war against the First Order. Strong in the Force.",
+    "appearsIn": [
+      "the-force-awakens",
+      "the-last-jedi",
+      "the-rise-of-skywalker"
+    ]
+  },
+  {
+    "id": "yoda",
+    "name": "Yoda",
+    "species": "Unknown",
+    "affiliations": [
+      "Jedi Order"
+    ],
+    "role": "Jedi Grand Master",
+    "forceSensitive": true,
+    "born": -896,
+    "died": 4,
+    "continuity": "canon",
+    "summary": "Grand Master of the Jedi Order for centuries: small, ancient and enormously wise. Has trained generations of Jedi.",
+    "appearsIn": [
+      "the-phantom-menace",
+      "attack-of-the-clones",
+      "the-clone-wars-film",
+      "the-clone-wars",
+      "tales-of-the-jedi",
+      "revenge-of-the-sith",
+      "the-empire-strikes-back",
+      "return-of-the-jedi",
+      "the-last-jedi"
+    ]
+  },
+  {
+    "id": "dooku",
+    "name": "Dooku",
+    "aliases": [
+      "Count Dooku"
+    ],
+    "spoilerAliases": [
+      "Darth Tyranus"
+    ],
+    "species": "Human",
+    "homeworld": "Serenno",
+    "affiliations": [
+      "Jedi Order",
+      "Separatists"
+    ],
+    "role": "Count of Serenno",
+    "forceSensitive": true,
+    "born": -102,
+    "died": -19,
+    "continuity": "canon",
+    "summary": "A noble from Serenno and a respected Jedi Master who grows disillusioned with the Order and the Republic.",
+    "appearsIn": [
+      "attack-of-the-clones",
+      "the-clone-wars-film",
+      "the-clone-wars",
+      "tales-of-the-jedi",
+      "revenge-of-the-sith"
+    ]
+  },
+  {
+    "id": "qui-gon-jinn",
+    "name": "Qui-Gon Jinn",
+    "species": "Human",
+    "affiliations": [
+      "Jedi Order"
+    ],
+    "role": "Jedi Master",
+    "forceSensitive": true,
+    "born": -80,
+    "died": -32,
+    "continuity": "canon",
+    "summary": "A Jedi Master who follows the will of the Force even when it means defying the Council.",
+    "appearsIn": [
+      "the-phantom-menace",
+      "the-clone-wars",
+      "tales-of-the-jedi",
+      "obi-wan-kenobi-series"
+    ]
+  },
+  {
+    "id": "obi-wan-kenobi",
+    "name": "Obi-Wan Kenobi",
+    "aliases": [
+      "Ben Kenobi"
+    ],
+    "species": "Human",
+    "homeworld": "Stewjon",
+    "affiliations": [
+      "Jedi Order",
+      "Galactic Republic"
+    ],
+    "role": "Jedi Master",
+    "forceSensitive": true,
+    "born": -57,
+    "died": 0,
+    "continuity": "canon",
+    "summary": "A Jedi of great serenity and dry wit. Apprentice, then master, and one of the most important figures of the Clone Wars.",
+    "appearsIn": [
+      "the-phantom-menace",
+      "attack-of-the-clones",
+      "the-clone-wars-film",
+      "the-clone-wars",
+      "tales-of-the-jedi",
+      "revenge-of-the-sith",
+      "obi-wan-kenobi-series",
+      "rebels",
+      "a-new-hope",
+      "the-empire-strikes-back",
+      "return-of-the-jedi"
+    ]
+  },
+  {
+    "id": "ahsoka-tano",
+    "name": "Ahsoka Tano",
+    "species": "Togruta",
+    "homeworld": "Shili",
+    "affiliations": [
+      "Jedi Order",
+      "Rebel Alliance"
+    ],
+    "role": "Jedi Padawan, then Fulcrum",
+    "forceSensitive": true,
+    "born": -36,
+    "continuity": "canon",
+    "summary": "A Togruta assigned as Anakin Skywalker's Padawan during the Clone Wars. Brave and independent, she grows into a hero in her own right.",
+    "appearsIn": [
+      "the-clone-wars-film",
+      "the-clone-wars",
+      "tales-of-the-jedi",
+      "rebels",
+      "the-mandalorian",
+      "the-book-of-boba-fett",
+      "ahsoka",
+      "the-rise-of-skywalker"
+    ]
+  },
+  {
+    "id": "mace-windu",
+    "name": "Mace Windu",
+    "species": "Human",
+    "homeworld": "Haruun Kal",
+    "affiliations": [
+      "Jedi Order"
+    ],
+    "role": "Jedi Master",
+    "forceSensitive": true,
+    "born": -72,
+    "died": -19,
+    "continuity": "canon",
+    "summary": "A senior member of the Jedi Council and one of the Order's finest warriors. Strict and direct.",
+    "appearsIn": [
+      "the-phantom-menace",
+      "attack-of-the-clones",
+      "the-clone-wars",
+      "revenge-of-the-sith"
+    ]
+  },
+  {
+    "id": "depa-billaba",
+    "name": "Depa Billaba",
+    "species": "Human",
+    "homeworld": "Chalacta",
+    "affiliations": [
+      "Jedi Order"
+    ],
+    "role": "Jedi Master",
+    "forceSensitive": true,
+    "died": -19,
+    "continuity": "canon",
+    "summary": "A Jedi Master and member of the Council during the Clone Wars, master of Caleb Dume.",
+    "appearsIn": [
+      "the-phantom-menace",
+      "the-bad-batch"
+    ]
+  },
+  {
+    "id": "kanan-jarrus",
+    "name": "Kanan Jarrus",
+    "aliases": [
+      "Caleb Dume"
+    ],
+    "species": "Human",
+    "affiliations": [
+      "Jedi Order",
+      "Rebel Alliance"
+    ],
+    "role": "Jedi Knight",
+    "forceSensitive": true,
+    "died": -1,
+    "continuity": "canon",
+    "summary": "A Jedi Padawan who survived the fall of the Order by hiding his identity. Leads the crew of the Ghost.",
+    "appearsIn": [
+      "rebels",
+      "the-bad-batch"
+    ]
+  },
+  {
+    "id": "ezra-bridger",
+    "name": "Ezra Bridger",
+    "species": "Human",
+    "homeworld": "Lothal",
+    "affiliations": [
+      "Rebel Alliance"
+    ],
+    "role": "Jedi",
+    "forceSensitive": true,
+    "born": -19,
+    "continuity": "canon",
+    "summary": "A street kid from Lothal with a natural talent for the Force who finds a family among rebels.",
+    "appearsIn": [
+      "rebels",
+      "ahsoka"
+    ]
+  },
+  {
+    "id": "sabine-wren",
+    "name": "Sabine Wren",
+    "species": "Human",
+    "homeworld": "Krownest",
+    "affiliations": [
+      "Rebel Alliance",
+      "Mandalorians"
+    ],
+    "role": "Mandalorian warrior",
+    "born": -21,
+    "continuity": "canon",
+    "summary": "A Mandalorian artist, explosives expert and warrior. Part of the crew of the Ghost.",
+    "appearsIn": [
+      "rebels",
+      "ahsoka"
+    ]
+  },
+  {
+    "id": "grogu",
+    "name": "Grogu",
+    "aliases": [
+      "The Child"
+    ],
+    "species": "Yoda's species",
+    "forceSensitive": true,
+    "born": -41,
+    "continuity": "canon",
+    "summary": "A small member of Yoda's species, strong in the Force, rescued from the Jedi Temple and protected by a Mandalorian.",
+    "appearsIn": [
+      "the-mandalorian",
+      "the-book-of-boba-fett",
+      "the-mandalorian-and-grogu"
+    ]
+  },
+  {
+    "id": "din-djarin",
+    "name": "Din Djarin",
+    "aliases": [
+      "The Mandalorian",
+      "Mando"
+    ],
+    "species": "Human",
+    "homeworld": "Aq Vetina",
+    "affiliations": [
+      "Mandalorians"
+    ],
+    "role": "Bounty hunter",
+    "continuity": "canon",
+    "summary": "A Mandalorian bounty hunter of a strict creed who never removes his helmet in front of others.",
+    "appearsIn": [
+      "the-mandalorian",
+      "the-book-of-boba-fett",
+      "the-mandalorian-and-grogu"
+    ]
+  },
+  {
+    "id": "luminara-unduli",
+    "name": "Luminara Unduli",
+    "species": "Mirialan",
+    "homeworld": "Mirial",
+    "affiliations": [
+      "Jedi Order"
+    ],
+    "role": "Jedi Master",
+    "forceSensitive": true,
+    "died": -19,
+    "continuity": "canon",
+    "summary": "A Mirialan Jedi Master known for her discipline and devotion to the Code.",
+    "appearsIn": [
+      "attack-of-the-clones",
+      "the-clone-wars",
+      "revenge-of-the-sith"
+    ]
+  },
+  {
+    "id": "barriss-offee",
+    "name": "Barriss Offee",
+    "species": "Mirialan",
+    "homeworld": "Mirial",
+    "affiliations": [
+      "Jedi Order"
+    ],
+    "role": "Jedi Padawan",
+    "forceSensitive": true,
+    "continuity": "canon",
+    "summary": "A Mirialan Padawan and healer, Luminara Unduli's apprentice and a friend of Ahsoka.",
+    "appearsIn": [
+      "the-clone-wars",
+      "tales-of-the-empire"
+    ]
+  },
+  {
+    "id": "darth-plagueis",
+    "name": "Darth Plagueis",
+    "species": "Muun",
+    "affiliations": [
+      "Sith"
+    ],
+    "role": "Dark Lord of the Sith",
+    "forceSensitive": true,
+    "died": -32,
+    "continuity": "canon",
+    "summary": "A Muun Sith Lord obsessed with mastering life and death. Known almost only through the legends told about him.",
+    "appearsIn": [],
+    "needsReview": true,
+    "reviewNote": "Year of death taken from in-universe sources; check it."
+  },
+  {
+    "id": "maul",
+    "name": "Maul",
+    "aliases": [
+      "Darth Maul"
+    ],
+    "species": "Dathomirian Zabrak",
+    "homeworld": "Dathomir",
+    "affiliations": [
+      "Sith",
+      "Crimson Dawn"
+    ],
+    "role": "Sith apprentice, then crime lord",
+    "forceSensitive": true,
+    "born": -54,
+    "died": -2,
+    "continuity": "canon",
+    "summary": "A Zabrak warrior trained in the dark side, with a double-bladed lightsaber and a thirst for revenge.",
+    "appearsIn": [
+      "the-phantom-menace",
+      "the-clone-wars",
+      "solo",
+      "rebels",
+      "maul-shadow-lord"
+    ]
+  },
+  {
+    "id": "asajj-ventress",
+    "name": "Asajj Ventress",
+    "species": "Dathomirian",
+    "homeworld": "Dathomir",
+    "affiliations": [
+      "Separatists",
+      "Nightsisters"
+    ],
+    "role": "Assassin, then bounty hunter",
+    "forceSensitive": true,
+    "continuity": "canon",
+    "summary": "A Dathomirian assassin trained in the dark side, who serves Count Dooku during the Clone Wars.",
+    "appearsIn": [
+      "the-clone-wars",
+      "tales-of-the-underworld"
+    ]
+  },
+  {
+    "id": "snoke",
+    "name": "Snoke",
+    "species": "Unknown",
+    "affiliations": [
+      "First Order"
+    ],
+    "role": "Supreme Leader",
+    "forceSensitive": true,
+    "died": 34,
+    "continuity": "canon",
+    "summary": "The mysterious Supreme Leader of the First Order, strong in the dark side.",
+    "appearsIn": [
+      "the-force-awakens",
+      "the-last-jedi"
+    ]
+  }
+]

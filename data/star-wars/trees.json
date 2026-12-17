@@ -1,0 +1,65 @@
+[
+  {
+    "id": "skywalker-family",
+    "name": "Skywalker · Solo · Organa",
+    "kind": "family",
+    "description": "Three generations, from Shmi Skywalker to the sequel era, including the families who raised Luke and Leia.",
+    "members": [
+      "shmi-skywalker",
+      "cliegg-lars",
+      "anakin-skywalker",
+      "padme-amidala",
+      "owen-lars",
+      "beru-whitesun-lars",
+      "bail-organa",
+      "breha-organa",
+      "luke-skywalker",
+      "leia-organa",
+      "han-solo",
+      "kylo-ren"
+    ]
+  },
+  {
+    "id": "palpatine-family",
+    "name": "Palpatine",
+    "kind": "family",
+    "description": "Palpatine's bloodline.",
+    "members": [
+      "palpatine",
+      "dathan",
+      "miramir",
+      "rey"
+    ]
+  },
+  {
+    "id": "masters-and-apprentices",
+    "name": "Masters and apprentices",
+    "kind": "lineage",
+    "description": "Who trained whom, Jedi and Sith. Some characters appear on both sides.",
+    "members": [
+      "darth-plagueis",
+      "palpatine",
+      "maul",
+      "yoda",
+      "dooku",
+      "asajj-ventress",
+      "qui-gon-jinn",
+      "obi-wan-kenobi",
+      "anakin-skywalker",
+      "ahsoka-tano",
+      "sabine-wren",
+      "mace-windu",
+      "depa-billaba",
+      "kanan-jarrus",
+      "ezra-bridger",
+      "luminara-unduli",
+      "barriss-offee",
+      "luke-skywalker",
+      "leia-organa",
+      "grogu",
+      "snoke",
+      "kylo-ren",
+      "rey"
+    ]
+  }
+]

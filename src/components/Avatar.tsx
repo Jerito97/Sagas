@@ -1,0 +1,37 @@
+import type { Character } from '../core/schema';
+
+function hash(s: string): number {
+  let h = 2166136261;
+  for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619);
+  return h >>> 0;
+}
+
+/** Avatar propio: iniciales sobre un emblema de color; los sensibles a la Fuerza llevan un anillo. */
+export function Avatar({ character, size = 48 }: { character: Character; size?: number }) {
+  const h = hash(character.id);
+  const hue = h % 360;
+  const initials = character.name
+    .split(/\s+/)
+    .filter((w) => /^[A-Z]/.test(w))
+    .slice(0, 2)
+    .map((w) => w[0])
+    .join('') || character.name[0];
+  const gid = `av-${character.id}`;
+  return (
+    <svg class="avatar" width={size} height={size} viewBox="0 0 100 100" aria-hidden="true">
+      <defs>
+        <radialGradient id={gid} cx="0.35" cy="0.3" r="0.8">
+          <stop offset="0" stop-color={`hsl(${hue} 55% 38%)`} />
+          <stop offset="1" stop-color={`hsl(${(hue + 30) % 360} 60% 10%)`} />
+        </radialGradient>
+      </defs>
+      <polygon points="50,3 91,26 91,74 50,97 9,74 9,26" fill={`url(#${gid})`} stroke="var(--panel-border)" stroke-width="2" />
+      {character.forceSensitive && (
+        <polygon points="50,3 91,26 91,74 50,97 9,74 9,26" fill="none" stroke="var(--accent)" stroke-width="3" opacity="0.85" />
+      )}
+      <text x="50" y="52" text-anchor="middle" dominant-baseline="central" class="avatar-label">
+        {initials}
+      </text>
+    </svg>
+  );
+}

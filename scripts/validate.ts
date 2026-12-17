@@ -74,6 +74,7 @@ export function validateData(dataDir: string): Report {
       const list = res.data as AnyEntity[];
       parsed[name] = list;
       for (const e of list) {
+        if (!e.id) continue; // relations.json no tiene ids
         const prev = ids.get(e.id);
         if (prev) report.errors.push(`${label}: el id "${e.id}" ya existe en ${prev} (los ids son únicos en toda la saga)`);
         else ids.set(e.id, name);
@@ -116,12 +117,70 @@ export function validateData(dataDir: string): Report {
       if (new Set(ns).size !== ns.length) report.errors.push(`${label}: hay temporadas con el mismo número`);
     }
 
+    const characters = (parsed['characters.json'] ?? []) as unknown as z.infer<(typeof sagaFileSchemas)['characters.json']>;
+    const relations = (parsed['relations.json'] ?? []) as unknown as z.infer<(typeof sagaFileSchemas)['relations.json']>;
+    const trees = (parsed['trees.json'] ?? []) as unknown as z.infer<(typeof sagaFileSchemas)['trees.json']>;
+    const charIds = new Set(characters.map((c) => c.id));
+
+    for (const c of characters) {
+      const label = `${saga.id}/characters.json "${c.id}"`;
+      for (const w of c.appearsIn) if (!workIds.has(w)) report.errors.push(`${label}: appearsIn apunta a "${w}", que no está en works.json`);
+      if (new Set(c.appearsIn).size !== c.appearsIn.length) report.warnings.push(`${label}: appearsIn tiene obras repetidas`);
+    }
+
+    const seenRel = new Set<string>();
+    relations.forEach((r, i) => {
+      const label = `${saga.id}/relations.json #${i + 1} (${r.from} → ${r.to})`;
+      if (!charIds.has(r.from)) report.errors.push(`${label}: from "${r.from}" no está en characters.json`);
+      if (!charIds.has(r.to)) report.errors.push(`${label}: to "${r.to}" no está en characters.json`);
+      const key = r.type === 'partner' ? [r.type, ...[r.from, r.to].sort()].join('|') : [r.type, r.from, r.to].join('|');
+      if (seenRel.has(key)) report.errors.push(`${label}: relación duplicada`);
+      seenRel.add(key);
+      if (r.needsReview) report.review.push({ file: `${saga.id}/relations.json`, id: `${r.from} → ${r.to}`, note: r.reviewNote });
+    });
+    for (const type of ['parent', 'master'] as const) {
+      const cycle = findCycle(relations.filter((r) => r.type === type).map((r) => [r.from, r.to]));
+      if (cycle) report.errors.push(`${saga.id}/relations.json: ciclo en relaciones "${type}": ${cycle.join(' → ')}`);
+    }
+
+    for (const tr of trees) {
+      const label = `${saga.id}/trees.json "${tr.id}"`;
+      for (const m of tr.members) if (!charIds.has(m)) report.errors.push(`${label}: el miembro "${m}" no está en characters.json`);
+      if (new Set(tr.members).size !== tr.members.length) report.errors.push(`${label}: hay miembros repetidos`);
+    }
+
     for (const o of orders) {
       if (o.kind === 'curated') for (const id of o.items) if (!workIds.has(id)) report.errors.push(`${saga.id}/orders.json "${o.id}": la obra "${id}" no existe`);
       if (o.kind === 'computed') for (const t of o.filter?.types ?? []) if (!saga.workTypes.includes(t)) report.errors.push(`${saga.id}/orders.json "${o.id}": tipo "${t}" no habilitado en la saga`);
     }
   }
   return report;
+}
+
+/** Devuelve un ciclo (lista de ids) si el grafo dirigido tiene alguno. */
+function findCycle(edges: [string, string][]): string[] | null {
+  const adj = new Map<string, string[]>();
+  for (const [a, b] of edges) adj.set(a, [...(adj.get(a) ?? []), b]);
+  const state = new Map<string, 1 | 2>();
+  const stack: string[] = [];
+  const visit = (n: string): string[] | null => {
+    if (state.get(n) === 2) return null;
+    if (state.get(n) === 1) return [...stack.slice(stack.indexOf(n)), n];
+    state.set(n, 1);
+    stack.push(n);
+    for (const m of adj.get(n) ?? []) {
+      const c = visit(m);
+      if (c) return c;
+    }
+    stack.pop();
+    state.set(n, 2);
+    return null;
+  };
+  for (const n of adj.keys()) {
+    const c = visit(n);
+    if (c) return c;
+  }
+  return null;
 }
 
 // Ejecución por consola

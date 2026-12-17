@@ -9,6 +9,8 @@ export interface Progress {
   order: string | null;
   /** Récords del quiz por dificultad (fase 4). */
   quiz: Record<string, number>;
+  /** Mostrar revelaciones de la trama (alias, relaciones, resúmenes con spoilers). */
+  spoilers?: boolean;
 }
 
 const PREFIX = 'sagas:v1:';
@@ -50,6 +52,10 @@ export function toggleSeen(sagaId: string, workId: string) {
 
 export function setOrder(sagaId: string, orderId: string) {
   updateProgress(sagaId, (p) => ({ ...p, order: orderId }));
+}
+
+export function setSpoilers(sagaId: string, on: boolean) {
+  updateProgress(sagaId, (p) => ({ ...p, spoilers: on }));
 }
 
 /** Hook: progreso reactivo (se actualiza al marcar algo o al cambiarlo en otra pestaña). */

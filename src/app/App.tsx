@@ -11,6 +11,10 @@ import { Works } from '../sections/Works';
 import { WorkDetail } from '../sections/WorkDetail';
 import { Start } from '../sections/Start';
 import { Tracker } from '../sections/Tracker';
+import { Characters } from '../sections/Characters';
+import { CharacterDetail } from '../sections/CharacterDetail';
+import { Trees } from '../sections/Trees';
+import { TreeView } from '../sections/TreeView';
 import { sagas } from '../core/data';
 import { t } from '../i18n/en';
 
@@ -60,6 +64,30 @@ export function App() {
           {(p: { order?: string }) => (
             <SagaShell>
               <Start orderId={p.order} />
+            </SagaShell>
+          )}
+        </Route>
+        <Route path="/:saga/characters">
+          <SagaShell>
+            <Characters />
+          </SagaShell>
+        </Route>
+        <Route path="/:saga/characters/:id">
+          {(p: { id: string }) => (
+            <SagaShell>
+              <CharacterDetail id={p.id} />
+            </SagaShell>
+          )}
+        </Route>
+        <Route path="/:saga/trees">
+          <SagaShell>
+            <Trees />
+          </SagaShell>
+        </Route>
+        <Route path="/:saga/trees/:id/:focus?">
+          {(p: { id: string; focus?: string }) => (
+            <SagaShell>
+              <TreeView id={p.id} focus={p.focus} />
             </SagaShell>
           )}
         </Route>

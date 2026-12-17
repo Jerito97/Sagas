@@ -1,0 +1,251 @@
+[
+  {
+    "from": "cliegg-lars",
+    "to": "shmi-skywalker",
+    "type": "partner"
+  },
+  {
+    "from": "shmi-skywalker",
+    "to": "anakin-skywalker",
+    "type": "parent"
+  },
+  {
+    "from": "cliegg-lars",
+    "to": "owen-lars",
+    "type": "parent"
+  },
+  {
+    "from": "owen-lars",
+    "to": "beru-whitesun-lars",
+    "type": "partner"
+  },
+  {
+    "from": "anakin-skywalker",
+    "to": "padme-amidala",
+    "type": "partner",
+    "spoiler": true,
+    "note": "Married in secret."
+  },
+  {
+    "from": "anakin-skywalker",
+    "to": "luke-skywalker",
+    "type": "parent",
+    "spoiler": true
+  },
+  {
+    "from": "padme-amidala",
+    "to": "luke-skywalker",
+    "type": "parent",
+    "spoiler": true
+  },
+  {
+    "from": "anakin-skywalker",
+    "to": "leia-organa",
+    "type": "parent",
+    "spoiler": true
+  },
+  {
+    "from": "padme-amidala",
+    "to": "leia-organa",
+    "type": "parent",
+    "spoiler": true
+  },
+  {
+    "from": "owen-lars",
+    "to": "luke-skywalker",
+    "type": "parent",
+    "adoptive": true,
+    "note": "Raised him on Tatooine as his uncle."
+  },
+  {
+    "from": "beru-whitesun-lars",
+    "to": "luke-skywalker",
+    "type": "parent",
+    "adoptive": true,
+    "note": "Raised him on Tatooine as his aunt."
+  },
+  {
+    "from": "bail-organa",
+    "to": "breha-organa",
+    "type": "partner"
+  },
+  {
+    "from": "bail-organa",
+    "to": "leia-organa",
+    "type": "parent",
+    "adoptive": true
+  },
+  {
+    "from": "breha-organa",
+    "to": "leia-organa",
+    "type": "parent",
+    "adoptive": true
+  },
+  {
+    "from": "han-solo",
+    "to": "leia-organa",
+    "type": "partner"
+  },
+  {
+    "from": "han-solo",
+    "to": "kylo-ren",
+    "type": "parent",
+    "spoiler": true
+  },
+  {
+    "from": "leia-organa",
+    "to": "kylo-ren",
+    "type": "parent",
+    "spoiler": true
+  },
+  {
+    "from": "palpatine",
+    "to": "dathan",
+    "type": "parent",
+    "spoiler": true,
+    "needsReview": true,
+    "reviewNote": "Dathan is described as an imperfect clone of Palpatine in tie-in material."
+  },
+  {
+    "from": "dathan",
+    "to": "miramir",
+    "type": "partner",
+    "spoiler": true
+  },
+  {
+    "from": "dathan",
+    "to": "rey",
+    "type": "parent",
+    "spoiler": true
+  },
+  {
+    "from": "miramir",
+    "to": "rey",
+    "type": "parent",
+    "spoiler": true
+  },
+  {
+    "from": "darth-plagueis",
+    "to": "palpatine",
+    "type": "master",
+    "spoiler": true
+  },
+  {
+    "from": "palpatine",
+    "to": "maul",
+    "type": "master",
+    "spoiler": true
+  },
+  {
+    "from": "palpatine",
+    "to": "dooku",
+    "type": "master",
+    "spoiler": true,
+    "note": "As the Sith Darth Tyranus."
+  },
+  {
+    "from": "palpatine",
+    "to": "anakin-skywalker",
+    "type": "master",
+    "spoiler": true,
+    "note": "As the Sith Darth Vader."
+  },
+  {
+    "from": "dooku",
+    "to": "asajj-ventress",
+    "type": "master"
+  },
+  {
+    "from": "yoda",
+    "to": "dooku",
+    "type": "master"
+  },
+  {
+    "from": "dooku",
+    "to": "qui-gon-jinn",
+    "type": "master"
+  },
+  {
+    "from": "qui-gon-jinn",
+    "to": "obi-wan-kenobi",
+    "type": "master"
+  },
+  {
+    "from": "obi-wan-kenobi",
+    "to": "anakin-skywalker",
+    "type": "master"
+  },
+  {
+    "from": "anakin-skywalker",
+    "to": "ahsoka-tano",
+    "type": "master"
+  },
+  {
+    "from": "ahsoka-tano",
+    "to": "sabine-wren",
+    "type": "master"
+  },
+  {
+    "from": "mace-windu",
+    "to": "depa-billaba",
+    "type": "master"
+  },
+  {
+    "from": "depa-billaba",
+    "to": "kanan-jarrus",
+    "type": "master"
+  },
+  {
+    "from": "kanan-jarrus",
+    "to": "ezra-bridger",
+    "type": "master"
+  },
+  {
+    "from": "luminara-unduli",
+    "to": "barriss-offee",
+    "type": "master"
+  },
+  {
+    "from": "obi-wan-kenobi",
+    "to": "luke-skywalker",
+    "type": "master"
+  },
+  {
+    "from": "yoda",
+    "to": "luke-skywalker",
+    "type": "master"
+  },
+  {
+    "from": "luke-skywalker",
+    "to": "leia-organa",
+    "type": "master",
+    "spoiler": true
+  },
+  {
+    "from": "luke-skywalker",
+    "to": "grogu",
+    "type": "master"
+  },
+  {
+    "from": "luke-skywalker",
+    "to": "kylo-ren",
+    "type": "master",
+    "spoiler": true
+  },
+  {
+    "from": "snoke",
+    "to": "kylo-ren",
+    "type": "master"
+  },
+  {
+    "from": "luke-skywalker",
+    "to": "rey",
+    "type": "master"
+  },
+  {
+    "from": "leia-organa",
+    "to": "rey",
+    "type": "master",
+    "spoiler": true
+  }
+]

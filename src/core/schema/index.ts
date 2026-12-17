@@ -4,6 +4,7 @@ import { OrdersFile, Order } from './orders';
 import { SagaEntry, WorkType } from './saga';
 import { WorksFile, Work, Season } from './works';
 import { Continuity, Verdict } from './common';
+import { CharactersFile, Character, RelationsFile, Relation, TreesFile, Tree, RelationType } from './characters';
 
 export { SagasFile } from './saga';
 
@@ -12,6 +13,9 @@ export const sagaFileSchemas = {
   'eras.json': ErasFile,
   'works.json': WorksFile,
   'orders.json': OrdersFile,
+  'characters.json': CharactersFile,
+  'relations.json': RelationsFile,
+  'trees.json': TreesFile,
 } as const;
 
 export type SagaFileName = keyof typeof sagaFileSchemas;
@@ -24,3 +28,7 @@ export type Order = z.infer<typeof Order>;
 export type WorkType = z.infer<typeof WorkType>;
 export type Continuity = z.infer<typeof Continuity>;
 export type Verdict = z.infer<typeof Verdict>;
+export type Character = z.infer<typeof Character>;
+export type Relation = z.infer<typeof Relation>;
+export type RelationType = z.infer<typeof RelationType>;
+export type Tree = z.infer<typeof Tree>;
