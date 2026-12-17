@@ -1,0 +1,121 @@
+[
+  {
+    "id": "high-republic",
+    "name": "The High Republic",
+    "continuity": "canon",
+    "start": -500,
+    "end": -100,
+    "description": "La edad de oro de la República y de la Orden Jedi, siglos antes de las precuelas.",
+    "needsReview": true,
+    "reviewNote": "Los límites de la era son aproximados; Lucasfilm no da años exactos de inicio y fin."
+  },
+  {
+    "id": "fall-of-the-jedi",
+    "name": "Fall of the Jedi",
+    "continuity": "canon",
+    "start": -99,
+    "end": -19,
+    "description": "Las precuelas y las Guerras Clon: la República se pudre por dentro y los Jedi caen.",
+    "needsReview": true,
+    "reviewNote": "Inicio aproximado."
+  },
+  {
+    "id": "reign-of-the-empire",
+    "name": "Reign of the Empire",
+    "continuity": "canon",
+    "start": -19,
+    "end": -1,
+    "description": "El Imperio en el poder, los Jedi casi extintos y una rebelión que empieza a organizarse."
+  },
+  {
+    "id": "age-of-rebellion",
+    "name": "Age of Rebellion",
+    "continuity": "canon",
+    "start": 0,
+    "end": 4,
+    "description": "La guerra abierta entre la Alianza Rebelde y el Imperio: la trilogía original."
+  },
+  {
+    "id": "new-republic",
+    "name": "New Republic",
+    "continuity": "canon",
+    "start": 5,
+    "end": 28,
+    "description": "Tras la caída del Imperio, una galaxia en reconstrucción con restos imperiales al acecho.",
+    "needsReview": true,
+    "reviewNote": "Fin aproximado."
+  },
+  {
+    "id": "rise-of-the-first-order",
+    "name": "Rise of the First Order",
+    "continuity": "canon",
+    "start": 29,
+    "end": 35,
+    "description": "La Primera Orden surge de las cenizas del Imperio: la trilogía secuela.",
+    "needsReview": true,
+    "reviewNote": "Inicio aproximado."
+  },
+  {
+    "id": "legends-before-the-republic",
+    "name": "Before the Republic",
+    "continuity": "legends",
+    "start": -37000,
+    "end": -25794,
+    "description": "Los orígenes de los Jedi y de la Fuerza como orden, miles de años antes de todo.",
+    "needsReview": true
+  },
+  {
+    "id": "legends-old-republic",
+    "name": "The Old Republic",
+    "continuity": "legends",
+    "start": -25793,
+    "end": -1001,
+    "description": "Milenios de guerras entre Jedi y Sith. Acá viven KOTOR y Tales of the Jedi.",
+    "needsReview": true
+  },
+  {
+    "id": "legends-rise-of-the-empire",
+    "name": "Rise of the Empire",
+    "continuity": "legends",
+    "start": -1000,
+    "end": -1,
+    "description": "Desde la Regla de Dos de Darth Bane hasta el ascenso de Palpatine.",
+    "needsReview": true
+  },
+  {
+    "id": "legends-rebellion",
+    "name": "The Rebellion",
+    "continuity": "legends",
+    "start": 0,
+    "end": 4,
+    "description": "La época de la trilogía original y sus historias paralelas.",
+    "needsReview": true
+  },
+  {
+    "id": "legends-new-republic",
+    "name": "The New Republic",
+    "continuity": "legends",
+    "start": 5,
+    "end": 24,
+    "description": "La Nueva República contra los restos del Imperio: Thrawn, X-Wing y la nueva Orden Jedi de Luke.",
+    "needsReview": true
+  },
+  {
+    "id": "legends-new-jedi-order",
+    "name": "The New Jedi Order",
+    "continuity": "legends",
+    "start": 25,
+    "end": 39,
+    "description": "La invasión Yuuzhan Vong y lo que vino después.",
+    "needsReview": true
+  },
+  {
+    "id": "legends-legacy",
+    "name": "Legacy",
+    "continuity": "legends",
+    "start": 40,
+    "end": 140,
+    "description": "Generaciones después: los descendientes de Skywalker en una galaxia otra vez en guerra.",
+    "needsReview": true
+  }
+]

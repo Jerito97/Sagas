@@ -1,0 +1,26 @@
+import type { z } from 'zod';
+import { ErasFile, Era } from './eras';
+import { OrdersFile, Order } from './orders';
+import { SagaEntry, WorkType } from './saga';
+import { WorksFile, Work, Season } from './works';
+import { Continuity, Verdict } from './common';
+
+export { SagasFile } from './saga';
+
+/** Archivos de datos que reconoce cada saga → su esquema. Los que falten se toman como lista vacía. */
+export const sagaFileSchemas = {
+  'eras.json': ErasFile,
+  'works.json': WorksFile,
+  'orders.json': OrdersFile,
+} as const;
+
+export type SagaFileName = keyof typeof sagaFileSchemas;
+
+export type Saga = z.infer<typeof SagaEntry>;
+export type Era = z.infer<typeof Era>;
+export type Work = z.infer<typeof Work>;
+export type Season = z.infer<typeof Season>;
+export type Order = z.infer<typeof Order>;
+export type WorkType = z.infer<typeof WorkType>;
+export type Continuity = z.infer<typeof Continuity>;
+export type Verdict = z.infer<typeof Verdict>;

@@ -1,0 +1,12 @@
+/**
+ * Registro de sagas: cada una aporta su tema (variables CSS bajo [data-saga="<id>"]) y su arte (SVG).
+ * Para sumar una saga: crear src/sagas/<id>/ con theme.css y Hero.tsx, e importarlos acá.
+ */
+import type { ComponentType } from 'preact';
+import './star-wars/theme.css';
+import { StarWarsHero } from './star-wars/Hero';
+
+/** Ilustración de cabecera del inicio de cada saga. */
+export const sagaHeroes: Record<string, ComponentType<{ name: string; tagline?: string }>> = {
+  'star-wars': StarWarsHero,
+};

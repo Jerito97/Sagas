@@ -1,0 +1,38 @@
+[
+  {
+    "id": "chronological",
+    "name": "Orden cronológico",
+    "description": "Todo el Canon en el orden del universo",
+    "icon": "calendar",
+    "kind": "computed",
+    "sortBy": "inUniverse",
+    "filter": { "continuity": ["canon"] }
+  },
+  {
+    "id": "release",
+    "name": "Por estreno",
+    "description": "Como se fue lanzando",
+    "icon": "clapper",
+    "kind": "computed",
+    "sortBy": "release",
+    "filter": { "continuity": ["canon"] }
+  },
+  {
+    "id": "essential",
+    "name": "Lo mínimo indispensable",
+    "description": "Lo esencial, sin vueltas",
+    "icon": "star",
+    "kind": "computed",
+    "sortBy": "release",
+    "filter": { "continuity": ["canon"], "essentialOnly": true }
+  },
+  {
+    "id": "completist",
+    "name": "Completista",
+    "description": "Todo, incluso lo que está al margen",
+    "icon": "trophy",
+    "kind": "computed",
+    "sortBy": "inUniverse",
+    "filter": { "continuity": ["canon"], "includeFringe": true }
+  }
+]

@@ -1,0 +1,906 @@
+[
+  {
+    "id": "young-jedi-adventures",
+    "title": "Young Jedi Adventures",
+    "type": "animated",
+    "continuity": "canon",
+    "era": "high-republic",
+    "inUniverseStart": -232,
+    "inUniverseEnd": -232,
+    "releaseDate": "2023-05-04",
+    "summary": "Serie infantil: un grupo de jóvenes aprendices Jedi aprende sobre la Fuerza, la amistad y el trabajo en equipo en plena High Republic.",
+    "essential": false,
+    "fringe": true,
+    "reviewNote": "Pensada para chicos en edad preescolar."
+  },
+  {
+    "id": "the-acolyte",
+    "title": "The Acolyte",
+    "type": "series",
+    "continuity": "canon",
+    "era": "high-republic",
+    "inUniverseStart": -132,
+    "inUniverseEnd": -132,
+    "releaseDate": "2024-06-04",
+    "releaseEnd": "2024-07-16",
+    "summary": "Una maestra Jedi investiga una serie de crímenes contra miembros de la Orden y se reencuentra con alguien de su pasado. Un thriller ambientado en los últimos días de la High Republic.",
+    "essential": false,
+    "related": [
+      "young-jedi-adventures"
+    ]
+  },
+  {
+    "id": "tales-of-the-jedi",
+    "title": "Tales of the Jedi",
+    "type": "animated",
+    "continuity": "canon",
+    "era": "fall-of-the-jedi",
+    "inUniverseStart": -42,
+    "inUniverseEnd": -18,
+    "releaseDate": "2022-10-26",
+    "summary": "Antología de cortos animados que sigue dos caminos opuestos: los años de formación de Ahsoka Tano y la desilusión del Conde Dooku con la Orden Jedi.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Cada episodio ocurre en un año distinto; el rango es aproximado.",
+    "related": [
+      "the-clone-wars",
+      "tales-of-the-empire",
+      "tales-of-the-underworld"
+    ]
+  },
+  {
+    "id": "tales-of-the-underworld",
+    "title": "Tales of the Underworld",
+    "type": "animated",
+    "continuity": "canon",
+    "era": "fall-of-the-jedi",
+    "inUniverseStart": -42,
+    "inUniverseEnd": -19,
+    "releaseDate": "2025-05-04",
+    "summary": "Antología de cortos animados sobre dos figuras del bajo mundo: Asajj Ventress y el cazarrecompensas Cad Bane.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Las fuentes no coinciden en los años de cada episodio; rango aproximado.",
+    "related": [
+      "tales-of-the-jedi",
+      "tales-of-the-empire",
+      "the-clone-wars"
+    ]
+  },
+  {
+    "id": "the-phantom-menace",
+    "title": "The Phantom Menace",
+    "type": "film",
+    "continuity": "canon",
+    "era": "fall-of-the-jedi",
+    "episode": 1,
+    "inUniverseStart": -32,
+    "inUniverseEnd": -32,
+    "releaseDate": "1999-05-19",
+    "summary": "Dos Jedi quedan en medio de un bloqueo comercial a un planeta pacífico y, en el camino, encuentran a un chico esclavo con una conexión extraordinaria con la Fuerza.",
+    "essential": true,
+    "creators": [
+      "George Lucas"
+    ],
+    "related": [
+      "attack-of-the-clones"
+    ]
+  },
+  {
+    "id": "attack-of-the-clones",
+    "title": "Attack of the Clones",
+    "type": "film",
+    "continuity": "canon",
+    "era": "fall-of-the-jedi",
+    "episode": 2,
+    "inUniverseStart": -22,
+    "inUniverseEnd": -22,
+    "releaseDate": "2002-05-16",
+    "summary": "Diez años después, un movimiento separatista amenaza a la República. Un Jedi investiga un intento de asesinato mientras su aprendiz custodia a una senadora.",
+    "essential": true,
+    "creators": [
+      "George Lucas"
+    ],
+    "related": [
+      "the-phantom-menace",
+      "revenge-of-the-sith"
+    ]
+  },
+  {
+    "id": "the-clone-wars-film",
+    "title": "The Clone Wars",
+    "type": "film",
+    "continuity": "canon",
+    "era": "fall-of-the-jedi",
+    "inUniverseStart": -22,
+    "inUniverseEnd": -22,
+    "chronoOrder": 1,
+    "releaseDate": "2008-08-15",
+    "summary": "Película animada que funciona como piloto de la serie: Anakin recibe una aprendiz y ambos deben rescatar a un rehén muy particular.",
+    "essential": false,
+    "related": [
+      "the-clone-wars"
+    ]
+  },
+  {
+    "id": "the-clone-wars",
+    "title": "The Clone Wars",
+    "type": "animated",
+    "continuity": "canon",
+    "era": "fall-of-the-jedi",
+    "inUniverseStart": -22,
+    "inUniverseEnd": -19,
+    "chronoOrder": 2,
+    "releaseDate": "2008-10-03",
+    "releaseEnd": "2020-05-04",
+    "seasons": [
+      {
+        "n": 1,
+        "releaseDate": "2008-10-03"
+      },
+      {
+        "n": 2,
+        "releaseDate": "2009-10-02"
+      },
+      {
+        "n": 3,
+        "releaseDate": "2010-09-17"
+      },
+      {
+        "n": 4,
+        "releaseDate": "2011-09-16"
+      },
+      {
+        "n": 5,
+        "releaseDate": "2012-09-29"
+      },
+      {
+        "n": 6,
+        "releaseDate": "2014-03-07",
+        "title": "The Lost Missions"
+      },
+      {
+        "n": 7,
+        "releaseDate": "2020-02-21",
+        "inUniverseStart": -19,
+        "inUniverseEnd": -19
+      }
+    ],
+    "summary": "La guerra entre la República y los Separatistas, contada a lo largo de siete temporadas desde todos los frentes: Jedi, soldados clon, políticos y criminales. Presenta a Ahsoka Tano.",
+    "essential": false,
+    "reviewNote": "Los episodios no se emitieron en orden cronológico; las temporadas 1 a 6 abarcan 22–19 BBY mezcladas.",
+    "related": [
+      "the-clone-wars-film",
+      "revenge-of-the-sith",
+      "the-bad-batch"
+    ]
+  },
+  {
+    "id": "revenge-of-the-sith",
+    "title": "Revenge of the Sith",
+    "type": "film",
+    "continuity": "canon",
+    "era": "fall-of-the-jedi",
+    "episode": 3,
+    "inUniverseStart": -19,
+    "inUniverseEnd": -19,
+    "releaseDate": "2005-05-19",
+    "summary": "El final de las Guerras Clon. La caída de Anakin Skywalker y el nacimiento del Imperio.",
+    "essential": true,
+    "creators": [
+      "George Lucas"
+    ],
+    "related": [
+      "attack-of-the-clones",
+      "the-clone-wars"
+    ]
+  },
+  {
+    "id": "tales-of-the-empire",
+    "title": "Tales of the Empire",
+    "type": "animated",
+    "continuity": "canon",
+    "era": "reign-of-the-empire",
+    "inUniverseStart": -20,
+    "inUniverseEnd": 0,
+    "releaseDate": "2024-05-04",
+    "summary": "Antología de cortos animados sobre dos mujeres que eligen caminos oscuros en los años del Imperio: Morgan Elsbeth y Barriss Offee.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Los episodios van de 20 BBY a cerca de 0 BBY; rango aproximado.",
+    "related": [
+      "tales-of-the-jedi",
+      "tales-of-the-underworld",
+      "ahsoka"
+    ]
+  },
+  {
+    "id": "the-bad-batch",
+    "title": "The Bad Batch",
+    "type": "animated",
+    "continuity": "canon",
+    "era": "reign-of-the-empire",
+    "inUniverseStart": -19,
+    "inUniverseEnd": -18,
+    "chronoOrder": 1,
+    "releaseDate": "2021-05-04",
+    "releaseEnd": "2024-05-01",
+    "seasons": [
+      {
+        "n": 1,
+        "releaseDate": "2021-05-04",
+        "inUniverseStart": -19,
+        "inUniverseEnd": -19
+      },
+      {
+        "n": 2,
+        "releaseDate": "2023-01-04",
+        "inUniverseStart": -19,
+        "inUniverseEnd": -18
+      },
+      {
+        "n": 3,
+        "releaseDate": "2024-02-21",
+        "inUniverseStart": -18,
+        "inUniverseEnd": -18
+      }
+    ],
+    "summary": "Un escuadrón de clones defectuosos intenta sobrevivir a la transición de la República al Imperio, mientras cuida a una chica misteriosa.",
+    "essential": false,
+    "related": [
+      "the-clone-wars"
+    ]
+  },
+  {
+    "id": "maul-shadow-lord",
+    "title": "Maul – Shadow Lord",
+    "type": "animated",
+    "continuity": "canon",
+    "era": "reign-of-the-empire",
+    "inUniverseStart": -18,
+    "inUniverseEnd": -18,
+    "chronoOrder": 2,
+    "releaseDate": "2026-04-06",
+    "releaseEnd": "2026-05-04",
+    "summary": "Serie animada sobre Maul en los primeros años del Imperio, mientras busca reconstruir su red criminal en un planeta lejos de la mirada imperial.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Lucasfilm la ubica después de The Clone Wars y antes de Rebels; 18 BBY es la fecha más citada pero no está confirmada oficialmente.",
+    "related": [
+      "the-clone-wars",
+      "solo"
+    ]
+  },
+  {
+    "id": "solo",
+    "title": "Solo",
+    "type": "film",
+    "continuity": "canon",
+    "era": "reign-of-the-empire",
+    "inUniverseStart": -13,
+    "inUniverseEnd": -10,
+    "releaseDate": "2018-05-25",
+    "summary": "Los comienzos de Han Solo como contrabandista: cómo conoce a Chewbacca y a Lando Calrissian, y su primer gran golpe.",
+    "essential": false,
+    "related": [
+      "a-new-hope"
+    ]
+  },
+  {
+    "id": "obi-wan-kenobi",
+    "title": "Obi-Wan Kenobi",
+    "type": "series",
+    "continuity": "canon",
+    "era": "reign-of-the-empire",
+    "inUniverseStart": -9,
+    "inUniverseEnd": -9,
+    "releaseDate": "2022-05-27",
+    "releaseEnd": "2022-06-22",
+    "summary": "Diez años después de la caída de los Jedi, Obi-Wan vive escondido en Tatooine cuidando de lejos a Luke, hasta que algo lo obliga a volver a la acción.",
+    "essential": false,
+    "related": [
+      "revenge-of-the-sith",
+      "a-new-hope"
+    ]
+  },
+  {
+    "id": "andor",
+    "title": "Andor",
+    "type": "series",
+    "continuity": "canon",
+    "era": "reign-of-the-empire",
+    "inUniverseStart": -5,
+    "inUniverseEnd": -1,
+    "chronoOrder": 1,
+    "releaseDate": "2022-09-21",
+    "releaseEnd": "2025-05-13",
+    "seasons": [
+      {
+        "n": 1,
+        "releaseDate": "2022-09-21",
+        "inUniverseStart": -5,
+        "inUniverseEnd": -5
+      },
+      {
+        "n": 2,
+        "releaseDate": "2025-04-22",
+        "inUniverseStart": -4,
+        "inUniverseEnd": -1,
+        "reviewNote": "Cada bloque de tres episodios avanza un año; termina justo antes de Rogue One."
+      }
+    ],
+    "summary": "La historia de Cassian Andor, un ladrón cualquiera que de a poco termina en el corazón de la rebelión. Un drama político y de espionaje, con el Imperio en primer plano.",
+    "essential": false,
+    "related": [
+      "rogue-one"
+    ]
+  },
+  {
+    "id": "rebels",
+    "title": "Rebels",
+    "type": "animated",
+    "continuity": "canon",
+    "era": "reign-of-the-empire",
+    "inUniverseStart": -5,
+    "inUniverseEnd": -1,
+    "chronoOrder": 2,
+    "releaseDate": "2014-10-03",
+    "releaseEnd": "2018-03-05",
+    "seasons": [
+      {
+        "n": 1,
+        "releaseDate": "2014-10-03",
+        "inUniverseStart": -5,
+        "inUniverseEnd": -4
+      },
+      {
+        "n": 2,
+        "releaseDate": "2015-06-20",
+        "inUniverseStart": -4,
+        "inUniverseEnd": -3
+      },
+      {
+        "n": 3,
+        "releaseDate": "2016-09-24",
+        "inUniverseStart": -2,
+        "inUniverseEnd": -2
+      },
+      {
+        "n": 4,
+        "releaseDate": "2017-10-16",
+        "inUniverseStart": -1,
+        "inUniverseEnd": -1
+      }
+    ],
+    "summary": "La tripulación de una nave, una pequeña familia elegida, se suma a la incipiente rebelión contra el Imperio. Incluye a un joven con talento para la Fuerza.",
+    "essential": false,
+    "reviewNote": "El epílogo del último episodio ocurre después de Return of the Jedi.",
+    "related": [
+      "the-clone-wars",
+      "ahsoka",
+      "rogue-one"
+    ]
+  },
+  {
+    "id": "rogue-one",
+    "title": "Rogue One",
+    "type": "film",
+    "continuity": "canon",
+    "era": "age-of-rebellion",
+    "inUniverseStart": 0,
+    "inUniverseEnd": 0,
+    "chronoOrder": 1,
+    "releaseDate": "2016-12-16",
+    "summary": "Un grupo de rebeldes improvisado intenta robar los planos de la nueva arma del Imperio. Conecta directo con A New Hope.",
+    "essential": false,
+    "related": [
+      "andor",
+      "a-new-hope"
+    ]
+  },
+  {
+    "id": "a-new-hope",
+    "title": "A New Hope",
+    "type": "film",
+    "continuity": "canon",
+    "era": "age-of-rebellion",
+    "episode": 4,
+    "inUniverseStart": 0,
+    "inUniverseEnd": 0,
+    "chronoOrder": 2,
+    "releaseDate": "1977-05-25",
+    "summary": "Un granjero de un planeta desértico se ve envuelto en la guerra entre la Rebelión y el Imperio cuando dos droides llegan a su vida. La película que empezó todo.",
+    "essential": true,
+    "creators": [
+      "George Lucas"
+    ],
+    "related": [
+      "rogue-one",
+      "the-empire-strikes-back"
+    ]
+  },
+  {
+    "id": "the-empire-strikes-back",
+    "title": "The Empire Strikes Back",
+    "type": "film",
+    "continuity": "canon",
+    "era": "age-of-rebellion",
+    "episode": 5,
+    "inUniverseStart": 3,
+    "inUniverseEnd": 3,
+    "releaseDate": "1980-05-21",
+    "summary": "El Imperio contraataca y la Rebelión queda a la defensiva. Luke busca a un maestro Jedi mientras sus amigos huyen por la galaxia.",
+    "essential": true,
+    "related": [
+      "a-new-hope",
+      "return-of-the-jedi"
+    ]
+  },
+  {
+    "id": "return-of-the-jedi",
+    "title": "Return of the Jedi",
+    "type": "film",
+    "continuity": "canon",
+    "era": "age-of-rebellion",
+    "episode": 6,
+    "inUniverseStart": 4,
+    "inUniverseEnd": 4,
+    "releaseDate": "1983-05-25",
+    "summary": "El desenlace de la trilogía original: la Rebelión prepara un ataque decisivo y Luke enfrenta su destino.",
+    "essential": true,
+    "related": [
+      "the-empire-strikes-back"
+    ]
+  },
+  {
+    "id": "the-mandalorian",
+    "title": "The Mandalorian",
+    "type": "series",
+    "continuity": "canon",
+    "era": "new-republic",
+    "inUniverseStart": 9,
+    "inUniverseEnd": 9,
+    "chronoOrder": 1,
+    "releaseDate": "2019-11-12",
+    "releaseEnd": "2023-04-19",
+    "seasons": [
+      {
+        "n": 1,
+        "releaseDate": "2019-11-12",
+        "inUniverseStart": 9,
+        "inUniverseEnd": 9
+      },
+      {
+        "n": 2,
+        "releaseDate": "2020-10-30",
+        "inUniverseStart": 9,
+        "inUniverseEnd": 9
+      },
+      {
+        "n": 3,
+        "releaseDate": "2023-03-01",
+        "inUniverseStart": 9,
+        "inUniverseEnd": 9
+      }
+    ],
+    "summary": "Un cazarrecompensas mandaloriano solitario acepta un trabajo que le cambia la vida: proteger a una pequeña criatura muy buscada.",
+    "essential": false,
+    "reviewNote": "La temporada 3 ocurre después de The Book of Boba Fett.",
+    "related": [
+      "the-book-of-boba-fett",
+      "the-mandalorian-and-grogu",
+      "ahsoka"
+    ]
+  },
+  {
+    "id": "the-book-of-boba-fett",
+    "title": "The Book of Boba Fett",
+    "type": "series",
+    "continuity": "canon",
+    "era": "new-republic",
+    "inUniverseStart": 9,
+    "inUniverseEnd": 9,
+    "chronoOrder": 2,
+    "releaseDate": "2021-12-29",
+    "releaseEnd": "2022-02-09",
+    "summary": "Boba Fett intenta quedarse con el territorio del bajo mundo de Tatooine y gobernarlo a su manera.",
+    "essential": false,
+    "reviewNote": "Ocurre entre la temporada 2 y la 3 de The Mandalorian, y tiene episodios que continúan esa serie.",
+    "related": [
+      "the-mandalorian"
+    ]
+  },
+  {
+    "id": "skeleton-crew",
+    "title": "Skeleton Crew",
+    "type": "series",
+    "continuity": "canon",
+    "era": "new-republic",
+    "inUniverseStart": 9,
+    "inUniverseEnd": 9,
+    "chronoOrder": 3,
+    "releaseDate": "2024-12-02",
+    "releaseEnd": "2025-01-14",
+    "summary": "Cuatro chicos de un planeta tranquilo se pierden en la galaxia y tienen que encontrar el camino de vuelta con la ayuda de un personaje de dudosa confianza.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Ubicada en la era de The Mandalorian; el año exacto no está confirmado.",
+    "related": [
+      "the-mandalorian"
+    ]
+  },
+  {
+    "id": "ahsoka",
+    "title": "Ahsoka",
+    "type": "series",
+    "continuity": "canon",
+    "era": "new-republic",
+    "inUniverseStart": 9,
+    "inUniverseEnd": 10,
+    "chronoOrder": 4,
+    "releaseDate": "2023-08-22",
+    "releaseEnd": "2023-10-03",
+    "seasons": [
+      {
+        "n": 1,
+        "releaseDate": "2023-08-22",
+        "inUniverseStart": 9,
+        "inUniverseEnd": 10
+      }
+    ],
+    "summary": "Ahsoka Tano investiga una amenaza que puede reavivar al Imperio, junto a viejos aliados de Rebels.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Se ubica alrededor de 9–11 ABY; la temporada 2 se estrena en enero de 2027.",
+    "related": [
+      "rebels",
+      "the-mandalorian",
+      "tales-of-the-empire"
+    ]
+  },
+  {
+    "id": "the-mandalorian-and-grogu",
+    "title": "The Mandalorian and Grogu",
+    "type": "film",
+    "continuity": "canon",
+    "era": "new-republic",
+    "inUniverseStart": 9,
+    "inUniverseEnd": 9,
+    "chronoOrder": 5,
+    "releaseDate": "2026-05-22",
+    "summary": "La primera película de la era de la Nueva República: el mandaloriano y su protegido en una nueva misión, ahora en la pantalla grande.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Continúa después de la temporada 3 de The Mandalorian; año exacto sin confirmar.",
+    "related": [
+      "the-mandalorian"
+    ]
+  },
+  {
+    "id": "resistance",
+    "title": "Resistance",
+    "type": "animated",
+    "continuity": "canon",
+    "era": "rise-of-the-first-order",
+    "inUniverseStart": 34,
+    "inUniverseEnd": 34,
+    "chronoOrder": 1,
+    "releaseDate": "2018-10-07",
+    "releaseEnd": "2020-01-26",
+    "seasons": [
+      {
+        "n": 1,
+        "releaseDate": "2018-10-07",
+        "inUniverseStart": 34,
+        "inUniverseEnd": 34
+      },
+      {
+        "n": 2,
+        "releaseDate": "2019-10-06",
+        "inUniverseStart": 34,
+        "inUniverseEnd": 34
+      }
+    ],
+    "summary": "Un joven piloto es reclutado como espía en una estación de servicio en medio del océano, justo cuando la Primera Orden empieza a mostrar los dientes.",
+    "essential": false,
+    "reviewNote": "Corre en paralelo con The Force Awakens y The Last Jedi.",
+    "related": [
+      "the-force-awakens"
+    ]
+  },
+  {
+    "id": "the-force-awakens",
+    "title": "The Force Awakens",
+    "type": "film",
+    "continuity": "canon",
+    "era": "rise-of-the-first-order",
+    "episode": 7,
+    "inUniverseStart": 34,
+    "inUniverseEnd": 34,
+    "chronoOrder": 2,
+    "releaseDate": "2015-12-18",
+    "summary": "Tres décadas después de la caída del Imperio, una chatarrera y un desertor quedan en el medio de una nueva guerra, con Luke Skywalker desaparecido.",
+    "essential": true,
+    "related": [
+      "return-of-the-jedi",
+      "the-last-jedi"
+    ]
+  },
+  {
+    "id": "the-last-jedi",
+    "title": "The Last Jedi",
+    "type": "film",
+    "continuity": "canon",
+    "era": "rise-of-the-first-order",
+    "episode": 8,
+    "inUniverseStart": 34,
+    "inUniverseEnd": 34,
+    "chronoOrder": 3,
+    "releaseDate": "2017-12-15",
+    "summary": "La Resistencia es acorralada mientras Rey busca que alguien le enseñe a usar la Fuerza.",
+    "essential": true,
+    "related": [
+      "the-force-awakens",
+      "the-rise-of-skywalker"
+    ]
+  },
+  {
+    "id": "the-rise-of-skywalker",
+    "title": "The Rise of Skywalker",
+    "type": "film",
+    "continuity": "canon",
+    "era": "rise-of-the-first-order",
+    "episode": 9,
+    "inUniverseStart": 35,
+    "inUniverseEnd": 35,
+    "releaseDate": "2019-12-20",
+    "summary": "El cierre de la saga Skywalker: la Resistencia enfrenta una amenaza que viene del pasado.",
+    "essential": true,
+    "related": [
+      "the-last-jedi"
+    ]
+  },
+  {
+    "id": "forces-of-destiny",
+    "title": "Forces of Destiny",
+    "type": "animated",
+    "continuity": "canon",
+    "era": null,
+    "inUniverseStart": null,
+    "inUniverseEnd": null,
+    "releaseDate": "2017-07-03",
+    "summary": "Cortos animados protagonizados por las heroínas de la saga, en momentos de distintas épocas.",
+    "essential": false,
+    "fringe": true,
+    "reviewNote": "Cortos sueltos de varias eras; sin lugar fijo en la cronología."
+  },
+  {
+    "id": "visions",
+    "title": "Visions",
+    "type": "animated",
+    "continuity": "non-canon",
+    "era": null,
+    "inUniverseStart": null,
+    "inUniverseEnd": null,
+    "releaseDate": "2021-09-22",
+    "releaseEnd": "2025-10-29",
+    "seasons": [
+      {
+        "n": 1,
+        "releaseDate": "2021-09-22"
+      },
+      {
+        "n": 2,
+        "releaseDate": "2023-05-04"
+      },
+      {
+        "n": 3,
+        "releaseDate": "2025-10-29"
+      }
+    ],
+    "summary": "Antología de cortos de distintos estudios de animación del mundo, cada uno con su propia mirada sobre la galaxia. No forma parte del Canon.",
+    "essential": false,
+    "fringe": true,
+    "related": [
+      "visions-the-ninth-jedi"
+    ]
+  },
+  {
+    "id": "visions-the-ninth-jedi",
+    "title": "Visions Presents – The Ninth Jedi",
+    "type": "animated",
+    "continuity": "non-canon",
+    "era": null,
+    "inUniverseStart": null,
+    "inUniverseEnd": null,
+    "releaseDate": "2026-08-05",
+    "summary": "Serie de anime derivada de uno de los cortos de Visions, que expande su historia en ocho episodios. No forma parte del Canon.",
+    "essential": false,
+    "fringe": true,
+    "related": [
+      "visions"
+    ]
+  },
+  {
+    "id": "knights-of-the-old-republic",
+    "title": "Knights of the Old Republic",
+    "type": "game",
+    "continuity": "legends",
+    "era": "legends-old-republic",
+    "inUniverseStart": -3956,
+    "inUniverseEnd": -3956,
+    "releaseDate": "2003-07-15",
+    "summary": "RPG de culto ambientado miles de años antes de las películas, en plena guerra entre Jedi y Sith. Una de las historias más queridas de todo Star Wars.",
+    "essential": false,
+    "entryPoint": true,
+    "needsReview": true,
+    "reviewNote": "Carga inicial: verificar años en el universo y fecha de publicación."
+  },
+  {
+    "id": "darth-bane-path-of-destruction",
+    "title": "Darth Bane: Path of Destruction",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rise-of-the-empire",
+    "inUniverseStart": -1003,
+    "inUniverseEnd": -1000,
+    "releaseDate": "2006-09-26",
+    "summary": "Un minero de un planeta brutal descubre su poder en la Fuerza y asciende entre los Sith. Primer libro de la trilogía de Darth Bane, de Drew Karpyshyn.",
+    "essential": false,
+    "entryPoint": true,
+    "related": [
+      "darth-bane-rule-of-two",
+      "darth-bane-dynasty-of-evil"
+    ],
+    "needsReview": true,
+    "reviewNote": "Carga inicial: verificar años en el universo y fecha de publicación."
+  },
+  {
+    "id": "darth-bane-rule-of-two",
+    "title": "Darth Bane: Rule of Two",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rise-of-the-empire",
+    "inUniverseStart": -1000,
+    "inUniverseEnd": -990,
+    "releaseDate": "2007-12-26",
+    "summary": "Segunda parte de la trilogía de Darth Bane.",
+    "essential": false,
+    "related": [
+      "darth-bane-path-of-destruction",
+      "darth-bane-dynasty-of-evil"
+    ],
+    "needsReview": true,
+    "reviewNote": "Carga inicial: verificar años en el universo y fecha de publicación."
+  },
+  {
+    "id": "darth-bane-dynasty-of-evil",
+    "title": "Darth Bane: Dynasty of Evil",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rise-of-the-empire",
+    "inUniverseStart": -980,
+    "inUniverseEnd": -980,
+    "releaseDate": "2009-12-08",
+    "summary": "Cierre de la trilogía de Darth Bane.",
+    "essential": false,
+    "related": [
+      "darth-bane-rule-of-two"
+    ],
+    "needsReview": true,
+    "reviewNote": "Carga inicial: verificar años en el universo y fecha de publicación."
+  },
+  {
+    "id": "shadows-of-the-empire",
+    "title": "Shadows of the Empire",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rebellion",
+    "inUniverseStart": 3,
+    "inUniverseEnd": 4,
+    "releaseDate": "1996-05",
+    "summary": "Novela de Steve Perry entre The Empire Strikes Back y Return of the Jedi, con un señor del crimen que compite con Vader por el favor del Emperador.",
+    "essential": false,
+    "entryPoint": true,
+    "needsReview": true,
+    "reviewNote": "Carga inicial: verificar años en el universo y fecha de publicación."
+  },
+  {
+    "id": "x-wing-rogue-squadron",
+    "title": "X-Wing: Rogue Squadron",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-republic",
+    "inUniverseStart": 6,
+    "inUniverseEnd": 7,
+    "releaseDate": "1996-02",
+    "summary": "Primera novela de la serie X-Wing, de Michael A. Stackpole: Wedge Antilles rearma el Escuadrón Rogue en plena guerra contra los restos del Imperio.",
+    "essential": false,
+    "entryPoint": true,
+    "needsReview": true,
+    "reviewNote": "Carga inicial: verificar años en el universo y fecha de publicación."
+  },
+  {
+    "id": "heir-to-the-empire",
+    "title": "Heir to the Empire",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-republic",
+    "inUniverseStart": 9,
+    "inUniverseEnd": 9,
+    "releaseDate": "1991-05",
+    "summary": "Primer libro de la trilogía de Thrawn, de Timothy Zahn: un brillante gran almirante imperial pone en jaque a la joven Nueva República.",
+    "essential": false,
+    "entryPoint": true,
+    "related": [
+      "dark-force-rising",
+      "the-last-command"
+    ],
+    "needsReview": true,
+    "reviewNote": "Carga inicial: verificar años en el universo y fecha de publicación."
+  },
+  {
+    "id": "dark-force-rising",
+    "title": "Dark Force Rising",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-republic",
+    "inUniverseStart": 9,
+    "inUniverseEnd": 9,
+    "releaseDate": "1992-05",
+    "summary": "Segundo libro de la trilogía de Thrawn.",
+    "essential": false,
+    "related": [
+      "heir-to-the-empire",
+      "the-last-command"
+    ],
+    "needsReview": true,
+    "reviewNote": "Carga inicial: verificar años en el universo y fecha de publicación."
+  },
+  {
+    "id": "the-last-command",
+    "title": "The Last Command",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-republic",
+    "inUniverseStart": 9,
+    "inUniverseEnd": 9,
+    "releaseDate": "1993-05",
+    "summary": "Cierre de la trilogía de Thrawn.",
+    "essential": false,
+    "related": [
+      "dark-force-rising"
+    ],
+    "needsReview": true,
+    "reviewNote": "Carga inicial: verificar años en el universo y fecha de publicación."
+  },
+  {
+    "id": "dark-empire",
+    "title": "Dark Empire",
+    "type": "comic",
+    "continuity": "legends",
+    "era": "legends-new-republic",
+    "inUniverseStart": 10,
+    "inUniverseEnd": 10,
+    "releaseDate": "1991-12",
+    "summary": "Cómic de Tom Veitch y Cam Kennedy: el Imperio resurge con una amenaza inesperada, poco después de la trilogía de Thrawn.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Carga inicial: verificar años en el universo y fecha de publicación."
+  },
+  {
+    "id": "vector-prime",
+    "title": "Vector Prime",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-jedi-order",
+    "inUniverseStart": 25,
+    "inUniverseEnd": 25,
+    "releaseDate": "1999-10",
+    "summary": "Primera novela de la serie The New Jedi Order, de R. A. Salvatore: una invasión de fuera de la galaxia lo cambia todo.",
+    "essential": false,
+    "entryPoint": true,
+    "needsReview": true,
+    "reviewNote": "Carga inicial: verificar años en el universo y fecha de publicación."
+  }
+]

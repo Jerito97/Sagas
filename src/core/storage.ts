@@ -1,0 +1,99 @@
+import { useEffect, useState } from 'preact/hooks';
+
+/** Progreso de una saga guardado en el dispositivo. */
+export interface Progress {
+  version: 1;
+  /** id de obra → fecha ISO en que se marcó. */
+  seen: Record<string, string>;
+  /** Orden elegido para "¿Qué sigue?". */
+  order: string | null;
+  /** Récords del quiz por dificultad (fase 4). */
+  quiz: Record<string, number>;
+}
+
+const PREFIX = 'sagas:v1:';
+const empty = (): Progress => ({ version: 1, seen: {}, order: null, quiz: {} });
+const listeners = new Set<() => void>();
+
+function isProgress(x: unknown): x is Progress {
+  const p = x as Progress;
+  return !!p && p.version === 1 && typeof p.seen === 'object' && p.seen !== null && typeof p.quiz === 'object';
+}
+
+export function readProgress(sagaId: string): Progress {
+  try {
+    const raw = localStorage.getItem(PREFIX + sagaId);
+    const parsed = raw ? JSON.parse(raw) : null;
+    return isProgress(parsed) ? { ...empty(), ...parsed } : empty();
+  } catch {
+    return empty();
+  }
+}
+
+export function writeProgress(sagaId: string, p: Progress) {
+  localStorage.setItem(PREFIX + sagaId, JSON.stringify(p));
+  listeners.forEach((l) => l());
+}
+
+export function updateProgress(sagaId: string, fn: (p: Progress) => Progress) {
+  writeProgress(sagaId, fn(readProgress(sagaId)));
+}
+
+export function toggleSeen(sagaId: string, workId: string) {
+  updateProgress(sagaId, (p) => {
+    const seen = { ...p.seen };
+    if (seen[workId]) delete seen[workId];
+    else seen[workId] = new Date().toISOString();
+    return { ...p, seen };
+  });
+}
+
+export function setOrder(sagaId: string, orderId: string) {
+  updateProgress(sagaId, (p) => ({ ...p, order: orderId }));
+}
+
+/** Hook: progreso reactivo (se actualiza al marcar algo o al cambiarlo en otra pestaña). */
+export function useProgress(sagaId: string): Progress {
+  const [p, setP] = useState(() => readProgress(sagaId));
+  useEffect(() => {
+    const update = () => setP(readProgress(sagaId));
+    update();
+    listeners.add(update);
+    window.addEventListener('storage', update);
+    return () => {
+      listeners.delete(update);
+      window.removeEventListener('storage', update);
+    };
+  }, [sagaId]);
+  return p;
+}
+
+/** Archivo de respaldo con el progreso de todas las sagas. */
+export function exportAll(): string {
+  const out: Record<string, Progress> = {};
+  for (let i = 0; i < localStorage.length; i++) {
+    const k = localStorage.key(i)!;
+    if (k.startsWith(PREFIX)) out[k.slice(PREFIX.length)] = readProgress(k.slice(PREFIX.length));
+  }
+  return JSON.stringify({ app: 'sagas', exportedAt: new Date().toISOString(), progress: out }, null, 2);
+}
+
+/** Importa un respaldo. Devuelve false si el archivo no es válido. */
+export function importAll(text: string): boolean {
+  try {
+    const data = JSON.parse(text);
+    if (data?.app !== 'sagas' || typeof data.progress !== 'object') return false;
+    const entries = Object.entries(data.progress as Record<string, unknown>);
+    if (!entries.every(([, p]) => isProgress(p))) return false;
+    for (const [sagaId, p] of entries) localStorage.setItem(PREFIX + sagaId, JSON.stringify(p));
+    listeners.forEach((l) => l());
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+export function resetProgress(sagaId: string) {
+  localStorage.removeItem(PREFIX + sagaId);
+  listeners.forEach((l) => l());
+}

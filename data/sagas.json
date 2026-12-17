@@ -1,0 +1,24 @@
+[
+  {
+    "id": "star-wars",
+    "name": "Star Wars",
+    "tagline": "Explorá · Seguí · Descubrí",
+    "enabled": true,
+    "calendar": "bby-aby",
+    "workTypes": ["film", "series", "animated", "book", "comic", "game"]
+  },
+  {
+    "id": "harry-potter",
+    "name": "Harry Potter",
+    "enabled": false,
+    "calendar": "gregorian",
+    "workTypes": ["film", "book", "special", "game"]
+  },
+  {
+    "id": "lord-of-the-rings",
+    "name": "The Lord of the Rings",
+    "enabled": false,
+    "calendar": "ages",
+    "workTypes": ["film", "book", "series", "animated", "game"]
+  }
+]
