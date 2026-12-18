@@ -16,6 +16,8 @@ import { CharacterDetail } from '../sections/CharacterDetail';
 import { Trees } from '../sections/Trees';
 import { TreeView } from '../sections/TreeView';
 import { Timeline } from '../sections/Timeline';
+import { Search } from '../sections/Search';
+import { Quiz } from '../sections/Quiz';
 import { sagas } from '../core/data';
 import { t } from '../i18n/en';
 
@@ -95,6 +97,16 @@ export function App() {
         <Route path="/:saga/timeline">
           <SagaShell>
             <Timeline />
+          </SagaShell>
+        </Route>
+        <Route path="/:saga/search">
+          <SagaShell>
+            <Search />
+          </SagaShell>
+        </Route>
+        <Route path="/:saga/quiz">
+          <SagaShell>
+            <Quiz />
           </SagaShell>
         </Route>
         <Route path="/:saga/progress">

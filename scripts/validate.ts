@@ -164,6 +164,14 @@ export function validateData(dataDir: string): Report {
       }
     }
 
+    const quiz = (parsed['quiz.json'] ?? []) as unknown as z.infer<(typeof sagaFileSchemas)['quiz.json']>;
+    for (const q of quiz) {
+      for (const r of q.related ?? []) ref(`${saga.id}/quiz.json "${q.id}"`, r, 'related');
+    }
+    const perLevel = ['easy', 'medium', 'hard'].map((d) => quiz.filter((q) => q.difficulty === d && !q.spoiler).length);
+    if (quiz.length && perLevel.some((n) => n < 10))
+      report.warnings.push(`${saga.id}/quiz.json: conviene tener al menos 10 preguntas sin spoilers por dificultad (hay ${perLevel.join(' / ')})`);
+
     for (const o of orders) {
       if (o.kind === 'curated') for (const id of o.items) if (!workIds.has(id)) report.errors.push(`${saga.id}/orders.json "${o.id}": la obra "${id}" no existe`);
       if (o.kind === 'computed') for (const t of o.filter?.types ?? []) if (!saga.workTypes.includes(t)) report.errors.push(`${saga.id}/orders.json "${o.id}": tipo "${t}" no habilitado en la saga`);

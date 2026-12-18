@@ -7,10 +7,19 @@ export interface Progress {
   seen: Record<string, string>;
   /** Orden elegido para "¿Qué sigue?". */
   order: string | null;
-  /** Récords del quiz por dificultad (fase 4). */
-  quiz: Record<string, number>;
+  /** Récords del quiz por dificultad ("easy", "medium", "hard", "mixed"). */
+  quiz: Record<string, QuizRecord>;
   /** Mostrar revelaciones de la trama (alias, relaciones, resúmenes con spoilers). */
   spoilers?: boolean;
+}
+
+export interface QuizRecord {
+  /** Mejor partida: respuestas correctas sobre total. */
+  correct: number;
+  total: number;
+  /** Partidas jugadas en esa dificultad. */
+  played: number;
+  at: string;
 }
 
 const PREFIX = 'sagas:v1:';
@@ -52,6 +61,21 @@ export function toggleSeen(sagaId: string, workId: string) {
 
 export function setOrder(sagaId: string, orderId: string) {
   updateProgress(sagaId, (p) => ({ ...p, order: orderId }));
+}
+
+/** Guarda una partida; devuelve true si es un récord nuevo. */
+export function saveQuizResult(sagaId: string, level: string, correct: number, total: number): boolean {
+  let isRecord = false;
+  updateProgress(sagaId, (p) => {
+    const prev = p.quiz[level];
+    const better = !prev || correct / total > prev.correct / prev.total || (correct / total === prev.correct / prev.total && total > prev.total);
+    isRecord = better && correct > 0;
+    const rec: QuizRecord = better
+      ? { correct, total, played: (prev?.played ?? 0) + 1, at: new Date().toISOString() }
+      : { ...prev!, played: prev!.played + 1 };
+    return { ...p, quiz: { ...p.quiz, [level]: rec } };
+  });
+  return isRecord;
 }
 
 export function setSpoilers(sagaId: string, on: boolean) {

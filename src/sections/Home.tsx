@@ -15,6 +15,7 @@ export function Home() {
   const order = orders.find((o) => o.id === progress.order) ?? null;
   const next = order ? nextUp(resolveOrder(order, works), progress.seen) : null;
   const base = `/${saga.id}`;
+  const bestQuiz = Object.values(progress.quiz).sort((a, b) => b.correct / b.total - a.correct / a.total || b.total - a.total)[0];
 
   return (
     <main class="page home">
@@ -47,6 +48,14 @@ export function Home() {
               <span class="fact-value mono">
                 {stat.done} {t.home.of} {stat.total}
               </span>
+              {bestQuiz && (
+                <>
+                  <span class="fact-label">{t.home.quizRecord}</span>
+                  <span class="fact-value mono">
+                    {bestQuiz.correct}/{bestQuiz.total}
+                  </span>
+                </>
+              )}
             </div>
           </div>
         </Link>
@@ -67,6 +76,14 @@ export function Home() {
           {order && <p class="next-order mono">{order.name}</p>}
         </Link>
       </div>
+
+      <Panel title={t.explore.title}>
+        <div class="rows">
+          {data.trees.length > 0 && <RowLink href={`${base}/trees`} icon="tree" title={t.explore.trees} subtitle={t.explore.treesSub} />}
+          {data.quiz.length > 0 && <RowLink href={`${base}/quiz`} icon="trophy" title={t.explore.quiz} subtitle={t.explore.quizSub} />}
+          <RowLink href={`${base}/progress`} icon="progress" title={t.explore.progress} subtitle={t.explore.progressSub} />
+        </div>
+      </Panel>
     </main>
   );
 }

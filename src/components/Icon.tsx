@@ -25,6 +25,7 @@ const paths: Record<string, string> = {
   users: 'M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21a7 7 0 0 1 14 0M16 3.5a4 4 0 0 1 0 7.5M18 14a6 6 0 0 1 4 7',
   tree: 'M12 3v5M6 13V9h12v4M12 8v5M4 13h4v4H4zM10 13h4v4h-4zM16 13h4v4h-4zM6 17v2M18 17v2',
   clock: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l3.5 2',
+  search: 'M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zM15.5 15.5 20 20',
   alert: 'M12 4 2.5 20h19zM12 10v4M12 17h0',
 };
 

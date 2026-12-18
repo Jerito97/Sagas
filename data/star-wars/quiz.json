@@ -1,0 +1,935 @@
+[
+  {
+    "id": "q-anh-planet",
+    "difficulty": "easy",
+    "question": "On which planet does the story of A New Hope mainly begin?",
+    "options": [
+      "Tatooine",
+      "Hoth",
+      "Endor",
+      "Naboo"
+    ],
+    "answer": 0,
+    "explanation": "Tatooine, the desert world where Luke Skywalker grows up on his uncle and aunt's moisture farm.",
+    "continuity": "canon",
+    "related": [
+      "a-new-hope",
+      "luke-skywalker"
+    ]
+  },
+  {
+    "id": "q-han-ship",
+    "difficulty": "easy",
+    "question": "What is the name of Han Solo's ship?",
+    "options": [
+      "Millennium Falcon",
+      "Ghost",
+      "Razor Crest",
+      "Slave I"
+    ],
+    "answer": 0,
+    "explanation": "The Millennium Falcon, which Han wins from Lando Calrissian.",
+    "continuity": "canon",
+    "related": [
+      "han-solo",
+      "solo"
+    ]
+  },
+  {
+    "id": "q-yoda-saber",
+    "difficulty": "easy",
+    "question": "What color is Yoda's lightsaber?",
+    "options": [
+      "Green",
+      "Blue",
+      "Purple",
+      "Red"
+    ],
+    "answer": 0,
+    "explanation": "Yoda wields a short green blade.",
+    "continuity": "canon",
+    "related": [
+      "yoda"
+    ]
+  },
+  {
+    "id": "q-hoth",
+    "difficulty": "easy",
+    "question": "In The Empire Strikes Back, the Rebels hide on which frozen planet?",
+    "options": [
+      "Hoth",
+      "Jakku",
+      "Crait",
+      "Mustafar"
+    ],
+    "answer": 0,
+    "explanation": "Echo Base is on Hoth, until the Empire finds it.",
+    "continuity": "canon",
+    "related": [
+      "the-empire-strikes-back"
+    ]
+  },
+  {
+    "id": "q-ewoks",
+    "difficulty": "easy",
+    "question": "Which forest moon is home to the Ewoks?",
+    "options": [
+      "Endor",
+      "Yavin 4",
+      "Lothal",
+      "Kashyyyk"
+    ],
+    "answer": 0,
+    "explanation": "The forest moon of Endor, where the final battle of Return of the Jedi takes place.",
+    "continuity": "canon",
+    "related": [
+      "return-of-the-jedi"
+    ]
+  },
+  {
+    "id": "q-mando-ship",
+    "difficulty": "easy",
+    "question": "What is the Mandalorian's ship called in the first two seasons?",
+    "options": [
+      "Razor Crest",
+      "Ghost",
+      "Ebon Hawk",
+      "Tantive IV"
+    ],
+    "answer": 0,
+    "explanation": "The Razor Crest, an old gunship Din Djarin uses for his bounty jobs.",
+    "continuity": "canon",
+    "related": [
+      "the-mandalorian",
+      "din-djarin"
+    ]
+  },
+  {
+    "id": "q-c3po",
+    "difficulty": "easy",
+    "question": "Which droid is a golden protocol droid fluent in over six million forms of communication?",
+    "options": [
+      "C-3PO",
+      "R2-D2",
+      "BB-8",
+      "K-2SO"
+    ],
+    "answer": 0,
+    "explanation": "C-3PO, the anxious protocol droid always next to R2-D2.",
+    "continuity": "canon",
+    "related": [
+      "a-new-hope"
+    ]
+  },
+  {
+    "id": "q-dagobah",
+    "difficulty": "easy",
+    "question": "Who trains Luke Skywalker on Dagobah?",
+    "options": [
+      "Yoda",
+      "Obi-Wan Kenobi",
+      "Qui-Gon Jinn",
+      "Mace Windu"
+    ],
+    "answer": 0,
+    "explanation": "Yoda, living in exile on the swamp planet Dagobah.",
+    "continuity": "canon",
+    "related": [
+      "yoda",
+      "luke-skywalker",
+      "the-empire-strikes-back"
+    ]
+  },
+  {
+    "id": "q-rogue-one-plans",
+    "difficulty": "easy",
+    "question": "What does the team in Rogue One set out to steal?",
+    "options": [
+      "The Death Star plans",
+      "A Jedi holocron",
+      "Kyber crystals",
+      "An Imperial payroll"
+    ],
+    "answer": 0,
+    "explanation": "The plans of the Death Star, which lead straight into A New Hope.",
+    "continuity": "canon",
+    "related": [
+      "rogue-one"
+    ]
+  },
+  {
+    "id": "q-grogu-name",
+    "difficulty": "easy",
+    "question": "What is the name of the small creature the Mandalorian protects?",
+    "options": [
+      "Grogu",
+      "Yaddle",
+      "Babu Frik",
+      "Nubs"
+    ],
+    "answer": 0,
+    "explanation": "Grogu, known for a long time simply as \"the Child\".",
+    "continuity": "canon",
+    "related": [
+      "grogu",
+      "the-mandalorian"
+    ]
+  },
+  {
+    "id": "q-rey-planet",
+    "difficulty": "easy",
+    "question": "On which planet does Rey live at the start of The Force Awakens?",
+    "options": [
+      "Jakku",
+      "Tatooine",
+      "Ahch-To",
+      "Exegol"
+    ],
+    "answer": 0,
+    "explanation": "Jakku, a desert world where she scavenges parts from wrecked ships.",
+    "continuity": "canon",
+    "related": [
+      "rey",
+      "the-force-awakens"
+    ]
+  },
+  {
+    "id": "q-ahsoka-master",
+    "difficulty": "easy",
+    "question": "Whose Padawan is Ahsoka Tano in The Clone Wars?",
+    "options": [
+      "Anakin Skywalker",
+      "Obi-Wan Kenobi",
+      "Plo Koon",
+      "Yoda"
+    ],
+    "answer": 0,
+    "explanation": "Anakin Skywalker, who receives her as an apprentice in The Clone Wars film.",
+    "continuity": "canon",
+    "related": [
+      "ahsoka-tano",
+      "the-clone-wars-film"
+    ]
+  },
+  {
+    "id": "q-ghost-ship",
+    "difficulty": "easy",
+    "question": "What is the name of the ship of the Rebels crew?",
+    "options": [
+      "Ghost",
+      "Phantom Menace",
+      "Home One",
+      "Outrider"
+    ],
+    "answer": 0,
+    "explanation": "The Ghost, a modified freighter piloted by Hera Syndulla.",
+    "continuity": "canon",
+    "related": [
+      "rebels"
+    ]
+  },
+  {
+    "id": "q-kylo-saber",
+    "difficulty": "easy",
+    "question": "What makes Kylo Ren's lightsaber stand out?",
+    "options": [
+      "It has a crossguard",
+      "It is purple",
+      "It has two blades",
+      "It is curved"
+    ],
+    "answer": 0,
+    "explanation": "It is a red blade with two small crossguard vents, unstable like its owner.",
+    "continuity": "canon",
+    "related": [
+      "kylo-ren",
+      "the-force-awakens"
+    ]
+  },
+  {
+    "id": "q-ep1-title",
+    "difficulty": "easy",
+    "question": "What is the title of Episode I?",
+    "options": [
+      "The Phantom Menace",
+      "A New Hope",
+      "The Clone Wars",
+      "Revenge of the Sith"
+    ],
+    "answer": 0,
+    "explanation": "The Phantom Menace (1999), the first of the prequels.",
+    "continuity": "canon",
+    "related": [
+      "the-phantom-menace"
+    ]
+  },
+  {
+    "id": "q-first-film-year",
+    "difficulty": "easy",
+    "question": "In which year was the first Star Wars film released?",
+    "options": [
+      "1977",
+      "1980",
+      "1983",
+      "1999"
+    ],
+    "answer": 0,
+    "explanation": "A New Hope premiered on May 25, 1977.",
+    "continuity": "canon",
+    "related": [
+      "a-new-hope"
+    ]
+  },
+  {
+    "id": "q-padme-planet",
+    "difficulty": "medium",
+    "question": "Which planet does Padmé Amidala rule as queen?",
+    "options": [
+      "Naboo",
+      "Alderaan",
+      "Coruscant",
+      "Mandalore"
+    ],
+    "answer": 0,
+    "explanation": "Naboo, elected queen as a teenager and later its senator.",
+    "continuity": "canon",
+    "related": [
+      "padme-amidala",
+      "the-phantom-menace"
+    ]
+  },
+  {
+    "id": "q-anakin-mother",
+    "difficulty": "medium",
+    "question": "What is the name of Anakin Skywalker's mother?",
+    "options": [
+      "Shmi",
+      "Beru",
+      "Breha",
+      "Jocasta"
+    ],
+    "answer": 0,
+    "explanation": "Shmi Skywalker, who raises Anakin as a slave on Tatooine.",
+    "continuity": "canon",
+    "related": [
+      "shmi-skywalker"
+    ]
+  },
+  {
+    "id": "q-order-66",
+    "difficulty": "medium",
+    "question": "Which order turns the clone troopers against the Jedi?",
+    "options": [
+      "Order 66",
+      "Order 99",
+      "Order 65",
+      "Protocol 13"
+    ],
+    "answer": 0,
+    "explanation": "Order 66, issued at the end of the Clone Wars.",
+    "continuity": "canon",
+    "related": [
+      "revenge-of-the-sith"
+    ]
+  },
+  {
+    "id": "q-kamino",
+    "difficulty": "medium",
+    "question": "On which planet is the clone army created?",
+    "options": [
+      "Kamino",
+      "Geonosis",
+      "Kashyyyk",
+      "Utapau"
+    ],
+    "answer": 0,
+    "explanation": "Kamino, an ocean world where Obi-Wan discovers the clone army.",
+    "continuity": "canon",
+    "related": [
+      "attack-of-the-clones"
+    ]
+  },
+  {
+    "id": "q-maul-saber",
+    "difficulty": "medium",
+    "question": "Which Sith wields a double-bladed lightsaber in The Phantom Menace?",
+    "options": [
+      "Maul",
+      "Dooku",
+      "Vader",
+      "Sidious"
+    ],
+    "answer": 0,
+    "explanation": "Maul, the Zabrak warrior who fights Qui-Gon and Obi-Wan on Naboo.",
+    "continuity": "canon",
+    "related": [
+      "maul",
+      "the-phantom-menace"
+    ]
+  },
+  {
+    "id": "q-bad-batch-name",
+    "difficulty": "medium",
+    "question": "What is the official designation of the Bad Batch?",
+    "options": [
+      "Clone Force 99",
+      "Domino Squad",
+      "501st Legion",
+      "Rogue Squadron"
+    ],
+    "answer": 0,
+    "explanation": "Clone Force 99, a squad of clones with desirable mutations.",
+    "continuity": "canon",
+    "related": [
+      "the-bad-batch"
+    ]
+  },
+  {
+    "id": "q-ezra-master",
+    "difficulty": "medium",
+    "question": "Who is Ezra Bridger's Jedi master?",
+    "options": [
+      "Kanan Jarrus",
+      "Ahsoka Tano",
+      "Obi-Wan Kenobi",
+      "Luke Skywalker"
+    ],
+    "answer": 0,
+    "explanation": "Kanan Jarrus, a survivor of Order 66 who leads the Ghost crew.",
+    "continuity": "canon",
+    "related": [
+      "ezra-bridger",
+      "kanan-jarrus"
+    ]
+  },
+  {
+    "id": "q-ferrix",
+    "difficulty": "medium",
+    "question": "Where does Cassian Andor live at the start of Andor?",
+    "options": [
+      "Ferrix",
+      "Aldhani",
+      "Ghorman",
+      "Scarif"
+    ],
+    "answer": 0,
+    "explanation": "Ferrix, a salvage-yard town with a strong community.",
+    "continuity": "canon",
+    "related": [
+      "andor"
+    ]
+  },
+  {
+    "id": "q-yavin-year",
+    "difficulty": "medium",
+    "question": "In the BBY/ABY calendar, which year is the Battle of Yavin?",
+    "options": [
+      "0",
+      "1",
+      "4",
+      "19"
+    ],
+    "answer": 0,
+    "explanation": "Year 0: everything before it is BBY (\"before the Battle of Yavin\") and everything after is ABY.",
+    "continuity": "canon",
+    "related": [
+      "a-new-hope"
+    ]
+  },
+  {
+    "id": "q-starkiller",
+    "difficulty": "medium",
+    "question": "What is the First Order's planet-sized superweapon called in The Force Awakens?",
+    "options": [
+      "Starkiller Base",
+      "Death Star III",
+      "Eclipse",
+      "The Supremacy"
+    ],
+    "answer": 0,
+    "explanation": "Starkiller Base, built inside a planet.",
+    "continuity": "canon",
+    "related": [
+      "the-force-awakens"
+    ]
+  },
+  {
+    "id": "q-boba-city",
+    "difficulty": "medium",
+    "question": "In The Book of Boba Fett, which city does Boba Fett set out to rule?",
+    "options": [
+      "Mos Espa",
+      "Mos Eisley",
+      "Anchorhead",
+      "Mos Pelgo"
+    ],
+    "answer": 0,
+    "explanation": "Mos Espa, taking over the territory that belonged to Jabba the Hutt.",
+    "continuity": "canon",
+    "related": [
+      "the-book-of-boba-fett"
+    ]
+  },
+  {
+    "id": "q-ahsoka-species",
+    "difficulty": "medium",
+    "question": "What species is Ahsoka Tano?",
+    "options": [
+      "Togruta",
+      "Twi'lek",
+      "Mirialan",
+      "Zabrak"
+    ],
+    "answer": 0,
+    "explanation": "She is a Togruta, recognizable by her montrals and head-tails.",
+    "continuity": "canon",
+    "related": [
+      "ahsoka-tano"
+    ]
+  },
+  {
+    "id": "q-han-homeworld",
+    "difficulty": "medium",
+    "question": "What is Han Solo's homeworld?",
+    "options": [
+      "Corellia",
+      "Tatooine",
+      "Alderaan",
+      "Kessel"
+    ],
+    "answer": 0,
+    "explanation": "Corellia, a shipbuilding world he escapes from in Solo.",
+    "continuity": "canon",
+    "related": [
+      "han-solo",
+      "solo"
+    ]
+  },
+  {
+    "id": "q-mace-saber",
+    "difficulty": "medium",
+    "question": "What color is Mace Windu's lightsaber?",
+    "options": [
+      "Purple",
+      "Green",
+      "Blue",
+      "Yellow"
+    ],
+    "answer": 0,
+    "explanation": "Purple, a color almost unique among the Jedi of the films.",
+    "continuity": "canon",
+    "related": [
+      "mace-windu"
+    ]
+  },
+  {
+    "id": "q-leia-adoptive",
+    "difficulty": "medium",
+    "question": "Who raises Leia as their daughter on Alderaan?",
+    "options": [
+      "Bail and Breha Organa",
+      "Owen and Beru Lars",
+      "Cliegg and Shmi Lars",
+      "Han and Leia"
+    ],
+    "answer": 0,
+    "explanation": "Bail Organa and Queen Breha Organa of Alderaan.",
+    "continuity": "canon",
+    "related": [
+      "bail-organa",
+      "breha-organa",
+      "leia-organa"
+    ]
+  },
+  {
+    "id": "q-kessel-run",
+    "difficulty": "medium",
+    "question": "Which famous run does Han Solo make in Solo?",
+    "options": [
+      "The Kessel Run",
+      "The Corellian Run",
+      "The Hydian Way",
+      "The Perlemian Trade Route"
+    ],
+    "answer": 0,
+    "explanation": "The Kessel Run, which he famously claims to have made in less than twelve parsecs.",
+    "continuity": "canon",
+    "related": [
+      "solo",
+      "han-solo"
+    ]
+  },
+  {
+    "id": "q-cliegg",
+    "difficulty": "hard",
+    "question": "Who frees Shmi Skywalker and marries her?",
+    "options": [
+      "Cliegg Lars",
+      "Owen Lars",
+      "Watto",
+      "Bail Organa"
+    ],
+    "answer": 0,
+    "explanation": "Cliegg Lars, a moisture farmer who later becomes Anakin's stepfather.",
+    "continuity": "canon",
+    "related": [
+      "cliegg-lars",
+      "shmi-skywalker"
+    ]
+  },
+  {
+    "id": "q-depa",
+    "difficulty": "hard",
+    "question": "Who was Caleb Dume's (Kanan Jarrus') Jedi master?",
+    "options": [
+      "Depa Billaba",
+      "Mace Windu",
+      "Luminara Unduli",
+      "Aayla Secura"
+    ],
+    "answer": 0,
+    "explanation": "Depa Billaba, a Council member, killed during Order 66.",
+    "continuity": "canon",
+    "related": [
+      "depa-billaba",
+      "kanan-jarrus",
+      "the-bad-batch"
+    ]
+  },
+  {
+    "id": "q-barriss-master",
+    "difficulty": "hard",
+    "question": "Who was Barriss Offee's master?",
+    "options": [
+      "Luminara Unduli",
+      "Plo Koon",
+      "Yoda",
+      "Shaak Ti"
+    ],
+    "answer": 0,
+    "explanation": "Luminara Unduli, another Mirialan Jedi.",
+    "continuity": "canon",
+    "related": [
+      "barriss-offee",
+      "luminara-unduli"
+    ]
+  },
+  {
+    "id": "q-acolyte-year",
+    "difficulty": "hard",
+    "question": "In which year is The Acolyte set?",
+    "options": [
+      "132 BBY",
+      "232 BBY",
+      "32 BBY",
+      "82 BBY"
+    ],
+    "answer": 0,
+    "explanation": "Around 132 BBY, at the end of the High Republic era.",
+    "continuity": "canon",
+    "related": [
+      "the-acolyte"
+    ]
+  },
+  {
+    "id": "q-aldhani",
+    "difficulty": "hard",
+    "question": "In Andor, on which planet do the rebels steal an Imperial payroll?",
+    "options": [
+      "Aldhani",
+      "Ferrix",
+      "Narkina 5",
+      "Morlana One"
+    ],
+    "answer": 0,
+    "explanation": "Aldhani, during an important local festival.",
+    "continuity": "canon",
+    "related": [
+      "andor"
+    ]
+  },
+  {
+    "id": "q-plagueis",
+    "difficulty": "hard",
+    "question": "Who was Darth Sidious' Sith master?",
+    "options": [
+      "Darth Plagueis",
+      "Darth Bane",
+      "Darth Tyranus",
+      "Darth Maul"
+    ],
+    "answer": 0,
+    "explanation": "Darth Plagueis, a Muun obsessed with controlling life and death.",
+    "continuity": "canon",
+    "related": [
+      "darth-plagueis"
+    ]
+  },
+  {
+    "id": "q-serenno",
+    "difficulty": "hard",
+    "question": "What is Count Dooku's home planet?",
+    "options": [
+      "Serenno",
+      "Stewjon",
+      "Dathomir",
+      "Haruun Kal"
+    ],
+    "answer": 0,
+    "explanation": "Serenno, where he holds the title of count.",
+    "continuity": "canon",
+    "related": [
+      "dooku"
+    ]
+  },
+  {
+    "id": "q-din-home",
+    "difficulty": "hard",
+    "question": "What is Din Djarin's home planet, where he lived as a child?",
+    "options": [
+      "Aq Vetina",
+      "Mandalore",
+      "Concordia",
+      "Nevarro"
+    ],
+    "answer": 0,
+    "explanation": "Aq Vetina, where he was rescued as a child by Mandalorians.",
+    "continuity": "canon",
+    "related": [
+      "din-djarin",
+      "the-mandalorian"
+    ]
+  },
+  {
+    "id": "q-grogu-age",
+    "difficulty": "hard",
+    "question": "About how old is Grogu in The Mandalorian?",
+    "options": [
+      "50 years",
+      "5 years",
+      "200 years",
+      "900 years"
+    ],
+    "answer": 0,
+    "explanation": "Around 50 years old, still a child by his species' standards.",
+    "continuity": "canon",
+    "related": [
+      "grogu",
+      "the-mandalorian"
+    ]
+  },
+  {
+    "id": "q-rots-year",
+    "difficulty": "hard",
+    "question": "In which year is Revenge of the Sith set?",
+    "options": [
+      "19 BBY",
+      "22 BBY",
+      "32 BBY",
+      "0 BBY"
+    ],
+    "answer": 0,
+    "explanation": "19 BBY, three years after Attack of the Clones.",
+    "continuity": "canon",
+    "related": [
+      "revenge-of-the-sith"
+    ]
+  },
+  {
+    "id": "q-lost-missions",
+    "difficulty": "hard",
+    "question": "Which season of The Clone Wars was released as \"The Lost Missions\"?",
+    "options": [
+      "Season 6",
+      "Season 5",
+      "Season 7",
+      "Season 4"
+    ],
+    "answer": 0,
+    "explanation": "Season 6, released on Netflix in 2014 after the show was cancelled.",
+    "continuity": "canon",
+    "related": [
+      "the-clone-wars"
+    ]
+  },
+  {
+    "id": "q-andor-s2-jump",
+    "difficulty": "hard",
+    "question": "In Andor season 2, how much time passes between each block of three episodes?",
+    "options": [
+      "About a year",
+      "A week",
+      "A month",
+      "Five years"
+    ],
+    "answer": 0,
+    "explanation": "About a year per block, until the eve of Rogue One.",
+    "continuity": "canon",
+    "related": [
+      "andor"
+    ]
+  },
+  {
+    "id": "q-stepbrother",
+    "difficulty": "hard",
+    "question": "How is Owen Lars related to Anakin Skywalker?",
+    "options": [
+      "Stepbrother",
+      "Cousin",
+      "Uncle",
+      "Half-brother"
+    ],
+    "answer": 0,
+    "explanation": "Owen is Cliegg Lars' son, so Anakin's stepbrother once Cliegg marries Shmi.",
+    "continuity": "canon",
+    "related": [
+      "owen-lars",
+      "anakin-skywalker"
+    ]
+  },
+  {
+    "id": "q-clone-wars-film-year",
+    "difficulty": "hard",
+    "question": "In which year did the animated film The Clone Wars premiere in theaters?",
+    "options": [
+      "2008",
+      "2005",
+      "2010",
+      "2012"
+    ],
+    "answer": 0,
+    "explanation": "August 2008, a few weeks before the series began.",
+    "continuity": "canon",
+    "related": [
+      "the-clone-wars-film"
+    ]
+  },
+  {
+    "id": "q-mando-premiere",
+    "difficulty": "hard",
+    "question": "Which series premiered on the launch of Disney+ in November 2019?",
+    "options": [
+      "The Mandalorian",
+      "Andor",
+      "The Bad Batch",
+      "Resistance"
+    ],
+    "answer": 0,
+    "explanation": "The Mandalorian, on November 12, 2019.",
+    "continuity": "canon",
+    "related": [
+      "the-mandalorian"
+    ]
+  },
+  {
+    "id": "q-sabine-homeworld",
+    "difficulty": "hard",
+    "question": "What is Sabine Wren's homeworld?",
+    "options": [
+      "Krownest",
+      "Mandalore",
+      "Concord Dawn",
+      "Lothal"
+    ],
+    "answer": 0,
+    "explanation": "Krownest, home of Clan Wren.",
+    "continuity": "canon",
+    "related": [
+      "sabine-wren"
+    ]
+  },
+  {
+    "id": "q-vader-father",
+    "difficulty": "easy",
+    "question": "Who is Luke Skywalker's father?",
+    "options": [
+      "Anakin Skywalker",
+      "Obi-Wan Kenobi",
+      "Owen Lars",
+      "Bail Organa"
+    ],
+    "answer": 0,
+    "explanation": "Anakin Skywalker, who became Darth Vader.",
+    "continuity": "canon",
+    "related": [
+      "anakin-skywalker",
+      "the-empire-strikes-back"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "q-alderaan",
+    "difficulty": "medium",
+    "question": "Which planet does the Death Star destroy in A New Hope?",
+    "options": [
+      "Alderaan",
+      "Yavin 4",
+      "Hosnian Prime",
+      "Scarif"
+    ],
+    "answer": 0,
+    "explanation": "Alderaan, Leia's home planet.",
+    "continuity": "canon",
+    "related": [
+      "a-new-hope",
+      "leia-organa"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "q-sidious-identity",
+    "difficulty": "medium",
+    "question": "Who is Darth Sidious?",
+    "options": [
+      "Sheev Palpatine",
+      "Count Dooku",
+      "Snoke",
+      "Darth Plagueis"
+    ],
+    "answer": 0,
+    "explanation": "Darth Sidious is Sheev Palpatine, the senator who becomes Chancellor and then Emperor.",
+    "continuity": "canon",
+    "related": [
+      "palpatine"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "q-kylo-identity",
+    "difficulty": "medium",
+    "question": "What is Kylo Ren's birth name?",
+    "options": [
+      "Ben Solo",
+      "Ben Skywalker",
+      "Jacen Solo",
+      "Kylo Organa"
+    ],
+    "answer": 0,
+    "explanation": "Ben Solo, son of Han Solo and Leia Organa.",
+    "continuity": "canon",
+    "related": [
+      "kylo-ren"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "q-rey-grandfather",
+    "difficulty": "hard",
+    "question": "Who is Rey's grandfather?",
+    "options": [
+      "Palpatine",
+      "Luke Skywalker",
+      "Obi-Wan Kenobi",
+      "Snoke"
+    ],
+    "answer": 0,
+    "explanation": "Sheev Palpatine, revealed in The Rise of Skywalker.",
+    "continuity": "canon",
+    "related": [
+      "rey",
+      "palpatine",
+      "the-rise-of-skywalker"
+    ],
+    "spoiler": true
+  }
+]

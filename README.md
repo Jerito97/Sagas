@@ -34,6 +34,7 @@ data/
     relations.json         familia y maestro/aprendiz
     trees.json             árboles a dibujar
     timeline.json          sucesos de la línea de tiempo
+    quiz.json              preguntas del quiz
 src/
   app/        shell, ruteo (hash), contexto de saga, tab bar
   core/       esquemas (Zod), calendario, carga de datos, órdenes, progreso
@@ -211,6 +212,30 @@ Cada entrada es una relación entre dos personajes (no llevan `id`):
 - Ojo con los spoilers indirectos: un suceso visible no debería etiquetar a un personaje cuya presencia revela un giro (por ejemplo, Anakin en un suceso donde aparece Vader). Hay un test que lo controla para Anakin.
 - "Events + works" mezcla en la línea las obras según su `inUniverseStart`.
 
+## `quiz.json`: preguntas del quiz
+
+```jsonc
+{
+  "id": "q-han-ship",                  // único en toda la saga (por eso el prefijo q-)
+  "difficulty": "easy",                // easy | medium | hard
+  "question": "What is the name of Han Solo's ship?",
+  "options": ["Millennium Falcon", "Ghost", "Razor Crest", "Slave I"],  // 2 a 6
+  "answer": 0,                         // índice (desde 0) de la correcta; la app mezcla el orden
+  "explanation": "…",                  // opcional: se muestra después de responder
+  "continuity": "canon",
+  "spoiler": false,                    // true: solo entra con "Spoilers on"
+  "related": ["han-solo", "solo"]      // opcional: botones a fichas de obras o personajes
+}
+```
+
+- Cada partida son 10 preguntas al azar del nivel elegido (o de todos, en "Mixed").
+- El récord por nivel se guarda en el dispositivo; el mejor aparece en el inicio.
+- El validador avisa si un nivel tiene menos de 10 preguntas sin spoilers.
+
+## Buscador
+
+No necesita datos propios: indexa obras, personajes, sucesos, eras y árboles (y más adelante facciones, planetas, naves y glosario). Tolera errores de tipeo y acentos. Sin spoilers no indexa `spoilerAliases`, `spoilerSummary` ni sucesos con `spoiler: true`.
+
 ## Sumar una saga nueva
 
 1. Entrada en `data/sagas.json` (con `enabled: false` mientras se arma).
@@ -219,4 +244,4 @@ Cada entrada es una relación entre dos personajes (no llevan `id`):
 4. `src/sagas/<id>/Hero.tsx` (arte de cabecera), registrado en `src/sagas/index.ts`.
 5. Si hace falta, un calendario nuevo en `src/core/calendar`.
 
-Próximos archivos (fases siguientes): `factions.json`, `planets.json`, `ships.json`, `glossary.json`, `quiz.json`. Su esquema se documenta acá cuando entren.
+Próximos archivos (fases siguientes): `factions.json`, `planets.json`, `ships.json`, `glossary.json`. Su esquema se documenta acá cuando entren.

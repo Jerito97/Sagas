@@ -1,5 +1,5 @@
 import sagasJson from '../../data/sagas.json';
-import type { Character, Era, Order, Relation, Saga, TimelineEvent, Tree, Work } from './schema';
+import type { Character, Era, Order, Question, Relation, Saga, TimelineEvent, Tree, Work } from './schema';
 import { eraForYear } from './eras';
 import { getCalendar, type Calendar } from './calendar';
 
@@ -21,6 +21,7 @@ export interface SagaData {
   trees: Tree[];
   /** Sucesos ordenados, con la era ya resuelta. */
   timeline: (TimelineEvent & { eraId: string | null })[];
+  quiz: Question[];
 }
 
 // Cada JSON queda en su propio chunk: una saga no carga los datos de otra.
@@ -47,7 +48,10 @@ export function loadSaga(sagaId: string): Promise<SagaData> {
         load<Relation>(sagaId, 'relations.json'),
         load<Tree>(sagaId, 'trees.json'),
       ]);
-      const timelineRaw = await load<TimelineEvent>(sagaId, 'timeline.json');
+      const [timelineRaw, quiz] = await Promise.all([
+        load<TimelineEvent>(sagaId, 'timeline.json'),
+        load<Question>(sagaId, 'quiz.json'),
+      ]);
       const timeline = timelineRaw
         .map((ev) => ({ ...ev, eraId: ev.era ?? eraForYear(ev.year, ev.continuity, eras)?.id ?? null }))
         .sort((a, b) => a.year - b.year || (a.order ?? 0) - (b.order ?? 0));
@@ -69,6 +73,7 @@ export function loadSaga(sagaId: string): Promise<SagaData> {
         relations,
         trees,
         timeline,
+        quiz,
       };
     })();
     cache.set(sagaId, p);
