@@ -902,5 +902,783 @@
     "entryPoint": true,
     "needsReview": true,
     "reviewNote": "Initial entry: verify in-universe years and publication date."
+  },
+  {
+    "id": "light-of-the-jedi",
+    "title": "The High Republic: Light of the Jedi",
+    "type": "book",
+    "continuity": "canon",
+    "era": "high-republic",
+    "inUniverseStart": -232,
+    "inUniverseEnd": -232,
+    "releaseDate": "2021-01-05",
+    "creators": [
+      "Charles Soule"
+    ],
+    "summary": "A hyperspace disaster rains debris across a frontier system, and the Jedi of a confident, expanding Republic race to save lives — then discover the catastrophe was no accident. The opening novel of the High Republic era.",
+    "essential": false,
+    "entryPoint": true,
+    "related": [
+      "the-rising-storm",
+      "the-fallen-star"
+    ]
+  },
+  {
+    "id": "the-rising-storm",
+    "title": "The High Republic: The Rising Storm",
+    "type": "book",
+    "continuity": "canon",
+    "era": "high-republic",
+    "inUniverseStart": -232,
+    "inUniverseEnd": -232,
+    "releaseDate": "2021-06-29",
+    "creators": [
+      "Cavan Scott"
+    ],
+    "summary": "A grand Republic fair meant to celebrate unity becomes a target for the marauding Nihil.",
+    "essential": false,
+    "related": [
+      "light-of-the-jedi",
+      "the-fallen-star"
+    ]
+  },
+  {
+    "id": "the-fallen-star",
+    "title": "The High Republic: The Fallen Star",
+    "type": "book",
+    "continuity": "canon",
+    "era": "high-republic",
+    "inUniverseStart": -231,
+    "inUniverseEnd": -231,
+    "releaseDate": "2022-01-04",
+    "creators": [
+      "Claudia Gray"
+    ],
+    "summary": "The Starlight Beacon, symbol of the Republic's reach into the frontier, faces its darkest hour. Closes the first wave of the High Republic.",
+    "essential": false,
+    "related": [
+      "the-rising-storm"
+    ],
+    "needsReview": true,
+    "reviewNote": "Check in-universe year (around 231 BBY)."
+  },
+  {
+    "id": "convergence",
+    "title": "The High Republic: Convergence",
+    "type": "book",
+    "continuity": "canon",
+    "era": "high-republic",
+    "inUniverseStart": -382,
+    "inUniverseEnd": -382,
+    "releaseDate": "2022-11-15",
+    "creators": [
+      "Zoraida Córdova"
+    ],
+    "summary": "Two feuding planets in the same system try for peace with Jedi help, a century and a half before the first wave. Opens the second wave of the High Republic.",
+    "essential": false,
+    "related": [
+      "cataclysm"
+    ]
+  },
+  {
+    "id": "cataclysm",
+    "title": "The High Republic: Cataclysm",
+    "type": "book",
+    "continuity": "canon",
+    "era": "high-republic",
+    "inUniverseStart": -382,
+    "inUniverseEnd": -382,
+    "releaseDate": "2023-04-04",
+    "creators": [
+      "Lydia Kang"
+    ],
+    "summary": "The fragile peace between Eiram and E'ronoh is tested as the Path of the Open Hand gains influence.",
+    "essential": false,
+    "related": [
+      "convergence"
+    ],
+    "needsReview": true,
+    "reviewNote": "Check in-universe year."
+  },
+  {
+    "id": "thrawn-ascendancy-chaos-rising",
+    "title": "Thrawn Ascendancy: Chaos Rising",
+    "type": "book",
+    "continuity": "canon",
+    "era": "fall-of-the-jedi",
+    "inUniverseStart": -49,
+    "inUniverseEnd": -49,
+    "releaseDate": "2020-09-01",
+    "creators": [
+      "Timothy Zahn"
+    ],
+    "summary": "Long before he serves the Empire, a young Thrawn defends the Chiss Ascendancy in the Unknown Regions. First of a trilogy that can be read without knowing the rest of the saga.",
+    "essential": false,
+    "related": [
+      "thrawn-ascendancy-greater-good",
+      "thrawn-ascendancy-lesser-evil"
+    ],
+    "needsReview": true,
+    "reviewNote": "Check in-universe years (set decades before The Phantom Menace; dates in sources vary)."
+  },
+  {
+    "id": "thrawn-ascendancy-greater-good",
+    "title": "Thrawn Ascendancy: Greater Good",
+    "type": "book",
+    "continuity": "canon",
+    "era": "fall-of-the-jedi",
+    "inUniverseStart": -49,
+    "inUniverseEnd": -49,
+    "releaseDate": "2021-04-27",
+    "creators": [
+      "Timothy Zahn"
+    ],
+    "summary": "Thrawn untangles a conspiracy that pits the great Chiss families against each other.",
+    "essential": false,
+    "related": [
+      "thrawn-ascendancy-chaos-rising",
+      "thrawn-ascendancy-lesser-evil"
+    ],
+    "needsReview": true,
+    "reviewNote": "Check in-universe years."
+  },
+  {
+    "id": "thrawn-ascendancy-lesser-evil",
+    "title": "Thrawn Ascendancy: Lesser Evil",
+    "type": "book",
+    "continuity": "canon",
+    "era": "fall-of-the-jedi",
+    "inUniverseStart": -49,
+    "inUniverseEnd": -49,
+    "releaseDate": "2021-11-16",
+    "creators": [
+      "Timothy Zahn"
+    ],
+    "summary": "The Ascendancy trilogy closes as Thrawn confronts the threat behind the chaos — and his own future.",
+    "essential": false,
+    "related": [
+      "thrawn-ascendancy-greater-good"
+    ],
+    "needsReview": true,
+    "reviewNote": "Check in-universe years."
+  },
+  {
+    "id": "master-and-apprentice",
+    "title": "Master and Apprentice",
+    "type": "book",
+    "continuity": "canon",
+    "era": "fall-of-the-jedi",
+    "inUniverseStart": -40,
+    "inUniverseEnd": -40,
+    "releaseDate": "2019-04-16",
+    "creators": [
+      "Claudia Gray"
+    ],
+    "summary": "Qui-Gon Jinn is offered a seat on the Jedi Council just as his relationship with his young Padawan, Obi-Wan, is at its most strained.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Check in-universe year (around 40 BBY)."
+  },
+  {
+    "id": "queens-peril",
+    "title": "Queen's Peril",
+    "type": "book",
+    "continuity": "canon",
+    "era": "fall-of-the-jedi",
+    "inUniverseStart": -33,
+    "inUniverseEnd": -32,
+    "releaseDate": "2020-06-02",
+    "creators": [
+      "E. K. Johnston"
+    ],
+    "summary": "How a fourteen-year-old Padmé becomes Queen of Naboo and how her loyal handmaidens are chosen.",
+    "essential": false,
+    "related": [
+      "queens-shadow",
+      "queens-hope"
+    ]
+  },
+  {
+    "id": "queens-shadow",
+    "title": "Queen's Shadow",
+    "type": "book",
+    "continuity": "canon",
+    "era": "fall-of-the-jedi",
+    "inUniverseStart": -28,
+    "inUniverseEnd": -28,
+    "releaseDate": "2019-03-05",
+    "creators": [
+      "E. K. Johnston"
+    ],
+    "summary": "Padmé steps down as queen and learns the rules of a new battlefield: the Galactic Senate.",
+    "essential": false,
+    "related": [
+      "queens-peril",
+      "queens-hope"
+    ]
+  },
+  {
+    "id": "queens-hope",
+    "title": "Queen's Hope",
+    "type": "book",
+    "continuity": "canon",
+    "era": "fall-of-the-jedi",
+    "inUniverseStart": -22,
+    "inUniverseEnd": -22,
+    "releaseDate": "2022-04-05",
+    "creators": [
+      "E. K. Johnston"
+    ],
+    "summary": "Newly and secretly married, Padmé and her handmaidens navigate the first year of the Clone Wars.",
+    "essential": false,
+    "related": [
+      "queens-shadow"
+    ]
+  },
+  {
+    "id": "brotherhood",
+    "title": "Brotherhood",
+    "type": "book",
+    "continuity": "canon",
+    "era": "fall-of-the-jedi",
+    "inUniverseStart": -22,
+    "inUniverseEnd": -22,
+    "releaseDate": "2022-05-10",
+    "creators": [
+      "Mike Chen"
+    ],
+    "summary": "Early in the Clone Wars, Obi-Wan and Anakin face a bombing on a neutral world as their bond shifts from master and student to equals.",
+    "essential": false
+  },
+  {
+    "id": "dark-disciple",
+    "title": "Dark Disciple",
+    "type": "book",
+    "continuity": "canon",
+    "era": "fall-of-the-jedi",
+    "inUniverseStart": -20,
+    "inUniverseEnd": -20,
+    "releaseDate": "2015-07-07",
+    "creators": [
+      "Christie Golden"
+    ],
+    "summary": "The Jedi Council approves a desperate plan to assassinate Count Dooku, pairing Quinlan Vos with Asajj Ventress. Adapted from unfinished Clone Wars scripts.",
+    "essential": false
+  },
+  {
+    "id": "catalyst",
+    "title": "Catalyst: A Rogue One Novel",
+    "type": "book",
+    "continuity": "canon",
+    "era": "fall-of-the-jedi",
+    "inUniverseStart": -22,
+    "inUniverseEnd": -13,
+    "releaseDate": "2016-11-15",
+    "creators": [
+      "James Luceno"
+    ],
+    "summary": "Scientist Galen Erso is drawn into a secret weapons project by his ambitious old friend Orson Krennic. A prequel to Rogue One.",
+    "essential": false,
+    "related": [
+      "rogue-one"
+    ],
+    "needsReview": true,
+    "reviewNote": "Check in-universe span."
+  },
+  {
+    "id": "ahsoka-novel",
+    "title": "Ahsoka",
+    "type": "book",
+    "continuity": "canon",
+    "era": "reign-of-the-empire",
+    "inUniverseStart": -18,
+    "inUniverseEnd": -18,
+    "releaseDate": "2016-10-11",
+    "creators": [
+      "E. K. Johnston"
+    ],
+    "summary": "A year after Order 66, Ahsoka Tano hides on a farming moon and tries to stay out of the Empire's way.",
+    "essential": false,
+    "related": [
+      "ahsoka"
+    ]
+  },
+  {
+    "id": "tarkin",
+    "title": "Tarkin",
+    "type": "book",
+    "continuity": "canon",
+    "era": "reign-of-the-empire",
+    "inUniverseStart": -14,
+    "inUniverseEnd": -14,
+    "releaseDate": "2014-11-04",
+    "creators": [
+      "James Luceno"
+    ],
+    "summary": "Governor Tarkin and Darth Vader hunt the dissidents who stole his personal ship. A portrait of the Empire's rising strategist.",
+    "essential": false
+  },
+  {
+    "id": "lords-of-the-sith",
+    "title": "Lords of the Sith",
+    "type": "book",
+    "continuity": "canon",
+    "era": "reign-of-the-empire",
+    "inUniverseStart": -14,
+    "inUniverseEnd": -14,
+    "releaseDate": "2015-04-28",
+    "creators": [
+      "Paul S. Kemp"
+    ],
+    "summary": "Vader and the Emperor are stranded on Ryloth when a Twi'lek resistance movement springs an ambush.",
+    "essential": false
+  },
+  {
+    "id": "a-new-dawn",
+    "title": "A New Dawn",
+    "type": "book",
+    "continuity": "canon",
+    "era": "reign-of-the-empire",
+    "inUniverseStart": -11,
+    "inUniverseEnd": -11,
+    "releaseDate": "2014-09-02",
+    "creators": [
+      "John Jackson Miller"
+    ],
+    "summary": "Before Rebels, a drifter named Kanan and a pilot named Hera meet while sabotaging an Imperial plot. The first novel of the new canon.",
+    "essential": false,
+    "related": [
+      "rebels"
+    ],
+    "entryPoint": true
+  },
+  {
+    "id": "thrawn-novel",
+    "title": "Thrawn",
+    "type": "book",
+    "continuity": "canon",
+    "era": "reign-of-the-empire",
+    "inUniverseStart": -19,
+    "inUniverseEnd": -2,
+    "releaseDate": "2017-04-11",
+    "creators": [
+      "Timothy Zahn"
+    ],
+    "summary": "The rise of a Chiss exile through the ranks of the Imperial Navy, from cadet to Grand Admiral.",
+    "essential": false,
+    "related": [
+      "thrawn-alliances",
+      "thrawn-treason",
+      "rebels"
+    ],
+    "entryPoint": true,
+    "needsReview": true,
+    "reviewNote": "Check in-universe span."
+  },
+  {
+    "id": "thrawn-alliances",
+    "title": "Thrawn: Alliances",
+    "type": "book",
+    "continuity": "canon",
+    "era": "reign-of-the-empire",
+    "inUniverseStart": -2,
+    "inUniverseEnd": -2,
+    "releaseDate": "2018-07-24",
+    "creators": [
+      "Timothy Zahn"
+    ],
+    "summary": "Thrawn and Darth Vader are sent on a joint mission, while flashbacks show Thrawn crossing paths with Anakin Skywalker in the Clone Wars.",
+    "essential": false,
+    "related": [
+      "thrawn-novel",
+      "thrawn-treason"
+    ],
+    "needsReview": true,
+    "reviewNote": "Check in-universe year."
+  },
+  {
+    "id": "thrawn-treason",
+    "title": "Thrawn: Treason",
+    "type": "book",
+    "continuity": "canon",
+    "era": "reign-of-the-empire",
+    "inUniverseStart": -1,
+    "inUniverseEnd": -1,
+    "releaseDate": "2019-07-23",
+    "creators": [
+      "Timothy Zahn"
+    ],
+    "summary": "Thrawn is caught between his loyalty to the Empire and a threat to his own people.",
+    "essential": false,
+    "related": [
+      "thrawn-alliances"
+    ],
+    "needsReview": true,
+    "reviewNote": "Check in-universe year."
+  },
+  {
+    "id": "leia-princess-of-alderaan",
+    "title": "Leia, Princess of Alderaan",
+    "type": "book",
+    "continuity": "canon",
+    "era": "reign-of-the-empire",
+    "inUniverseStart": -3,
+    "inUniverseEnd": -3,
+    "releaseDate": "2017-09-01",
+    "creators": [
+      "Claudia Gray"
+    ],
+    "summary": "At sixteen, Leia begins the challenges that will make her heir to the throne — and uncovers her parents' secret.",
+    "essential": false
+  },
+  {
+    "id": "lost-stars",
+    "title": "Lost Stars",
+    "type": "book",
+    "continuity": "canon",
+    "era": "age-of-rebellion",
+    "inUniverseStart": -11,
+    "inUniverseEnd": 5,
+    "releaseDate": "2015-09-04",
+    "creators": [
+      "Claudia Gray"
+    ],
+    "summary": "Two childhood friends from a remote world end up on opposite sides of the war, one in the Imperial Navy and one in the Rebellion. A love story told across the original trilogy.",
+    "essential": false,
+    "entryPoint": true
+  },
+  {
+    "id": "heir-to-the-jedi",
+    "title": "Heir to the Jedi",
+    "type": "book",
+    "continuity": "canon",
+    "era": "age-of-rebellion",
+    "inUniverseStart": 0,
+    "inUniverseEnd": 0,
+    "releaseDate": "2015-03-03",
+    "creators": [
+      "Kevin Hearne"
+    ],
+    "summary": "Shortly after the Battle of Yavin, Luke takes on a rescue mission and tries to learn the Force on his own.",
+    "essential": false
+  },
+  {
+    "id": "aftermath",
+    "title": "Aftermath",
+    "type": "book",
+    "continuity": "canon",
+    "era": "age-of-rebellion",
+    "inUniverseStart": 4,
+    "inUniverseEnd": 4,
+    "releaseDate": "2015-09-04",
+    "creators": [
+      "Chuck Wendig"
+    ],
+    "summary": "After the second Death Star falls, a pilot, her son and a band of misfits stumble onto a secret meeting of Imperial leaders.",
+    "essential": false,
+    "related": [
+      "aftermath-life-debt",
+      "aftermath-empires-end"
+    ]
+  },
+  {
+    "id": "aftermath-life-debt",
+    "title": "Aftermath: Life Debt",
+    "type": "book",
+    "continuity": "canon",
+    "era": "age-of-rebellion",
+    "inUniverseStart": 4,
+    "inUniverseEnd": 4,
+    "releaseDate": "2016-07-12",
+    "creators": [
+      "Chuck Wendig"
+    ],
+    "summary": "Norra Wexley's crew is sent after Han Solo, who has gone missing on a mission to free Kashyyyk.",
+    "essential": false,
+    "related": [
+      "aftermath",
+      "aftermath-empires-end"
+    ]
+  },
+  {
+    "id": "aftermath-empires-end",
+    "title": "Aftermath: Empire's End",
+    "type": "book",
+    "continuity": "canon",
+    "era": "new-republic",
+    "inUniverseStart": 5,
+    "inUniverseEnd": 5,
+    "releaseDate": "2017-02-21",
+    "creators": [
+      "Chuck Wendig"
+    ],
+    "summary": "The war's last great battle comes to the desert world of Jakku.",
+    "essential": false,
+    "related": [
+      "aftermath-life-debt",
+      "jakku"
+    ]
+  },
+  {
+    "id": "shadow-of-the-sith",
+    "title": "Shadow of the Sith",
+    "type": "book",
+    "continuity": "canon",
+    "era": "new-republic",
+    "inUniverseStart": 21,
+    "inUniverseEnd": 21,
+    "releaseDate": "2022-06-28",
+    "creators": [
+      "Adam Christopher"
+    ],
+    "summary": "Luke Skywalker and Lando Calrissian follow a trail of dark visions toward a hidden Sith world.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Check in-universe year."
+  },
+  {
+    "id": "bloodline",
+    "title": "Bloodline",
+    "type": "book",
+    "continuity": "canon",
+    "era": "new-republic",
+    "inUniverseStart": 28,
+    "inUniverseEnd": 28,
+    "releaseDate": "2016-05-03",
+    "creators": [
+      "Claudia Gray"
+    ],
+    "summary": "Senator Leia Organa investigates a criminal cartel as the New Republic Senate splits into bitter factions — and a secret from her past threatens to come out.",
+    "essential": false,
+    "entryPoint": true
+  },
+  {
+    "id": "phasma",
+    "title": "Phasma",
+    "type": "book",
+    "continuity": "canon",
+    "era": "rise-of-the-first-order",
+    "inUniverseStart": 34,
+    "inUniverseEnd": 34,
+    "releaseDate": "2017-09-01",
+    "creators": [
+      "Delilah S. Dawson"
+    ],
+    "summary": "A captured Resistance spy pieces together the brutal origin of the First Order's chrome-armored captain.",
+    "essential": false
+  },
+  {
+    "id": "resistance-reborn",
+    "title": "Resistance Reborn",
+    "type": "book",
+    "continuity": "canon",
+    "era": "rise-of-the-first-order",
+    "inUniverseStart": 34,
+    "inUniverseEnd": 35,
+    "releaseDate": "2019-11-05",
+    "creators": [
+      "Rebecca Roanhorse"
+    ],
+    "summary": "After The Last Jedi, Leia, Poe and the survivors try to rebuild the Resistance from almost nothing.",
+    "essential": false
+  },
+  {
+    "id": "splinter-of-the-minds-eye",
+    "title": "Splinter of the Mind's Eye",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rebellion",
+    "inUniverseStart": 2,
+    "inUniverseEnd": 2,
+    "releaseDate": "1978-02",
+    "creators": [
+      "Alan Dean Foster"
+    ],
+    "summary": "Luke and Leia crash on a swampy world and hunt for a Force-powered crystal. The very first Star Wars novel after the original film.",
+    "essential": false
+  },
+  {
+    "id": "shatterpoint",
+    "title": "Shatterpoint",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rise-of-the-empire",
+    "inUniverseStart": -22,
+    "inUniverseEnd": -22,
+    "releaseDate": "2003-06-03",
+    "creators": [
+      "Matthew Stover"
+    ],
+    "summary": "Mace Windu returns to his jungle homeworld to find a former student who may have fallen to the dark side.",
+    "essential": false
+  },
+  {
+    "id": "labyrinth-of-evil",
+    "title": "Labyrinth of Evil",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rise-of-the-empire",
+    "inUniverseStart": -19,
+    "inUniverseEnd": -19,
+    "releaseDate": "2005-01-25",
+    "creators": [
+      "James Luceno"
+    ],
+    "summary": "Obi-Wan and Anakin close in on the Sith Lord behind the war, leading straight into Revenge of the Sith.",
+    "essential": false
+  },
+  {
+    "id": "darth-plagueis-legends",
+    "title": "Darth Plagueis",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rise-of-the-empire",
+    "inUniverseStart": -67,
+    "inUniverseEnd": -32,
+    "releaseDate": "2012-01-10",
+    "creators": [
+      "James Luceno"
+    ],
+    "summary": "The story of the Sith Lord who trained Palpatine, and of how the master and his apprentice plotted to seize the galaxy.",
+    "essential": false,
+    "entryPoint": true
+  },
+  {
+    "id": "kenobi-legends",
+    "title": "Kenobi",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rise-of-the-empire",
+    "inUniverseStart": -19,
+    "inUniverseEnd": -19,
+    "releaseDate": "2013-08-27",
+    "creators": [
+      "John Jackson Miller"
+    ],
+    "summary": "Freshly exiled on Tatooine, Obi-Wan tries to stay hidden but gets drawn into a conflict between settlers and Tusken Raiders. Written like a frontier western.",
+    "essential": false,
+    "entryPoint": true
+  },
+  {
+    "id": "the-paradise-snare",
+    "title": "The Paradise Snare",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rise-of-the-empire",
+    "inUniverseStart": -10,
+    "inUniverseEnd": -10,
+    "releaseDate": "1997-06",
+    "creators": [
+      "A. C. Crispin"
+    ],
+    "summary": "A teenage Han Solo escapes a life of thievery and falls for a girl trapped in a religious work colony. First of the Han Solo trilogy.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Check publication day and in-universe year."
+  },
+  {
+    "id": "the-courtship-of-princess-leia",
+    "title": "The Courtship of Princess Leia",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-republic",
+    "inUniverseStart": 8,
+    "inUniverseEnd": 8,
+    "releaseDate": "1994-05",
+    "creators": [
+      "Dave Wolverton"
+    ],
+    "summary": "Leia weighs a royal marriage proposal while Han makes a desperate gamble to win her back.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Check publication day."
+  },
+  {
+    "id": "jedi-search",
+    "title": "Jedi Search",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-republic",
+    "inUniverseStart": 11,
+    "inUniverseEnd": 11,
+    "releaseDate": "1994-03",
+    "creators": [
+      "Kevin J. Anderson"
+    ],
+    "summary": "Luke searches the galaxy for Force-sensitive students to found a new Jedi academy. First of the Jedi Academy trilogy.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Check publication day."
+  },
+  {
+    "id": "i-jedi",
+    "title": "I, Jedi",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-republic",
+    "inUniverseStart": 11,
+    "inUniverseEnd": 11,
+    "releaseDate": "1998-05",
+    "creators": [
+      "Michael A. Stackpole"
+    ],
+    "summary": "Rogue Squadron pilot Corran Horn discovers his Jedi heritage and tells his own story in the first person.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Check publication day."
+  },
+  {
+    "id": "survivors-quest",
+    "title": "Survivor's Quest",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-republic",
+    "inUniverseStart": 22,
+    "inUniverseEnd": 22,
+    "releaseDate": "2004-01-27",
+    "creators": [
+      "Timothy Zahn"
+    ],
+    "summary": "Luke and Mara Jade join an expedition to find the wreck of a Jedi mission lost decades before.",
+    "essential": false,
+    "related": [
+      "outbound-flight"
+    ]
+  },
+  {
+    "id": "outbound-flight",
+    "title": "Outbound Flight",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rise-of-the-empire",
+    "inUniverseStart": -27,
+    "inUniverseEnd": -27,
+    "releaseDate": "2006-01-31",
+    "creators": [
+      "Timothy Zahn"
+    ],
+    "summary": "A bold Jedi expedition to another galaxy meets a young Chiss commander named Thrawn.",
+    "essential": false,
+    "related": [
+      "survivors-quest"
+    ]
+  },
+  {
+    "id": "star-by-star",
+    "title": "Star by Star",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-jedi-order",
+    "inUniverseStart": 27,
+    "inUniverseEnd": 27,
+    "releaseDate": "2001-10-30",
+    "creators": [
+      "Troy Denning"
+    ],
+    "summary": "The darkest chapter of the Yuuzhan Vong war: a team of young Jedi strikes deep into enemy territory as Coruscant itself is threatened.",
+    "essential": false,
+    "related": [
+      "vector-prime"
+    ]
   }
 ]

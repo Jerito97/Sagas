@@ -9,6 +9,11 @@
     "filter": {
       "continuity": [
         "canon"
+      ],
+      "types": [
+        "film",
+        "series",
+        "animated"
       ]
     }
   },
@@ -22,6 +27,11 @@
     "filter": {
       "continuity": [
         "canon"
+      ],
+      "types": [
+        "film",
+        "series",
+        "animated"
       ]
     }
   },
@@ -36,7 +46,12 @@
       "continuity": [
         "canon"
       ],
-      "essentialOnly": true
+      "essentialOnly": true,
+      "types": [
+        "film",
+        "series",
+        "animated"
+      ]
     }
   },
   {
@@ -51,6 +66,22 @@
         "canon"
       ],
       "includeFringe": true
+    }
+  },
+  {
+    "id": "canon-novels",
+    "name": "Canon novels",
+    "description": "The novels in in-universe order",
+    "icon": "book",
+    "kind": "computed",
+    "sortBy": "inUniverse",
+    "filter": {
+      "continuity": [
+        "canon"
+      ],
+      "types": [
+        "book"
+      ]
     }
   }
 ]
