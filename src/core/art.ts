@@ -12,6 +12,7 @@ for (const [path, url] of Object.entries(files)) {
   if (m) index.set(`${m[1]}/${m[2]}/${m[3]}`, url);
 }
 
-export function artFor(sagaId: string, folder: ArtFolder, id: string): string | undefined {
-  return index.get(`${sagaId}/${folder}/${id}`);
+/** Con spoilers activados, `<id>--spoiler.*` tiene prioridad (ej: Anakin → su imagen como Vader). */
+export function artFor(sagaId: string, folder: ArtFolder, id: string, spoilers = false): string | undefined {
+  return (spoilers && index.get(`${sagaId}/${folder}/${id}--spoiler`)) || index.get(`${sagaId}/${folder}/${id}`);
 }

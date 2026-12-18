@@ -29,6 +29,14 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,woff2}'],
+        // Las imágenes propias se guardan la primera vez que se ven y quedan disponibles offline.
+        runtimeCaching: [
+          {
+            urlPattern: ({ request }) => request.destination === 'image',
+            handler: 'CacheFirst',
+            options: { cacheName: 'sagas-images', expiration: { maxEntries: 600 } },
+          },
+        ],
       },
     }),
   ],

@@ -19,7 +19,8 @@ export function Avatar({ character, size = 48 }: { character: Character; size?: 
     .map((w) => w[0])
     .join('') || character.name[0];
   const gid = `av-${character.id}`;
-  const art = artFor(useSaga().data.saga.id, 'characters', character.id);
+  const { data, progress } = useSaga();
+  const art = artFor(data.saga.id, 'characters', character.id, !!progress.spoilers);
   return (
     <svg class="avatar" width={size} height={size} viewBox="0 0 100 100" aria-hidden="true">
       <defs>
