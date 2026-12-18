@@ -33,7 +33,7 @@ function hash(id: string) {
 export function EntryGlyph({ kind, id, terrain, size = 44 }: { kind: EncyclopediaKind; id: string; terrain?: string; size?: number }) {
   const saga = useSaga().data.saga;
   const sagaId = saga.id;
-  const art = kind === 'glossary' ? undefined : artFor(sagaId, kind as ArtFolder, id);
+  const art = artFor(sagaId, kind as ArtFolder, id);
   if (art) return <img class="entry-glyph art-img" src={art} width={size} height={size} alt="" loading="lazy" />;
   if (kind === 'planets' && saga.labels?.placeGlyph === 'map') {
     return (

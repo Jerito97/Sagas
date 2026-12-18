@@ -292,7 +292,7 @@ Si dejás un archivo en `data/<saga>/art/<carpeta>/<id>.svg` (también sirve `.w
 | Carpeta | Dónde se ve |
 |---|---|
 | `characters/` | avatar hexagonal del personaje (se recorta en hexágono) |
-| `planets/`, `ships/`, `factions/` | ícono en listas y fichas de la enciclopedia |
+| `planets/`, `ships/`, `factions/`, `glossary/` | ícono en listas y fichas de la enciclopedia |
 | `works/` | póster cuadrado de la obra |
 
 Ej: `data/star-wars/art/characters/yoda.svg`. Una versión `<id>--spoiler.*` solo se muestra con "Spoilers on" (ej: `anakin-skywalker--spoiler.webp` con la imagen de Vader). Usá formato cuadrado (viewBox `0 0 96 96`) y arte propio: nada de fotos, pósters ni logos oficiales.

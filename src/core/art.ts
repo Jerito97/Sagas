@@ -4,7 +4,7 @@
  */
 const files = import.meta.glob<string>('/data/*/art/*/*.{svg,webp,png}', { query: '?url', import: 'default', eager: true });
 
-export type ArtFolder = 'characters' | 'planets' | 'ships' | 'factions' | 'works';
+export type ArtFolder = 'characters' | 'planets' | 'ships' | 'factions' | 'glossary' | 'works';
 
 const index = new Map<string, string>();
 for (const [path, url] of Object.entries(files)) {
