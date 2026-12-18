@@ -1680,5 +1680,1165 @@
     "related": [
       "vector-prime"
     ]
+  },
+  {
+    "id": "dawn-of-the-jedi-into-the-void",
+    "title": "Dawn of the Jedi: Into the Void",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-before-the-republic",
+    "inUniverseStart": -36453,
+    "inUniverseEnd": -36453,
+    "releaseDate": "2013-05-07",
+    "creators": [
+      "Tim Lebbon"
+    ],
+    "summary": "Tens of thousands of years before the films, a young Je'daii warrior chases her rogue sister across a system where the first Force traditions are born.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "lost-tribe-of-the-sith",
+    "title": "Lost Tribe of the Sith: The Collected Stories",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-old-republic",
+    "inUniverseStart": -5000,
+    "inUniverseEnd": -2975,
+    "releaseDate": "2012-07-24",
+    "creators": [
+      "John Jackson Miller"
+    ],
+    "summary": "A Sith crew stranded on a remote world builds a hidden society that endures for thousands of years.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "revan",
+    "title": "The Old Republic: Revan",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-old-republic",
+    "inUniverseStart": -3954,
+    "inUniverseEnd": -3954,
+    "releaseDate": "2011-11-15",
+    "creators": [
+      "Drew Karpyshyn"
+    ],
+    "summary": "The legendary Jedi-turned-Sith from Knights of the Old Republic goes looking for the true threat hiding beyond known space.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year.",
+    "entryPoint": true,
+    "related": [
+      "knights-of-the-old-republic"
+    ]
+  },
+  {
+    "id": "red-harvest",
+    "title": "Red Harvest",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-old-republic",
+    "inUniverseStart": -3645,
+    "inUniverseEnd": -3645,
+    "releaseDate": "2010-12-28",
+    "creators": [
+      "Joe Schreiber"
+    ],
+    "summary": "A Sith academy's experiment with an ancient plague turns students into the walking dead. A horror story set in the Old Republic.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "fatal-alliance",
+    "title": "The Old Republic: Fatal Alliance",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-old-republic",
+    "inUniverseStart": -3653,
+    "inUniverseEnd": -3653,
+    "releaseDate": "2010-07-20",
+    "creators": [
+      "Sean Williams"
+    ],
+    "summary": "A Jedi, a Sith, a smuggler and a bounty hunter chase the same mysterious auction during an uneasy peace.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "deceived",
+    "title": "The Old Republic: Deceived",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-old-republic",
+    "inUniverseStart": -3653,
+    "inUniverseEnd": -3653,
+    "releaseDate": "2011-03-22",
+    "creators": [
+      "Paul S. Kemp"
+    ],
+    "summary": "The Sith warrior Darth Malgus leads the sack of Coruscant, while a Jedi Knight's path crosses his.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "annihilation",
+    "title": "The Old Republic: Annihilation",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-old-republic",
+    "inUniverseStart": -3640,
+    "inUniverseEnd": -3640,
+    "releaseDate": "2012-11-13",
+    "creators": [
+      "Drew Karpyshyn"
+    ],
+    "summary": "Republic agents plot to destroy a Sith superweapon and its commander, Darth Karrid.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "knight-errant",
+    "title": "Knight Errant",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-old-republic",
+    "inUniverseStart": -1032,
+    "inUniverseEnd": -1032,
+    "releaseDate": "2011-01-25",
+    "creators": [
+      "John Jackson Miller"
+    ],
+    "summary": "A young Jedi stranded in Sith-ruled space must survive alone among warring Sith lords.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "darth-maul-shadow-hunter",
+    "title": "Darth Maul: Shadow Hunter",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rise-of-the-empire",
+    "inUniverseStart": -33,
+    "inUniverseEnd": -33,
+    "releaseDate": "2001-01-30",
+    "creators": [
+      "Michael Reaves"
+    ],
+    "summary": "Maul hunts down a defector who knows too much about Darth Sidious's plans, just before The Phantom Menace.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "cloak-of-deception",
+    "title": "Cloak of Deception",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rise-of-the-empire",
+    "inUniverseStart": -32,
+    "inUniverseEnd": -32,
+    "releaseDate": "2001-05-29",
+    "creators": [
+      "James Luceno"
+    ],
+    "summary": "Trade disputes, assassination plots and the quiet manipulations of Senator Palpatine set the stage for The Phantom Menace.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "rogue-planet",
+    "title": "Rogue Planet",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rise-of-the-empire",
+    "inUniverseStart": -29,
+    "inUniverseEnd": -29,
+    "releaseDate": "2000-05-02",
+    "creators": [
+      "Greg Bear"
+    ],
+    "summary": "A young Anakin and Obi-Wan investigate Zonama Sekot, a living world that grows starships.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "the-approaching-storm",
+    "title": "The Approaching Storm",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rise-of-the-empire",
+    "inUniverseStart": -22,
+    "inUniverseEnd": -22,
+    "releaseDate": "2002-01-29",
+    "creators": [
+      "Alan Dean Foster"
+    ],
+    "summary": "Obi-Wan, Anakin and two other Jedi negotiate on a world on the verge of seceding, just before Attack of the Clones.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "republic-commando-hard-contact",
+    "title": "Republic Commando: Hard Contact",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rise-of-the-empire",
+    "inUniverseStart": -22,
+    "inUniverseEnd": -22,
+    "releaseDate": "2004-10-26",
+    "creators": [
+      "Karen Traviss"
+    ],
+    "summary": "A squad of clone commandos is sent on a sabotage mission behind enemy lines. Starts Traviss's much-loved commando series.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year.",
+    "entryPoint": true
+  },
+  {
+    "id": "republic-commando-triple-zero",
+    "title": "Republic Commando: Triple Zero",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rise-of-the-empire",
+    "inUniverseStart": -21,
+    "inUniverseEnd": -21,
+    "releaseDate": "2006-02-28",
+    "creators": [
+      "Karen Traviss"
+    ],
+    "summary": "The commandos hunt a Separatist terror cell on Coruscant.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "republic-commando-true-colors",
+    "title": "Republic Commando: True Colors",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rise-of-the-empire",
+    "inUniverseStart": -21,
+    "inUniverseEnd": -21,
+    "releaseDate": "2007-10-30",
+    "creators": [
+      "Karen Traviss"
+    ],
+    "summary": "The clones begin asking what they are fighting for and who really runs the war.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "republic-commando-order-66",
+    "title": "Republic Commando: Order 66",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rise-of-the-empire",
+    "inUniverseStart": -19,
+    "inUniverseEnd": -19,
+    "releaseDate": "2008-09-16",
+    "creators": [
+      "Karen Traviss"
+    ],
+    "summary": "The commando series reaches the end of the Clone Wars and the order that changes everything.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "medstar-battle-surgeons",
+    "title": "MedStar I: Battle Surgeons",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rise-of-the-empire",
+    "inUniverseStart": -20,
+    "inUniverseEnd": -20,
+    "releaseDate": "2004-06-29",
+    "creators": [
+      "Michael Reaves & Steve Perry"
+    ],
+    "summary": "Doctors at a mobile field hospital fight to save lives on a jungle war front.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "yoda-dark-rendezvous",
+    "title": "Yoda: Dark Rendezvous",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rise-of-the-empire",
+    "inUniverseStart": -19,
+    "inUniverseEnd": -19,
+    "releaseDate": "2004-11-30",
+    "creators": [
+      "Sean Stewart"
+    ],
+    "summary": "Yoda accepts a secret invitation to meet Count Dooku, his former student, late in the Clone Wars.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "revenge-of-the-sith-novel",
+    "title": "Revenge of the Sith (novelization)",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rise-of-the-empire",
+    "inUniverseStart": -19,
+    "inUniverseEnd": -19,
+    "releaseDate": "2005-04-02",
+    "creators": [
+      "Matthew Stover"
+    ],
+    "summary": "The film's story, told with deep access to the characters' thoughts. Often called one of the best Star Wars novels.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "dark-lord-rise-of-darth-vader",
+    "title": "Dark Lord: The Rise of Darth Vader",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rise-of-the-empire",
+    "inUniverseStart": -19,
+    "inUniverseEnd": -19,
+    "releaseDate": "2005-11-22",
+    "creators": [
+      "James Luceno"
+    ],
+    "summary": "Right after Revenge of the Sith: Vader hunts surviving Jedi and learns what it means to serve the Emperor.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "coruscant-nights-jedi-twilight",
+    "title": "Coruscant Nights I: Jedi Twilight",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rise-of-the-empire",
+    "inUniverseStart": -19,
+    "inUniverseEnd": -19,
+    "releaseDate": "2008-06-24",
+    "creators": [
+      "Michael Reaves"
+    ],
+    "summary": "A surviving Jedi hides in the lower levels of Coruscant as the new Empire hunts his kind.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "the-force-unleashed-novel",
+    "title": "The Force Unleashed",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rise-of-the-empire",
+    "inUniverseStart": -2,
+    "inUniverseEnd": -2,
+    "releaseDate": "2008-08-19",
+    "creators": [
+      "Sean Williams"
+    ],
+    "summary": "Darth Vader's secret apprentice is sent to hunt Jedi, until his missions lead somewhere unexpected.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "death-star-novel",
+    "title": "Death Star",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rise-of-the-empire",
+    "inUniverseStart": -3,
+    "inUniverseEnd": 0,
+    "releaseDate": "2007-10-16",
+    "creators": [
+      "Michael Reaves & Steve Perry"
+    ],
+    "summary": "The people who build, serve on and are imprisoned by the battle station, up to the events of A New Hope.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "death-troopers",
+    "title": "Death Troopers",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rise-of-the-empire",
+    "inUniverseStart": -1,
+    "inUniverseEnd": -1,
+    "releaseDate": "2009-10-13",
+    "creators": [
+      "Joe Schreiber"
+    ],
+    "summary": "A prison barge drifts to a derelict Star Destroyer, and a plague starts raising the dead.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "han-solo-at-stars-end",
+    "title": "Han Solo at Stars' End",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rise-of-the-empire",
+    "inUniverseStart": -2,
+    "inUniverseEnd": -2,
+    "releaseDate": "1979-04",
+    "creators": [
+      "Brian Daley"
+    ],
+    "summary": "Han and Chewie track down missing friends in a corporate sector run by a ruthless authority. One of the earliest Star Wars novels.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "the-hutt-gambit",
+    "title": "The Hutt Gambit",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rise-of-the-empire",
+    "inUniverseStart": -5,
+    "inUniverseEnd": -5,
+    "releaseDate": "1997-09",
+    "creators": [
+      "A. C. Crispin"
+    ],
+    "summary": "Han becomes a smuggler in Hutt space and earns a life debt from a Wookiee named Chewbacca.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year.",
+    "related": [
+      "the-paradise-snare"
+    ]
+  },
+  {
+    "id": "rebel-dawn",
+    "title": "Rebel Dawn",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rise-of-the-empire",
+    "inUniverseStart": -2,
+    "inUniverseEnd": -2,
+    "releaseDate": "1998-03",
+    "creators": [
+      "A. C. Crispin"
+    ],
+    "summary": "Han wins the Millennium Falcon and takes the jobs that lead him to a Mos Eisley cantina.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year.",
+    "related": [
+      "the-hutt-gambit"
+    ]
+  },
+  {
+    "id": "allegiance",
+    "title": "Allegiance",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rebellion",
+    "inUniverseStart": 0,
+    "inUniverseEnd": 0,
+    "releaseDate": "2007-01-30",
+    "creators": [
+      "Timothy Zahn"
+    ],
+    "summary": "After Yavin, five stormtroopers desert the Empire, and their path crosses with Luke, Han, Leia and Mara Jade.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year.",
+    "entryPoint": true
+  },
+  {
+    "id": "choices-of-one",
+    "title": "Choices of One",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rebellion",
+    "inUniverseStart": 0,
+    "inUniverseEnd": 0,
+    "releaseDate": "2011-07-19",
+    "creators": [
+      "Timothy Zahn"
+    ],
+    "summary": "The Hand of Judgment returns as the Rebellion tries to win over a governor in a remote sector.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year.",
+    "related": [
+      "allegiance"
+    ]
+  },
+  {
+    "id": "scoundrels",
+    "title": "Scoundrels",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rebellion",
+    "inUniverseStart": 0,
+    "inUniverseEnd": 0,
+    "releaseDate": "2013-01-01",
+    "creators": [
+      "Timothy Zahn"
+    ],
+    "summary": "Han Solo assembles a crew for an elaborate heist against a crime lord. A Star Wars caper story.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "honor-among-thieves",
+    "title": "Honor Among Thieves",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rebellion",
+    "inUniverseStart": 0,
+    "inUniverseEnd": 0,
+    "releaseDate": "2014-03-04",
+    "creators": [
+      "James S. A. Corey"
+    ],
+    "summary": "Han is sent to extract a rebel spy and is pulled into a mystery about an ancient alien artifact.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "tales-from-the-mos-eisley-cantina",
+    "title": "Tales from the Mos Eisley Cantina",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rebellion",
+    "inUniverseStart": 0,
+    "inUniverseEnd": 0,
+    "releaseDate": "1995-08",
+    "creators": [
+      "Various authors"
+    ],
+    "summary": "An anthology about the strange patrons of the famous cantina on the day Luke and Obi-Wan walk in.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "truce-at-bakura",
+    "title": "Truce at Bakura",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rebellion",
+    "inUniverseStart": 4,
+    "inUniverseEnd": 4,
+    "releaseDate": "1993-12",
+    "creators": [
+      "Kathy Tyers"
+    ],
+    "summary": "Right after Return of the Jedi, the Rebellion and the Empire must cooperate against an alien invasion.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "the-mandalorian-armor",
+    "title": "The Bounty Hunter Wars: The Mandalorian Armor",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-rebellion",
+    "inUniverseStart": 4,
+    "inUniverseEnd": 4,
+    "releaseDate": "1998-06",
+    "creators": [
+      "K. W. Jeter"
+    ],
+    "summary": "Boba Fett escapes the Sarlacc and returns to a galaxy of rival bounty hunters.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "x-wing-wedges-gamble",
+    "title": "X-Wing: Wedge's Gamble",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-republic",
+    "inUniverseStart": 6,
+    "inUniverseEnd": 6,
+    "releaseDate": "1996-06",
+    "creators": [
+      "Michael A. Stackpole"
+    ],
+    "summary": "Rogue Squadron goes undercover on Coruscant to bring down the planet's shields.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year.",
+    "related": [
+      "x-wing-rogue-squadron"
+    ]
+  },
+  {
+    "id": "x-wing-the-krytos-trap",
+    "title": "X-Wing: The Krytos Trap",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-republic",
+    "inUniverseStart": 7,
+    "inUniverseEnd": 7,
+    "releaseDate": "1996-10",
+    "creators": [
+      "Michael A. Stackpole"
+    ],
+    "summary": "With Coruscant taken, a deadly virus and a traitor's trial divide the New Republic.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year.",
+    "related": [
+      "x-wing-wedges-gamble"
+    ]
+  },
+  {
+    "id": "x-wing-the-bacta-war",
+    "title": "X-Wing: The Bacta War",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-republic",
+    "inUniverseStart": 7,
+    "inUniverseEnd": 7,
+    "releaseDate": "1997-02",
+    "creators": [
+      "Michael A. Stackpole"
+    ],
+    "summary": "Rogue Squadron resigns to fight a private war against Ysanne Isard.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year.",
+    "related": [
+      "x-wing-the-krytos-trap"
+    ]
+  },
+  {
+    "id": "x-wing-wraith-squadron",
+    "title": "X-Wing: Wraith Squadron",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-republic",
+    "inUniverseStart": 7,
+    "inUniverseEnd": 7,
+    "releaseDate": "1998-12",
+    "creators": [
+      "Aaron Allston"
+    ],
+    "summary": "Wedge Antilles forms a squadron of misfit pilots and commandos for covert missions. Funny and full of heart.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year.",
+    "entryPoint": true
+  },
+  {
+    "id": "x-wing-iron-fist",
+    "title": "X-Wing: Iron Fist",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-republic",
+    "inUniverseStart": 8,
+    "inUniverseEnd": 8,
+    "releaseDate": "1998",
+    "creators": [
+      "Aaron Allston"
+    ],
+    "summary": "The Wraiths infiltrate the forces of the warlord Zsinj.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year.",
+    "related": [
+      "x-wing-wraith-squadron"
+    ]
+  },
+  {
+    "id": "x-wing-solo-command",
+    "title": "X-Wing: Solo Command",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-republic",
+    "inUniverseStart": 8,
+    "inUniverseEnd": 8,
+    "releaseDate": "1999-02",
+    "creators": [
+      "Aaron Allston"
+    ],
+    "summary": "Han Solo leads a task force against Zsinj, with Rogue and Wraith squadrons at his side.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year.",
+    "related": [
+      "x-wing-iron-fist"
+    ]
+  },
+  {
+    "id": "x-wing-isards-revenge",
+    "title": "X-Wing: Isard's Revenge",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-republic",
+    "inUniverseStart": 9,
+    "inUniverseEnd": 9,
+    "releaseDate": "1999-04",
+    "creators": [
+      "Michael A. Stackpole"
+    ],
+    "summary": "Rogue Squadron discovers that their old enemy may not be dead after all.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "children-of-the-jedi",
+    "title": "Children of the Jedi",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-republic",
+    "inUniverseStart": 12,
+    "inUniverseEnd": 12,
+    "releaseDate": "1995-05",
+    "creators": [
+      "Barbara Hambly"
+    ],
+    "summary": "Luke is trapped on an ancient automated dreadnought programmed to wipe out an entire world.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "darksaber-novel",
+    "title": "Darksaber",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-republic",
+    "inUniverseStart": 12,
+    "inUniverseEnd": 12,
+    "releaseDate": "1995-11",
+    "creators": [
+      "Kevin J. Anderson"
+    ],
+    "summary": "The Hutts try to build their own Death Star while an Imperial admiral plans a comeback.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "planet-of-twilight",
+    "title": "Planet of Twilight",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-republic",
+    "inUniverseStart": 12,
+    "inUniverseEnd": 12,
+    "releaseDate": "1997-05",
+    "creators": [
+      "Barbara Hambly"
+    ],
+    "summary": "Leia is kidnapped to a world where a strange plague threatens to spread across the galaxy.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "jedi-academy-dark-apprentice",
+    "title": "Dark Apprentice",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-republic",
+    "inUniverseStart": 11,
+    "inUniverseEnd": 11,
+    "releaseDate": "1994-07",
+    "creators": [
+      "Kevin J. Anderson"
+    ],
+    "summary": "One of Luke's students falls under the influence of an ancient Sith spirit.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year.",
+    "related": [
+      "jedi-search"
+    ]
+  },
+  {
+    "id": "jedi-academy-champions-of-the-force",
+    "title": "Champions of the Force",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-republic",
+    "inUniverseStart": 11,
+    "inUniverseEnd": 11,
+    "releaseDate": "1994-10",
+    "creators": [
+      "Kevin J. Anderson"
+    ],
+    "summary": "The Jedi Academy trilogy ends as Luke's students must save their teacher.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year.",
+    "related": [
+      "jedi-academy-dark-apprentice"
+    ]
+  },
+  {
+    "id": "ambush-at-corellia",
+    "title": "Ambush at Corellia",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-republic",
+    "inUniverseStart": 18,
+    "inUniverseEnd": 18,
+    "releaseDate": "1995-03",
+    "creators": [
+      "Roger MacBride Allen"
+    ],
+    "summary": "A family vacation to Corellia turns into a crisis involving rebellion, ancient machines and a hostage system.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "before-the-storm",
+    "title": "Before the Storm",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-republic",
+    "inUniverseStart": 16,
+    "inUniverseEnd": 16,
+    "releaseDate": "1996-03",
+    "creators": [
+      "Michael P. Kube-McDowell"
+    ],
+    "summary": "A proud alien empire challenges the New Republic in the opening of the Black Fleet Crisis trilogy.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "specter-of-the-past",
+    "title": "The Hand of Thrawn: Specter of the Past",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-republic",
+    "inUniverseStart": 19,
+    "inUniverseEnd": 19,
+    "releaseDate": "1997-11",
+    "creators": [
+      "Timothy Zahn"
+    ],
+    "summary": "Rumors that Thrawn is back threaten to tear the New Republic apart.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year.",
+    "related": [
+      "heir-to-the-empire"
+    ]
+  },
+  {
+    "id": "vision-of-the-future",
+    "title": "The Hand of Thrawn: Vision of the Future",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-republic",
+    "inUniverseStart": 19,
+    "inUniverseEnd": 19,
+    "releaseDate": "1998-09",
+    "creators": [
+      "Timothy Zahn"
+    ],
+    "summary": "Luke and Mara Jade search for the source of the Thrawn rumors as the conflict with the Imperial Remnant comes to an end.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year.",
+    "related": [
+      "specter-of-the-past"
+    ]
+  },
+  {
+    "id": "young-jedi-knights-heirs-of-the-force",
+    "title": "Young Jedi Knights: Heirs of the Force",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-republic",
+    "inUniverseStart": 23,
+    "inUniverseEnd": 23,
+    "releaseDate": "1995-06",
+    "creators": [
+      "Kevin J. Anderson & Rebecca Moesta"
+    ],
+    "summary": "Han and Leia's twins and their friends begin training at Luke's Jedi academy. Aimed at young readers.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "dark-tide-onslaught",
+    "title": "Dark Tide I: Onslaught",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-jedi-order",
+    "inUniverseStart": 25,
+    "inUniverseEnd": 25,
+    "releaseDate": "2000-02-01",
+    "creators": [
+      "Michael A. Stackpole"
+    ],
+    "summary": "The Yuuzhan Vong invasion gains strength and the New Republic is slow to react.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year.",
+    "related": [
+      "vector-prime"
+    ]
+  },
+  {
+    "id": "edge-of-victory-conquest",
+    "title": "Edge of Victory I: Conquest",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-jedi-order",
+    "inUniverseStart": 26,
+    "inUniverseEnd": 26,
+    "releaseDate": "2001-04",
+    "creators": [
+      "Greg Keyes"
+    ],
+    "summary": "A teenage Anakin Solo goes alone to rescue his friends from the invaders.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "traitor",
+    "title": "Traitor",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-jedi-order",
+    "inUniverseStart": 28,
+    "inUniverseEnd": 28,
+    "releaseDate": "2002-07-30",
+    "creators": [
+      "Matthew Stover"
+    ],
+    "summary": "Jacen Solo, captive of the Yuuzhan Vong, is pushed to question everything he believes about the Force.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "destinys-way",
+    "title": "Destiny's Way",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-jedi-order",
+    "inUniverseStart": 28,
+    "inUniverseEnd": 28,
+    "releaseDate": "2002-10-29",
+    "creators": [
+      "Walter Jon Williams"
+    ],
+    "summary": "The New Republic regroups and strikes back after its worst defeats of the war.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "the-unifying-force",
+    "title": "The Unifying Force",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-jedi-order",
+    "inUniverseStart": 29,
+    "inUniverseEnd": 29,
+    "releaseDate": "2003-11-04",
+    "creators": [
+      "James Luceno"
+    ],
+    "summary": "The final battle of the Yuuzhan Vong war. Closes The New Jedi Order.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year.",
+    "related": [
+      "vector-prime"
+    ]
+  },
+  {
+    "id": "dark-nest-the-joiner-king",
+    "title": "Dark Nest: The Joiner King",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-new-jedi-order",
+    "inUniverseStart": 35,
+    "inUniverseEnd": 35,
+    "releaseDate": "2005-07-26",
+    "creators": [
+      "Troy Denning"
+    ],
+    "summary": "Young Jedi are drawn to a mysterious insect hive beyond Chiss space.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "legacy-of-the-force-betrayal",
+    "title": "Legacy of the Force: Betrayal",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-legacy",
+    "inUniverseStart": 40,
+    "inUniverseEnd": 40,
+    "releaseDate": "2006-05-30",
+    "creators": [
+      "Aaron Allston"
+    ],
+    "summary": "Tensions between Corellia and the Galactic Alliance divide the Solo and Skywalker families.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "legacy-of-the-force-sacrifice",
+    "title": "Legacy of the Force: Sacrifice",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-legacy",
+    "inUniverseStart": 40,
+    "inUniverseEnd": 40,
+    "releaseDate": "2007-05-29",
+    "creators": [
+      "Karen Traviss"
+    ],
+    "summary": "Jacen Solo walks further down a dark path, and Boba Fett searches for his family.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "legacy-of-the-force-invincible",
+    "title": "Legacy of the Force: Invincible",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-legacy",
+    "inUniverseStart": 41,
+    "inUniverseEnd": 41,
+    "releaseDate": "2008-05-20",
+    "creators": [
+      "Troy Denning"
+    ],
+    "summary": "The last book of Legacy of the Force, ending the conflict within the Skywalker family.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "crosscurrent",
+    "title": "Crosscurrent",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-legacy",
+    "inUniverseStart": 41,
+    "inUniverseEnd": 41,
+    "releaseDate": "2010-01-26",
+    "creators": [
+      "Paul S. Kemp"
+    ],
+    "summary": "A Jedi from five thousand years in the past is thrown forward in time with a dangerous Sith secret.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "fate-of-the-jedi-outcast",
+    "title": "Fate of the Jedi: Outcast",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-legacy",
+    "inUniverseStart": 43,
+    "inUniverseEnd": 43,
+    "releaseDate": "2009-03-24",
+    "creators": [
+      "Aaron Allston"
+    ],
+    "summary": "Luke is exiled from Coruscant and investigates why young Jedi are losing their minds.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
+  },
+  {
+    "id": "fate-of-the-jedi-apocalypse",
+    "title": "Fate of the Jedi: Apocalypse",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-legacy",
+    "inUniverseStart": 44,
+    "inUniverseEnd": 44,
+    "releaseDate": "2012-03-13",
+    "creators": [
+      "Troy Denning"
+    ],
+    "summary": "The nine-book Fate of the Jedi series reaches its conclusion.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year.",
+    "related": [
+      "fate-of-the-jedi-outcast"
+    ]
+  },
+  {
+    "id": "x-wing-mercy-kill",
+    "title": "X-Wing: Mercy Kill",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-legacy",
+    "inUniverseStart": 44,
+    "inUniverseEnd": 44,
+    "releaseDate": "2012-08-07",
+    "creators": [
+      "Aaron Allston"
+    ],
+    "summary": "Wraith Squadron reunites for one more covert operation.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year.",
+    "related": [
+      "x-wing-wraith-squadron"
+    ]
+  },
+  {
+    "id": "crucible",
+    "title": "Crucible",
+    "type": "book",
+    "continuity": "legends",
+    "era": "legends-legacy",
+    "inUniverseStart": 45,
+    "inUniverseEnd": 45,
+    "releaseDate": "2013-07-23",
+    "creators": [
+      "Troy Denning"
+    ],
+    "summary": "Luke, Han and Leia take on one last adventure together. The final Legends novel set in the Legacy era.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Batch entry: check publication date and in-universe year."
   }
 ]
