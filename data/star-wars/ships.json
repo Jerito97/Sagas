@@ -1,0 +1,238 @@
+[
+  {
+    "id": "millennium-falcon",
+    "name": "Millennium Falcon",
+    "continuity": "canon",
+    "kind": "freighter",
+    "model": "YT-1300 light freighter",
+    "manufacturer": "Corellian Engineering Corporation",
+    "summary": "A battered, heavily modified freighter that is much faster than it looks. It passes through several owners over the decades.",
+    "owners": [
+      "han-solo",
+      "rey"
+    ],
+    "appearsIn": [
+      "solo",
+      "a-new-hope",
+      "the-empire-strikes-back",
+      "return-of-the-jedi",
+      "the-force-awakens",
+      "the-last-jedi",
+      "the-rise-of-skywalker"
+    ],
+    "related": [
+      "corellia",
+      "hyperspace"
+    ]
+  },
+  {
+    "id": "t-65-x-wing",
+    "name": "X-wing",
+    "continuity": "canon",
+    "kind": "starfighter",
+    "model": "T-65B X-wing",
+    "manufacturer": "Incom Corporation",
+    "summary": "A versatile rebel starfighter with wings that split into an X for combat, an astromech slot and a hyperdrive of its own.",
+    "factions": [
+      "rebel-alliance"
+    ],
+    "owners": [
+      "luke-skywalker"
+    ],
+    "related": [
+      "astromech-droid"
+    ]
+  },
+  {
+    "id": "y-wing",
+    "name": "Y-wing",
+    "continuity": "canon",
+    "kind": "starfighter",
+    "model": "BTL Y-wing",
+    "manufacturer": "Koensayr Manufacturing",
+    "summary": "A rugged, slower bomber that carries the heavy work of attacks on capital ships.",
+    "factions": [
+      "rebel-alliance",
+      "galactic-republic"
+    ]
+  },
+  {
+    "id": "tie-fighter",
+    "name": "TIE fighter",
+    "continuity": "canon",
+    "kind": "starfighter",
+    "model": "TIE/ln space superiority starfighter",
+    "manufacturer": "Sienar Fleet Systems",
+    "summary": "The Empire's mass-produced fighter: fast and agile, with no shields and no hyperdrive.",
+    "factions": [
+      "galactic-empire"
+    ]
+  },
+  {
+    "id": "imperial-star-destroyer",
+    "name": "Imperial Star Destroyer",
+    "continuity": "canon",
+    "kind": "capital",
+    "model": "Imperial I-class Star Destroyer",
+    "manufacturer": "Kuat Drive Yards",
+    "summary": "The wedge-shaped warship that symbolizes Imperial power, carrying fighters, troops and enough firepower to cow whole systems.",
+    "factions": [
+      "galactic-empire"
+    ]
+  },
+  {
+    "id": "venator-class-star-destroyer",
+    "name": "Venator-class Star Destroyer",
+    "continuity": "canon",
+    "kind": "capital",
+    "model": "Venator-class Star Destroyer",
+    "manufacturer": "Kuat Drive Yards",
+    "summary": "The Republic's main carrier-warship in the Clone Wars, with a long flight deck along its top.",
+    "factions": [
+      "galactic-republic",
+      "grand-army-of-the-republic"
+    ]
+  },
+  {
+    "id": "death-star",
+    "name": "Death Star",
+    "continuity": "canon",
+    "kind": "station",
+    "summary": "A moon-sized battle station built in secret, armed with a superlaser able to destroy a planet.",
+    "spoilerSummary": "It is destroyed by a rebel attack that exploits a weakness deliberately built into its design.",
+    "factions": [
+      "galactic-empire"
+    ],
+    "appearsIn": [
+      "rogue-one",
+      "a-new-hope"
+    ],
+    "related": [
+      "kyber-crystal",
+      "alderaan"
+    ]
+  },
+  {
+    "id": "death-star-ii",
+    "name": "Death Star II",
+    "continuity": "canon",
+    "kind": "station",
+    "summary": "A larger second battle station, built over the forest moon of Endor.",
+    "factions": [
+      "galactic-empire"
+    ],
+    "appearsIn": [
+      "return-of-the-jedi"
+    ],
+    "related": [
+      "endor"
+    ]
+  },
+  {
+    "id": "tantive-iv",
+    "name": "Tantive IV",
+    "continuity": "canon",
+    "kind": "transport",
+    "model": "CR90 corvette",
+    "manufacturer": "Corellian Engineering Corporation",
+    "summary": "A diplomatic corvette of the Royal House of Alderaan, used as cover for rebel missions.",
+    "owners": [
+      "bail-organa",
+      "leia-organa"
+    ],
+    "appearsIn": [
+      "revenge-of-the-sith",
+      "rogue-one",
+      "a-new-hope"
+    ]
+  },
+  {
+    "id": "delta-7-aethersprite",
+    "name": "Jedi starfighter (Delta-7)",
+    "continuity": "canon",
+    "kind": "starfighter",
+    "model": "Delta-7 Aethersprite-class light interceptor",
+    "manufacturer": "Kuat Systems Engineering",
+    "summary": "A small, wedge-shaped interceptor flown by Jedi early in the Clone Wars, docked to an external hyperdrive ring for long trips.",
+    "owners": [
+      "obi-wan-kenobi"
+    ],
+    "factions": [
+      "jedi-order"
+    ],
+    "appearsIn": [
+      "attack-of-the-clones"
+    ]
+  },
+  {
+    "id": "scimitar",
+    "name": "Scimitar",
+    "continuity": "canon",
+    "kind": "transport",
+    "model": "Sith Infiltrator",
+    "manufacturer": "Republic Sienar Systems",
+    "summary": "Maul's sleek personal ship, equipped with a cloaking device.",
+    "owners": [
+      "maul"
+    ],
+    "appearsIn": [
+      "the-phantom-menace"
+    ],
+    "needsReview": true,
+    "reviewNote": "Check the canon manufacturer."
+  },
+  {
+    "id": "ghost",
+    "name": "Ghost",
+    "continuity": "canon",
+    "kind": "freighter",
+    "model": "VCX-100 light freighter",
+    "manufacturer": "Corellian Engineering Corporation",
+    "summary": "A modified light freighter that serves as home and base for the rebel crew of the same name.",
+    "factions": [
+      "rebel-alliance"
+    ],
+    "appearsIn": [
+      "rebels",
+      "ahsoka"
+    ],
+    "related": [
+      "ezra-bridger",
+      "kanan-jarrus",
+      "sabine-wren"
+    ]
+  },
+  {
+    "id": "razor-crest",
+    "name": "Razor Crest",
+    "continuity": "canon",
+    "kind": "transport",
+    "model": "ST-70 Assault Ship",
+    "summary": "An old, pre-Empire gunship that Din Djarin uses for his bounty hunting work.",
+    "owners": [
+      "din-djarin"
+    ],
+    "appearsIn": [
+      "the-mandalorian"
+    ],
+    "needsReview": true,
+    "reviewNote": "Check the model designation."
+  },
+  {
+    "id": "supremacy",
+    "name": "Supremacy",
+    "continuity": "canon",
+    "kind": "capital",
+    "model": "Mega-class Star Dreadnought",
+    "summary": "Snoke's flagship, a vast wing-shaped dreadnought that doubles as a mobile capital for the First Order.",
+    "owners": [
+      "snoke"
+    ],
+    "factions": [
+      "first-order"
+    ],
+    "appearsIn": [
+      "the-last-jedi"
+    ]
+  }
+]

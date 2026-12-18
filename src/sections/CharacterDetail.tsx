@@ -29,6 +29,8 @@ export function CharacterDetail({ id }: { id: string }) {
   const hidden = spoilers ? 0 : hiddenCount(relations.filter((r) => r.from === c.id || r.to === c.id), new Set(charactersById.keys()));
   const aliases = [...(c.aliases ?? []), ...(spoilers ? c.spoilerAliases ?? [] : [])];
   const works = c.appearsIn.map((w) => worksById.get(w)!).filter(Boolean).sort(compareInUniverse);
+  const planet = c.homeworld ? data.planets.find((p) => p.id === c.homeworld) : undefined;
+  const ships = data.ships.filter((sh) => sh.owners?.includes(c.id) && (spoilers || !sh.spoiler));
   const inTrees = trees.filter((tr) => tr.members.includes(c.id));
   const hasSpoilerContent = !!(c.spoilerAliases?.length || c.spoilerSummary || relations.some((r) => r.spoiler && (r.from === c.id || r.to === c.id)));
 
@@ -86,7 +88,9 @@ export function CharacterDetail({ id }: { id: string }) {
           {c.homeworld && (
             <div>
               <dt>{t.characters.homeworld}</dt>
-              <dd>{c.homeworld}</dd>
+              <dd>
+                {planet ? <Link href={`${base}/explore/planets/${planet.id}`}>{planet.name}</Link> : c.homeworld}
+              </dd>
             </div>
           )}
           {c.born !== undefined && (
@@ -104,9 +108,16 @@ export function CharacterDetail({ id }: { id: string }) {
         </dl>
         {c.affiliations && c.affiliations.length > 0 && (
           <div class="badges-row">
-            {c.affiliations.map((a) => (
-              <Badge tone="accent">{a}</Badge>
-            ))}
+            {c.affiliations.map((a) => {
+              const f = data.factions.find((x) => x.id === a);
+              return f ? (
+                <Link href={`${base}/explore/factions/${f.id}`} class="badge-link">
+                  <Badge tone="accent">{f.name}</Badge>
+                </Link>
+              ) : (
+                <Badge tone="accent">{a}</Badge>
+              );
+            })}
           </div>
         )}
       </Panel>
@@ -170,6 +181,18 @@ export function CharacterDetail({ id }: { id: string }) {
                 <EventCard ev={ev} data={data} spoilers={spoilers} showYear />
               ))}
           </div>
+        </Panel>
+      )}
+
+      {ships.length > 0 && (
+        <Panel title={t.characters.ships}>
+          <ul class="related">
+            {ships.map((sh) => (
+              <li>
+                <Link href={`${base}/explore/ships/${sh.id}`}>{sh.name}</Link>
+              </li>
+            ))}
+          </ul>
         </Panel>
       )}
 

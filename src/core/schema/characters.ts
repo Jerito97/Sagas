@@ -9,10 +9,10 @@ export const Character = z
     /** Alias que revelan la trama (ej: la identidad Sith): se ocultan sin spoilers. */
     spoilerAliases: z.array(z.string().min(1)).optional(),
     species: z.string().optional(),
-    /** Texto libre por ahora; en la fase 5 pasa a ser un id de planets.json. */
-    homeworld: z.string().optional(),
-    /** Texto libre por ahora; en la fase 5 pasan a ser ids de factions.json. */
-    affiliations: z.array(z.string().min(1)).optional(),
+    /** Id de planets.json. */
+    homeworld: Id.optional(),
+    /** Ids de factions.json. */
+    affiliations: z.array(Id).optional(),
     /** Rol o título corto ("Jedi Master", "Smuggler"). */
     role: z.string().optional(),
     forceSensitive: z.boolean().optional(),

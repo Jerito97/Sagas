@@ -1,0 +1,325 @@
+[
+  {
+    "id": "the-force",
+    "name": "The Force",
+    "continuity": "canon",
+    "category": "force",
+    "summary": "An energy field created by all living things that binds the galaxy together. Some beings can sense and use it.",
+    "related": [
+      "the-dark-side",
+      "midi-chlorians",
+      "jedi-order"
+    ]
+  },
+  {
+    "id": "the-dark-side",
+    "name": "The dark side",
+    "continuity": "canon",
+    "category": "force",
+    "summary": "The aspect of the Force fed by fear, anger and hatred. It offers quick power at a terrible cost.",
+    "related": [
+      "sith"
+    ]
+  },
+  {
+    "id": "midi-chlorians",
+    "name": "Midi-chlorians",
+    "continuity": "canon",
+    "category": "force",
+    "summary": "Microscopic organisms in the cells of every living being. A high count signals strong potential in the Force."
+  },
+  {
+    "id": "force-sensitive",
+    "name": "Force-sensitive",
+    "continuity": "canon",
+    "category": "force",
+    "summary": "Describes someone with a natural connection to the Force, whether or not they are trained."
+  },
+  {
+    "id": "force-ghost",
+    "name": "Force ghost",
+    "continuity": "canon",
+    "category": "force",
+    "summary": "The visible spirit of a Force user who has learned to keep their identity after death."
+  },
+  {
+    "id": "the-chosen-one",
+    "name": "The Chosen One",
+    "continuity": "canon",
+    "category": "force",
+    "summary": "An old Jedi prophecy about one who will bring balance to the Force.",
+    "related": [
+      "anakin-skywalker"
+    ]
+  },
+  {
+    "id": "rule-of-two-term",
+    "name": "Rule of Two",
+    "continuity": "canon",
+    "category": "force",
+    "summary": "The Sith tradition of having only two at a time: a master to hold power and an apprentice to crave it.",
+    "related": [
+      "sith",
+      "rule-of-two"
+    ]
+  },
+  {
+    "id": "darth",
+    "name": "Darth",
+    "continuity": "canon",
+    "category": "force",
+    "summary": "The title taken by Sith Lords along with a new name."
+  },
+  {
+    "id": "force-dyad",
+    "name": "Force dyad",
+    "continuity": "canon",
+    "category": "force",
+    "summary": "A rare bond in the Force between two people who act as one.",
+    "spoiler": true
+  },
+  {
+    "id": "lightsaber",
+    "name": "Lightsaber",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "A blade of plasma projected from a hilt, the traditional weapon of Jedi and Sith. Each user builds their own.",
+    "related": [
+      "kyber-crystal"
+    ]
+  },
+  {
+    "id": "kyber-crystal",
+    "name": "Kyber crystal",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "A Force-attuned crystal that focuses the energy of a lightsaber — and, on a far larger scale, of the Death Star's superlaser.",
+    "related": [
+      "ilum",
+      "jedha",
+      "death-star"
+    ]
+  },
+  {
+    "id": "darksaber",
+    "name": "Darksaber",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "A unique black-bladed lightsaber made by the first Mandalorian Jedi. Whoever wins it in combat can claim to lead Mandalore.",
+    "related": [
+      "mandalorians"
+    ]
+  },
+  {
+    "id": "hyperspace",
+    "name": "Hyperspace",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "A dimension that ships enter with a hyperdrive to cross the galaxy faster than light, following charted lanes."
+  },
+  {
+    "id": "blaster",
+    "name": "Blaster",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "The common firearm of the galaxy, firing bolts of energy."
+  },
+  {
+    "id": "droid",
+    "name": "Droid",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "A robot, from translators and repair units to battle droids. Many develop strong personalities.",
+    "related": [
+      "astromech-droid"
+    ]
+  },
+  {
+    "id": "astromech-droid",
+    "name": "Astromech droid",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "A small utility droid that repairs ships and helps pilots navigate, often riding in a starfighter's socket."
+  },
+  {
+    "id": "holocron",
+    "name": "Holocron",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "A Force-locked device that stores knowledge, often the teachings of Jedi or Sith masters."
+  },
+  {
+    "id": "beskar",
+    "name": "Beskar",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "Mandalorian iron: a nearly indestructible metal that can resist even lightsabers.",
+    "related": [
+      "mandalorians"
+    ]
+  },
+  {
+    "id": "carbonite",
+    "name": "Carbonite",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "A metal used to freeze gas for transport — and, occasionally, people."
+  },
+  {
+    "id": "bacta",
+    "name": "Bacta",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "A healing fluid used to treat serious wounds, often in submersion tanks."
+  },
+  {
+    "id": "padawan",
+    "name": "Padawan",
+    "continuity": "canon",
+    "category": "culture",
+    "summary": "A Jedi apprentice who learns directly from a single master before facing the trials to become a Knight.",
+    "related": [
+      "jedi-order"
+    ]
+  },
+  {
+    "id": "youngling",
+    "name": "Youngling",
+    "continuity": "canon",
+    "category": "culture",
+    "summary": "A child trained in groups at the Jedi Temple before being chosen as a Padawan."
+  },
+  {
+    "id": "the-way",
+    "name": "The Way",
+    "continuity": "canon",
+    "category": "culture",
+    "summary": "The creed of the stricter Mandalorian factions, including never removing one's helmet in front of others.",
+    "related": [
+      "mandalorians"
+    ]
+  },
+  {
+    "id": "foundling",
+    "name": "Foundling",
+    "continuity": "canon",
+    "category": "culture",
+    "summary": "A child taken in and raised by Mandalorians as one of their own.",
+    "related": [
+      "din-djarin",
+      "grogu"
+    ]
+  },
+  {
+    "id": "sabacc",
+    "name": "Sabacc",
+    "continuity": "canon",
+    "category": "culture",
+    "summary": "A popular card game of chance and bluffing in which fortunes — and starships — change hands."
+  },
+  {
+    "id": "jedi-council",
+    "name": "Jedi High Council",
+    "continuity": "canon",
+    "category": "politics",
+    "summary": "The twelve senior Jedi who lead the Order from the Temple on Coruscant.",
+    "related": [
+      "jedi-order",
+      "coruscant"
+    ]
+  },
+  {
+    "id": "galactic-senate",
+    "name": "Galactic Senate",
+    "continuity": "canon",
+    "category": "politics",
+    "summary": "The legislative body of the Republic where representatives of member worlds meet, led by a Supreme Chancellor.",
+    "related": [
+      "galactic-republic",
+      "coruscant"
+    ]
+  },
+  {
+    "id": "stormtrooper",
+    "name": "Stormtrooper",
+    "continuity": "canon",
+    "category": "military",
+    "summary": "The armored infantry of the Empire, and later of the First Order.",
+    "related": [
+      "galactic-empire",
+      "first-order"
+    ]
+  },
+  {
+    "id": "clone-trooper",
+    "name": "Clone trooper",
+    "continuity": "canon",
+    "category": "military",
+    "summary": "A soldier of the Republic's clone army, all grown from the same template.",
+    "related": [
+      "grand-army-of-the-republic",
+      "kamino"
+    ]
+  },
+  {
+    "id": "starkiller-base-term",
+    "name": "Starkiller Base",
+    "continuity": "canon",
+    "category": "military",
+    "summary": "The First Order's planet-sized superweapon, able to destroy entire star systems.",
+    "related": [
+      "first-order",
+      "ilum"
+    ]
+  },
+  {
+    "id": "wookiee",
+    "name": "Wookiee",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "Tall, furry and strong beings from Kashyyyk, known for long lives and fierce loyalty.",
+    "related": [
+      "kashyyyk"
+    ]
+  },
+  {
+    "id": "hutt",
+    "name": "Hutt",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "Huge, slug-like beings who dominate organized crime in the Outer Rim.",
+    "related": [
+      "hutt-clan"
+    ]
+  },
+  {
+    "id": "jawa",
+    "name": "Jawa",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "Small hooded scavengers of Tatooine who trade salvaged droids and machinery from their giant sandcrawlers.",
+    "related": [
+      "tatooine"
+    ]
+  },
+  {
+    "id": "tusken-raiders",
+    "name": "Tusken Raiders",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "Nomadic desert dwellers of Tatooine who guard their land and ways fiercely from settlers.",
+    "related": [
+      "tatooine"
+    ]
+  },
+  {
+    "id": "ewok",
+    "name": "Ewok",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "Small, furry inhabitants of the forest moon of Endor who live in treetop villages.",
+    "related": [
+      "endor"
+    ]
+  }
+]

@@ -79,6 +79,9 @@ export function Home() {
 
       <Panel title={t.explore.title}>
         <div class="rows">
+          {data.planets.length + data.factions.length + data.ships.length + data.glossary.length > 0 && (
+            <RowLink href={`${base}/explore`} icon="planet" title={t.encyclopedia.title} subtitle={t.encyclopedia.sub} />
+          )}
           {data.trees.length > 0 && <RowLink href={`${base}/trees`} icon="tree" title={t.explore.trees} subtitle={t.explore.treesSub} />}
           {data.quiz.length > 0 && <RowLink href={`${base}/quiz`} icon="trophy" title={t.explore.quiz} subtitle={t.explore.quizSub} />}
           <RowLink href={`${base}/progress`} icon="progress" title={t.explore.progress} subtitle={t.explore.progressSub} />

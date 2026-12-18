@@ -172,6 +172,30 @@ export function validateData(dataDir: string): Report {
     if (quiz.length && perLevel.some((n) => n < 10))
       report.warnings.push(`${saga.id}/quiz.json: conviene tener al menos 10 preguntas sin spoilers por dificultad (hay ${perLevel.join(' / ')})`);
 
+    // Enciclopedia: facciones, planetas, naves y glosario.
+    const inFile = (file: SagaFileName) => new Set(((parsed[file] ?? []) as AnyEntity[]).map((e) => e.id as string));
+    const planetIds = inFile('planets.json');
+    const factionIds = inFile('factions.json');
+    const must = (label: string, id: string, field: string, set: Set<string>, file: string) => {
+      if (!set.has(id)) report.errors.push(`${label}: ${field} apunta a "${id}", que no está en ${file}`);
+    };
+    for (const c of characters) {
+      const label = `${saga.id}/characters.json "${c.id}"`;
+      if (c.homeworld && parsed['planets.json']) must(label, c.homeworld, 'homeworld', planetIds, 'planets.json');
+      if (parsed['factions.json']) for (const a of c.affiliations ?? []) must(label, a, 'affiliations', factionIds, 'factions.json');
+    }
+    for (const file of ['planets.json', 'factions.json', 'ships.json', 'glossary.json'] as const) {
+      for (const e of (parsed[file] ?? []) as AnyEntity[]) {
+        const label = `${saga.id}/${file} "${e.id}"`;
+        for (const w of (e.appearsIn as string[] | undefined) ?? []) must(label, w, 'appearsIn', workIds, 'works.json');
+        for (const r of (e.related as string[] | undefined) ?? []) ref(label, r, 'related');
+        if ((e.related as string[] | undefined)?.includes(e.id as string)) report.warnings.push(`${label}: se tiene a sí misma en related`);
+        for (const c of (e.leaders as string[] | undefined) ?? []) must(label, c, 'leaders', charIds, 'characters.json');
+        for (const c of (e.owners as string[] | undefined) ?? []) must(label, c, 'owners', charIds, 'characters.json');
+        for (const f of (e.factions as string[] | undefined) ?? []) must(label, f, 'factions', factionIds, 'factions.json');
+      }
+    }
+
     for (const o of orders) {
       if (o.kind === 'curated') for (const id of o.items) if (!workIds.has(id)) report.errors.push(`${saga.id}/orders.json "${o.id}": la obra "${id}" no existe`);
       if (o.kind === 'computed') for (const t of o.filter?.types ?? []) if (!saga.workTypes.includes(t)) report.errors.push(`${saga.id}/orders.json "${o.id}": tipo "${t}" no habilitado en la saga`);

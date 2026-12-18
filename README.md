@@ -145,8 +145,8 @@ Hay dos tipos:
   "aliases": ["Ani"],                       // opcional: siempre visibles
   "spoilerAliases": ["Darth Vader"],        // opcional: solo con "Spoilers on"
   "species": "Human",
-  "homeworld": "Tatooine",                  // texto libre por ahora (en la fase 5 pasa a id de planets.json)
-  "affiliations": ["Jedi Order"],           // texto libre por ahora (en la fase 5 pasan a ids de factions.json)
+  "homeworld": "tatooine",                  // id de planets.json
+  "affiliations": ["jedi-order"],           // ids de factions.json
   "role": "Jedi Knight",
   "forceSensitive": true,                   // opcional: anillo en el avatar y filtro "Force users"
   "born": -41, "died": 4,                   // opcionales, mismo formato de años que las obras
@@ -232,9 +232,40 @@ Cada entrada es una relación entre dos personajes (no llevan `id`):
 - El récord por nivel se guarda en el dispositivo; el mejor aparece en el inicio.
 - El validador avisa si un nivel tiene menos de 10 preguntas sin spoilers.
 
+## Enciclopedia: `planets.json`, `factions.json`, `ships.json`, `glossary.json`
+
+Se ven en *Home → Encyclopedia* (`#/<saga>/explore`). Las cuatro comparten estos campos:
+
+```jsonc
+{
+  "id": "tatooine",
+  "name": "Tatooine",
+  "continuity": "canon",                   // canon | legends | non-canon | both
+  "summary": "…",                          // escrito de cero, en inglés
+  "spoilerSummary": "…",                   // opcional: solo con "Spoilers on"
+  "spoiler": true,                         // opcional: TODA la entrada es una revelación (se oculta)
+  "appearsIn": ["a-new-hope"],             // opcional: ids de works.json
+  "related": ["hutt-clan", "jawa"]         // opcional: cualquier id de la saga
+  // + needsReview / reviewNote / authorNote
+}
+```
+
+Campos propios de cada archivo:
+
+| Archivo | Campos | Valores |
+|---|---|---|
+| `planets.json` | `region`, `terrain` | `region`: Deep Core, Core Worlds, Colonies, Inner Rim, Expansion Region, Mid Rim, Outer Rim, Wild Space, Unknown Regions. `terrain`: texto corto ("Desert", "Ice"); también elige el color del planeta dibujado. |
+| `factions.json` | `kind`, `founded`, `dissolved`, `leaders` | `kind`: government, military, order, criminal, clan, other. Años en el calendario de la saga. `leaders`: ids de personajes. |
+| `ships.json` | `kind`, `model`, `manufacturer`, `owners`, `factions` | `kind`: starfighter, freighter, capital, station, transport, other. `owners`: ids de personajes; `factions`: ids de facciones. |
+| `glossary.json` | `category` | force, technology, culture, politics, military, species, other. |
+
+El validador revisa que `homeworld` y `affiliations` de los personajes, y `leaders`, `owners`, `factions`, `appearsIn` y `related` de estas entradas apunten a cosas que existen. Ojo: los ids son únicos en **toda** la saga; si choca con otro (por ejemplo la serie `resistance` y la facción), usá otro id (`the-resistance`).
+
+La ficha de cada entrada arma sola las listas inversas: quiénes nacieron en un planeta, qué personajes pertenecen a una facción, qué naves usa y dónde se la menciona.
+
 ## Buscador
 
-No necesita datos propios: indexa obras, personajes, sucesos, eras y árboles (y más adelante facciones, planetas, naves y glosario). Tolera errores de tipeo y acentos. Sin spoilers no indexa `spoilerAliases`, `spoilerSummary` ni sucesos con `spoiler: true`.
+No necesita datos propios: indexa obras, personajes, sucesos, eras, árboles, planetas, facciones, naves y glosario. Tolera errores de tipeo y acentos. Sin spoilers no indexa `spoilerAliases`, `spoilerSummary` ni sucesos o entradas con `spoiler: true`.
 
 ## Sumar una saga nueva
 
@@ -244,4 +275,3 @@ No necesita datos propios: indexa obras, personajes, sucesos, eras y árboles (y
 4. `src/sagas/<id>/Hero.tsx` (arte de cabecera), registrado en `src/sagas/index.ts`.
 5. Si hace falta, un calendario nuevo en `src/core/calendar`.
 
-Próximos archivos (fases siguientes): `factions.json`, `planets.json`, `ships.json`, `glossary.json`. Su esquema se documenta acá cuando entren.

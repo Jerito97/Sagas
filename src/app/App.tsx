@@ -18,6 +18,9 @@ import { TreeView } from '../sections/TreeView';
 import { Timeline } from '../sections/Timeline';
 import { Search } from '../sections/Search';
 import { Quiz } from '../sections/Quiz';
+import { EncyclopediaHub, EncyclopediaList } from '../sections/Encyclopedia';
+import { EntryDetail } from '../sections/EntryDetail';
+import { isEncyclopediaKind } from '../core/entities';
 import { sagas } from '../core/data';
 import { t } from '../i18n/en';
 
@@ -68,6 +71,21 @@ export function App() {
             <SagaShell>
               <Start orderId={p.order} />
             </SagaShell>
+          )}
+        </Route>
+        <Route path="/:saga/explore">
+          <SagaShell>
+            <EncyclopediaHub />
+          </SagaShell>
+        </Route>
+        <Route path="/:saga/explore/:kind">
+          {(p: { kind: string }) => (
+            <SagaShell>{isEncyclopediaKind(p.kind) ? <EncyclopediaList kind={p.kind} /> : <EncyclopediaHub />}</SagaShell>
+          )}
+        </Route>
+        <Route path="/:saga/explore/:kind/:id">
+          {(p: { kind: string; id: string }) => (
+            <SagaShell>{isEncyclopediaKind(p.kind) ? <EntryDetail kind={p.kind} id={p.id} /> : <EncyclopediaHub />}</SagaShell>
           )}
         </Route>
         <Route path="/:saga/characters">

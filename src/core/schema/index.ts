@@ -4,6 +4,7 @@ import { OrdersFile, Order } from './orders';
 import { SagaEntry, WorkType } from './saga';
 import { WorksFile, Work, Season } from './works';
 import { Continuity, Verdict } from './common';
+import { PlanetsFile, Planet, FactionsFile, Faction, ShipsFile, Ship, GlossaryFile, GlossaryTerm } from './encyclopedia';
 import { QuizFile, Question, Difficulty } from './quiz';
 import { TimelineFile, TimelineEvent } from './timeline';
 import { CharactersFile, Character, RelationsFile, Relation, TreesFile, Tree, RelationType } from './characters';
@@ -20,6 +21,10 @@ export const sagaFileSchemas = {
   'trees.json': TreesFile,
   'timeline.json': TimelineFile,
   'quiz.json': QuizFile,
+  'factions.json': FactionsFile,
+  'planets.json': PlanetsFile,
+  'ships.json': ShipsFile,
+  'glossary.json': GlossaryFile,
 } as const;
 
 export type SagaFileName = keyof typeof sagaFileSchemas;
@@ -39,3 +44,7 @@ export type Tree = z.infer<typeof Tree>;
 export type TimelineEvent = z.infer<typeof TimelineEvent>;
 export type Question = z.infer<typeof Question>;
 export type Difficulty = z.infer<typeof Difficulty>;
+export type Planet = z.infer<typeof Planet>;
+export type Faction = z.infer<typeof Faction>;
+export type Ship = z.infer<typeof Ship>;
+export type GlossaryTerm = z.infer<typeof GlossaryTerm>;

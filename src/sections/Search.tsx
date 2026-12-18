@@ -8,7 +8,7 @@ import { buildDocs, buildIndex, search, type Hit, type ResultKind } from '../cor
 import { useSessionState } from '../core/session-state';
 import { t } from '../i18n/en';
 
-const ICONS: Record<ResultKind, string> = { work: 'works', character: 'users', event: 'clock', era: 'calendar', tree: 'tree' };
+const ICONS: Record<ResultKind, string> = { work: 'works', character: 'users', event: 'clock', era: 'calendar', tree: 'tree', planet: 'planet', faction: 'shield', ship: 'ship', term: 'glossary' };
 
 export function Search() {
   const { data, progress } = useSaga();

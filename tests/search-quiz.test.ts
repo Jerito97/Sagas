@@ -5,6 +5,10 @@ import characters from '../data/star-wars/characters.json';
 import timeline from '../data/star-wars/timeline.json';
 import eras from '../data/star-wars/eras.json';
 import trees from '../data/star-wars/trees.json';
+import planets from '../data/star-wars/planets.json';
+import factions from '../data/star-wars/factions.json';
+import ships from '../data/star-wars/ships.json';
+import glossary from '../data/star-wars/glossary.json';
 import { buildDocs, buildIndex, search } from '../src/core/search';
 import { bbyAby } from '../src/core/calendar';
 import type { SagaData } from '../src/core/data';
@@ -18,6 +22,10 @@ const data = {
   timeline,
   eras,
   trees,
+  planets,
+  factions,
+  ships,
+  glossary,
 } as unknown as SagaData;
 
 describe('buscador', () => {

@@ -3,7 +3,7 @@
     "id": "shmi-skywalker",
     "name": "Shmi Skywalker",
     "species": "Human",
-    "homeworld": "Tatooine",
+    "homeworld": "tatooine",
     "role": "Moisture farmer",
     "born": -72,
     "died": -22,
@@ -18,7 +18,7 @@
     "id": "cliegg-lars",
     "name": "Cliegg Lars",
     "species": "Human",
-    "homeworld": "Tatooine",
+    "homeworld": "tatooine",
     "role": "Moisture farmer",
     "continuity": "canon",
     "summary": "Moisture farmer on Tatooine who freed Shmi Skywalker and married her.",
@@ -30,7 +30,7 @@
     "id": "owen-lars",
     "name": "Owen Lars",
     "species": "Human",
-    "homeworld": "Tatooine",
+    "homeworld": "tatooine",
     "role": "Moisture farmer",
     "died": 0,
     "continuity": "canon",
@@ -46,7 +46,7 @@
     "id": "beru-whitesun-lars",
     "name": "Beru Whitesun Lars",
     "species": "Human",
-    "homeworld": "Tatooine",
+    "homeworld": "tatooine",
     "role": "Moisture farmer",
     "died": 0,
     "continuity": "canon",
@@ -65,10 +65,10 @@
       "Darth Vader"
     ],
     "species": "Human",
-    "homeworld": "Tatooine",
+    "homeworld": "tatooine",
     "affiliations": [
-      "Jedi Order",
-      "Galactic Republic"
+      "jedi-order",
+      "galactic-republic"
     ],
     "role": "Jedi Knight",
     "forceSensitive": true,
@@ -97,9 +97,9 @@
     "id": "padme-amidala",
     "name": "Padmé Amidala",
     "species": "Human",
-    "homeworld": "Naboo",
+    "homeworld": "naboo",
     "affiliations": [
-      "Galactic Republic"
+      "galactic-republic"
     ],
     "role": "Queen, then Senator of Naboo",
     "born": -46,
@@ -117,10 +117,10 @@
     "id": "luke-skywalker",
     "name": "Luke Skywalker",
     "species": "Human",
-    "homeworld": "Tatooine",
+    "homeworld": "tatooine",
     "affiliations": [
-      "Rebel Alliance",
-      "Jedi Order"
+      "rebel-alliance",
+      "jedi-order"
     ],
     "role": "Jedi Master",
     "forceSensitive": true,
@@ -144,11 +144,11 @@
     "id": "leia-organa",
     "name": "Leia Organa",
     "species": "Human",
-    "homeworld": "Alderaan",
+    "homeworld": "alderaan",
     "affiliations": [
-      "Rebel Alliance",
-      "New Republic",
-      "Resistance"
+      "rebel-alliance",
+      "the-new-republic",
+      "the-resistance"
     ],
     "role": "Princess, senator and general",
     "forceSensitive": true,
@@ -172,10 +172,10 @@
     "id": "bail-organa",
     "name": "Bail Organa",
     "species": "Human",
-    "homeworld": "Alderaan",
+    "homeworld": "alderaan",
     "affiliations": [
-      "Galactic Republic",
-      "Rebel Alliance"
+      "galactic-republic",
+      "rebel-alliance"
     ],
     "role": "Senator of Alderaan",
     "died": 0,
@@ -194,7 +194,7 @@
     "id": "breha-organa",
     "name": "Breha Organa",
     "species": "Human",
-    "homeworld": "Alderaan",
+    "homeworld": "alderaan",
     "role": "Queen of Alderaan",
     "died": 0,
     "continuity": "canon",
@@ -208,9 +208,9 @@
     "id": "han-solo",
     "name": "Han Solo",
     "species": "Human",
-    "homeworld": "Corellia",
+    "homeworld": "corellia",
     "affiliations": [
-      "Rebel Alliance"
+      "rebel-alliance"
     ],
     "role": "Smuggler, then general",
     "born": -32,
@@ -234,8 +234,8 @@
     ],
     "species": "Human",
     "affiliations": [
-      "First Order",
-      "Knights of Ren"
+      "first-order",
+      "knights-of-ren"
     ],
     "role": "Commander of the First Order",
     "forceSensitive": true,
@@ -260,10 +260,10 @@
       "Darth Sidious"
     ],
     "species": "Human",
-    "homeworld": "Naboo",
+    "homeworld": "naboo",
     "affiliations": [
-      "Galactic Republic",
-      "Galactic Empire"
+      "galactic-republic",
+      "galactic-empire"
     ],
     "role": "Chancellor, then Emperor",
     "forceSensitive": true,
@@ -311,9 +311,9 @@
     "id": "rey",
     "name": "Rey",
     "species": "Human",
-    "homeworld": "Jakku",
+    "homeworld": "jakku",
     "affiliations": [
-      "Resistance"
+      "the-resistance"
     ],
     "role": "Scavenger, then Jedi",
     "forceSensitive": true,
@@ -331,7 +331,7 @@
     "name": "Yoda",
     "species": "Unknown",
     "affiliations": [
-      "Jedi Order"
+      "jedi-order"
     ],
     "role": "Jedi Grand Master",
     "forceSensitive": true,
@@ -361,10 +361,10 @@
       "Darth Tyranus"
     ],
     "species": "Human",
-    "homeworld": "Serenno",
+    "homeworld": "serenno",
     "affiliations": [
-      "Jedi Order",
-      "Separatists"
+      "jedi-order",
+      "confederacy-of-independent-systems"
     ],
     "role": "Count of Serenno",
     "forceSensitive": true,
@@ -385,7 +385,7 @@
     "name": "Qui-Gon Jinn",
     "species": "Human",
     "affiliations": [
-      "Jedi Order"
+      "jedi-order"
     ],
     "role": "Jedi Master",
     "forceSensitive": true,
@@ -407,10 +407,10 @@
       "Ben Kenobi"
     ],
     "species": "Human",
-    "homeworld": "Stewjon",
+    "homeworld": "stewjon",
     "affiliations": [
-      "Jedi Order",
-      "Galactic Republic"
+      "jedi-order",
+      "galactic-republic"
     ],
     "role": "Jedi Master",
     "forceSensitive": true,
@@ -436,10 +436,10 @@
     "id": "ahsoka-tano",
     "name": "Ahsoka Tano",
     "species": "Togruta",
-    "homeworld": "Shili",
+    "homeworld": "shili",
     "affiliations": [
-      "Jedi Order",
-      "Rebel Alliance"
+      "jedi-order",
+      "rebel-alliance"
     ],
     "role": "Jedi Padawan, then Fulcrum",
     "forceSensitive": true,
@@ -461,9 +461,9 @@
     "id": "mace-windu",
     "name": "Mace Windu",
     "species": "Human",
-    "homeworld": "Haruun Kal",
+    "homeworld": "haruun-kal",
     "affiliations": [
-      "Jedi Order"
+      "jedi-order"
     ],
     "role": "Jedi Master",
     "forceSensitive": true,
@@ -482,9 +482,9 @@
     "id": "depa-billaba",
     "name": "Depa Billaba",
     "species": "Human",
-    "homeworld": "Chalacta",
+    "homeworld": "chalacta",
     "affiliations": [
-      "Jedi Order"
+      "jedi-order"
     ],
     "role": "Jedi Master",
     "forceSensitive": true,
@@ -504,8 +504,8 @@
     ],
     "species": "Human",
     "affiliations": [
-      "Jedi Order",
-      "Rebel Alliance"
+      "jedi-order",
+      "rebel-alliance"
     ],
     "role": "Jedi Knight",
     "forceSensitive": true,
@@ -521,9 +521,9 @@
     "id": "ezra-bridger",
     "name": "Ezra Bridger",
     "species": "Human",
-    "homeworld": "Lothal",
+    "homeworld": "lothal",
     "affiliations": [
-      "Rebel Alliance"
+      "rebel-alliance"
     ],
     "role": "Jedi",
     "forceSensitive": true,
@@ -539,10 +539,10 @@
     "id": "sabine-wren",
     "name": "Sabine Wren",
     "species": "Human",
-    "homeworld": "Krownest",
+    "homeworld": "krownest",
     "affiliations": [
-      "Rebel Alliance",
-      "Mandalorians"
+      "rebel-alliance",
+      "mandalorians"
     ],
     "role": "Mandalorian warrior",
     "born": -21,
@@ -578,9 +578,9 @@
       "Mando"
     ],
     "species": "Human",
-    "homeworld": "Aq Vetina",
+    "homeworld": "aq-vetina",
     "affiliations": [
-      "Mandalorians"
+      "mandalorians"
     ],
     "role": "Bounty hunter",
     "continuity": "canon",
@@ -595,9 +595,9 @@
     "id": "luminara-unduli",
     "name": "Luminara Unduli",
     "species": "Mirialan",
-    "homeworld": "Mirial",
+    "homeworld": "mirial",
     "affiliations": [
-      "Jedi Order"
+      "jedi-order"
     ],
     "role": "Jedi Master",
     "forceSensitive": true,
@@ -614,9 +614,9 @@
     "id": "barriss-offee",
     "name": "Barriss Offee",
     "species": "Mirialan",
-    "homeworld": "Mirial",
+    "homeworld": "mirial",
     "affiliations": [
-      "Jedi Order"
+      "jedi-order"
     ],
     "role": "Jedi Padawan",
     "forceSensitive": true,
@@ -632,7 +632,7 @@
     "name": "Darth Plagueis",
     "species": "Muun",
     "affiliations": [
-      "Sith"
+      "sith"
     ],
     "role": "Dark Lord of the Sith",
     "forceSensitive": true,
@@ -650,10 +650,10 @@
       "Darth Maul"
     ],
     "species": "Dathomirian Zabrak",
-    "homeworld": "Dathomir",
+    "homeworld": "dathomir",
     "affiliations": [
-      "Sith",
-      "Crimson Dawn"
+      "sith",
+      "crimson-dawn"
     ],
     "role": "Sith apprentice, then crime lord",
     "forceSensitive": true,
@@ -673,10 +673,10 @@
     "id": "asajj-ventress",
     "name": "Asajj Ventress",
     "species": "Dathomirian",
-    "homeworld": "Dathomir",
+    "homeworld": "dathomir",
     "affiliations": [
-      "Separatists",
-      "Nightsisters"
+      "confederacy-of-independent-systems",
+      "nightsisters"
     ],
     "role": "Assassin, then bounty hunter",
     "forceSensitive": true,
@@ -692,7 +692,7 @@
     "name": "Snoke",
     "species": "Unknown",
     "affiliations": [
-      "First Order"
+      "first-order"
     ],
     "role": "Supreme Leader",
     "forceSensitive": true,

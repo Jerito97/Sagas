@@ -1,8 +1,11 @@
 import MiniSearch from 'minisearch';
 import type { SagaData } from './data';
 import { t } from '../i18n/en';
+import { encyclopediaKinds, type EncyclopediaKind } from './entities';
 
-export type ResultKind = 'work' | 'character' | 'event' | 'era' | 'tree';
+const kindOf: Record<EncyclopediaKind, ResultKind> = { planets: 'planet', factions: 'faction', ships: 'ship', glossary: 'term' };
+
+export type ResultKind = 'work' | 'character' | 'event' | 'era' | 'tree' | 'planet' | 'faction' | 'ship' | 'term';
 
 export interface SearchDoc {
   id: string; // `${kind}:${entityId}`
@@ -42,7 +45,15 @@ export function buildDocs(data: SagaData, spoilers: boolean): SearchDoc[] {
       sub: [c.role, c.species, aliases.length ? `aka ${aliases.join(', ')}` : ''].filter(Boolean).join(' · '),
       href: `${base}/characters/${c.id}`,
       names: [c.name, ...aliases].join(' '),
-      body: [c.summary, spoilers ? c.spoilerSummary : '', c.homeworld, c.species, c.affiliations?.join(' ')].filter(Boolean).join(' '),
+      body: [
+        c.summary,
+        spoilers ? c.spoilerSummary : '',
+        data.planets.find((p) => p.id === c.homeworld)?.name,
+        c.species,
+        c.affiliations?.map((a) => data.factions.find((f) => f.id === a)?.name ?? a).join(' '),
+      ]
+        .filter(Boolean)
+        .join(' '),
     });
   }
   for (const ev of data.timeline) {
@@ -78,6 +89,26 @@ export function buildDocs(data: SagaData, spoilers: boolean): SearchDoc[] {
       names: tr.name,
       body: tr.description ?? '',
     });
+  }
+  for (const kind of encyclopediaKinds) {
+    for (const e of data[kind]) {
+      if (e.spoiler && !spoilers) continue;
+      const extra = [
+        'region' in e ? e.region : '',
+        'terrain' in e ? e.terrain : '',
+        'model' in e ? e.model : '',
+        'manufacturer' in e ? e.manufacturer : '',
+      ];
+      docs.push({
+        id: `${kindOf[kind]}:${e.id}`,
+        kind: kindOf[kind],
+        title: e.name,
+        sub: [t.encyclopedia.singular[kind], extra[0] || extra[2] || ('category' in e ? t.encyclopedia.categories[e.category] : '')].filter(Boolean).join(' · '),
+        href: `${base}/explore/${kind}/${e.id}`,
+        names: e.name,
+        body: [e.summary, spoilers ? e.spoilerSummary : '', ...extra].filter(Boolean).join(' '),
+      });
+    }
   }
   return docs;
 }

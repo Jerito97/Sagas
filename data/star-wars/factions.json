@@ -1,0 +1,218 @@
+[
+  {
+    "id": "galactic-republic",
+    "name": "Galactic Republic",
+    "continuity": "canon",
+    "kind": "government",
+    "summary": "A democratic union of member worlds governed by the Senate on Coruscant and protected for centuries by the Jedi.",
+    "dissolved": -19,
+    "related": [
+      "galactic-senate",
+      "jedi-order",
+      "grand-army-of-the-republic",
+      "coruscant"
+    ]
+  },
+  {
+    "id": "jedi-order",
+    "name": "Jedi Order",
+    "continuity": "canon",
+    "kind": "order",
+    "summary": "An ancient order of Force users who serve as guardians of peace, train from childhood and keep strict rules against attachment.",
+    "leaders": [
+      "yoda"
+    ],
+    "related": [
+      "the-force",
+      "lightsaber",
+      "padawan",
+      "jedi-council",
+      "coruscant"
+    ]
+  },
+  {
+    "id": "sith",
+    "name": "Sith",
+    "continuity": "canon",
+    "kind": "order",
+    "summary": "Force users who draw on the dark side and seek power above all. They hide in the shadows of the Republic for a thousand years.",
+    "related": [
+      "the-dark-side",
+      "rule-of-two-term",
+      "darth"
+    ]
+  },
+  {
+    "id": "confederacy-of-independent-systems",
+    "name": "Confederacy of Independent Systems",
+    "continuity": "canon",
+    "kind": "government",
+    "summary": "The Separatists: worlds and corporations that break away from the Republic and fight it with droid armies during the Clone Wars.",
+    "founded": -24,
+    "dissolved": -19,
+    "leaders": [
+      "dooku"
+    ],
+    "related": [
+      "geonosis"
+    ],
+    "needsReview": true,
+    "reviewNote": "Check the founding year (about 24 BBY)."
+  },
+  {
+    "id": "grand-army-of-the-republic",
+    "name": "Grand Army of the Republic",
+    "continuity": "canon",
+    "kind": "military",
+    "summary": "The Republic's clone army, grown on Kamino and led in battle by Jedi generals during the Clone Wars.",
+    "founded": -22,
+    "dissolved": -19,
+    "related": [
+      "kamino",
+      "venator-class-star-destroyer"
+    ]
+  },
+  {
+    "id": "galactic-empire",
+    "name": "Galactic Empire",
+    "continuity": "canon",
+    "kind": "government",
+    "summary": "The authoritarian regime that replaces the Republic, ruling through fear, a vast navy and stormtrooper legions.",
+    "founded": -19,
+    "dissolved": 5,
+    "leaders": [
+      "palpatine"
+    ],
+    "related": [
+      "stormtrooper",
+      "imperial-star-destroyer",
+      "death-star",
+      "tie-fighter"
+    ],
+    "needsReview": true,
+    "reviewNote": "End date taken as the Galactic Concordance (5 ABY); check."
+  },
+  {
+    "id": "inquisitorius",
+    "name": "Inquisitorius",
+    "continuity": "canon",
+    "kind": "order",
+    "summary": "Imperial dark-side agents, many of them fallen Jedi, who hunt down survivors of the Jedi Order.",
+    "related": [
+      "galactic-empire"
+    ]
+  },
+  {
+    "id": "rebel-alliance",
+    "name": "Rebel Alliance",
+    "continuity": "canon",
+    "kind": "military",
+    "summary": "A coalition of resistance cells, defectors and idealists that fights to restore the Republic.",
+    "founded": -2,
+    "dissolved": 5,
+    "related": [
+      "t-65-x-wing",
+      "y-wing",
+      "yavin-4",
+      "hoth"
+    ],
+    "needsReview": true,
+    "reviewNote": "Check the formal founding year (about 2 BBY) and when it became the New Republic."
+  },
+  {
+    "id": "the-new-republic",
+    "name": "New Republic",
+    "continuity": "canon",
+    "kind": "government",
+    "summary": "The government formed after the Empire's defeat. It disarms quickly and prefers not to look too hard at the Empire's remnants.",
+    "founded": 4,
+    "needsReview": true,
+    "reviewNote": "Check the founding year."
+  },
+  {
+    "id": "first-order",
+    "name": "First Order",
+    "continuity": "canon",
+    "kind": "military",
+    "summary": "A militarized power that grows out of the Empire's remnants in the Unknown Regions and strikes at the New Republic.",
+    "leaders": [
+      "snoke"
+    ],
+    "related": [
+      "starkiller-base-term",
+      "stormtrooper"
+    ]
+  },
+  {
+    "id": "the-resistance",
+    "name": "Resistance",
+    "continuity": "canon",
+    "kind": "military",
+    "summary": "A small private force led by Leia Organa to oppose the First Order when the New Republic will not.",
+    "leaders": [
+      "leia-organa"
+    ],
+    "related": [
+      "first-order"
+    ]
+  },
+  {
+    "id": "knights-of-ren",
+    "name": "Knights of Ren",
+    "continuity": "canon",
+    "kind": "order",
+    "summary": "A masked band of dark-side warriors who follow Kylo Ren.",
+    "leaders": [
+      "kylo-ren"
+    ]
+  },
+  {
+    "id": "mandalorians",
+    "name": "Mandalorians",
+    "continuity": "canon",
+    "kind": "clan",
+    "summary": "A warrior culture bound by armor, clans and creed rather than by species. Different factions disagree about what being Mandalorian means.",
+    "related": [
+      "mandalore",
+      "beskar",
+      "the-way",
+      "darksaber"
+    ]
+  },
+  {
+    "id": "nightsisters",
+    "name": "Nightsisters",
+    "continuity": "canon",
+    "kind": "order",
+    "summary": "A coven of witches on Dathomir who wield dark-side magic.",
+    "related": [
+      "dathomir"
+    ]
+  },
+  {
+    "id": "crimson-dawn",
+    "name": "Crimson Dawn",
+    "continuity": "canon",
+    "kind": "criminal",
+    "summary": "A powerful crime syndicate with agents and front men across the galaxy.",
+    "spoilerSummary": "Its true leader is revealed at the end of Solo to be Maul."
+  },
+  {
+    "id": "hutt-clan",
+    "name": "Hutt Clan",
+    "continuity": "canon",
+    "kind": "criminal",
+    "summary": "The crime families of the Hutts, who control smuggling routes and much of the Outer Rim from places like Tatooine.",
+    "related": [
+      "tatooine",
+      "hutt"
+    ]
+  },
+  {
+    "id": "bounty-hunters-guild",
+    "name": "Bounty Hunters' Guild",
+    "continuity": "canon",
+    "kind": "criminal",
+    "summary": "A loose organization that hands out bounties and keeps its members to a code of conduct."
+  }
+]
