@@ -5,8 +5,11 @@
 import type { ComponentType } from 'preact';
 import './star-wars/theme.css';
 import { StarWarsHero } from './star-wars/Hero';
+import './lord-of-the-rings/theme.css';
+import { LotrHero } from './lord-of-the-rings/Hero';
 
 /** Ilustración de cabecera del inicio de cada saga. */
 export const sagaHeroes: Record<string, ComponentType<{ name: string; tagline?: string }>> = {
   'star-wars': StarWarsHero,
+  'lord-of-the-rings': LotrHero,
 };

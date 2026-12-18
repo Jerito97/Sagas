@@ -1,0 +1,524 @@
+[
+  {
+    "id": "q-bag-end",
+    "difficulty": "easy",
+    "question": "What is the name of Bilbo and Frodo's home in the Shire?",
+    "options": [
+      "Bag End",
+      "Brandy Hall",
+      "Crickhollow",
+      "Great Smials"
+    ],
+    "answer": 0,
+    "explanation": "Bag End, at the top of the Hill in Hobbiton.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-fellowship-size",
+    "difficulty": "easy",
+    "question": "How many members does the Fellowship of the Ring have?",
+    "options": [
+      "Seven",
+      "Eight",
+      "Nine",
+      "Twelve"
+    ],
+    "answer": 2,
+    "explanation": "Nine walkers, to match the Nine Riders.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-strider",
+    "difficulty": "easy",
+    "question": "Which character is known in Bree as \"Strider\"?",
+    "options": [
+      "Boromir",
+      "Aragorn",
+      "Faramir",
+      "Legolas"
+    ],
+    "answer": 1,
+    "explanation": "Aragorn, a Ranger of the North.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-gimli-race",
+    "difficulty": "easy",
+    "question": "What race is Gimli?",
+    "options": [
+      "Elf",
+      "Hobbit",
+      "Dwarf",
+      "Man"
+    ],
+    "answer": 2,
+    "explanation": "Gimli, son of Glóin, is a Dwarf.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-mount-doom",
+    "difficulty": "easy",
+    "question": "Where can the One Ring be destroyed?",
+    "options": [
+      "In Rivendell",
+      "In the fires of Mount Doom",
+      "At the Grey Havens",
+      "In a dragon's fire"
+    ],
+    "answer": 1,
+    "explanation": "Only in the fires where it was forged.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-phial",
+    "difficulty": "easy",
+    "question": "Who gives Frodo a phial holding the light of a star?",
+    "options": [
+      "Arwen",
+      "Elrond",
+      "Galadriel",
+      "Gandalf"
+    ],
+    "answer": 2,
+    "explanation": "Galadriel, in Lothlórien.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-sting",
+    "difficulty": "easy",
+    "question": "What is the name of the Elven blade Bilbo gives to Frodo?",
+    "options": [
+      "Glamdring",
+      "Sting",
+      "Orcrist",
+      "Andúril"
+    ],
+    "answer": 1,
+    "explanation": "Sting, which glows blue when orcs are near.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-smeagol",
+    "difficulty": "easy",
+    "question": "What was Gollum's name before the Ring changed him?",
+    "options": [
+      "Déagol",
+      "Sméagol",
+      "Gríma",
+      "Bilbo"
+    ],
+    "answer": 1,
+    "explanation": "Sméagol, of a hobbit-like riverside folk.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-isengard",
+    "difficulty": "easy",
+    "question": "Which wizard lives in the tower of Orthanc at Isengard?",
+    "options": [
+      "Gandalf",
+      "Radagast",
+      "Saruman",
+      "Alatar"
+    ],
+    "answer": 2,
+    "explanation": "Saruman the White.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-rohan-horses",
+    "difficulty": "easy",
+    "question": "The people of Rohan are famous for what?",
+    "options": [
+      "Their ships",
+      "Their horses",
+      "Their mines",
+      "Their libraries"
+    ],
+    "answer": 1,
+    "explanation": "The Rohirrim are the horse-lords.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-hobbit-feet",
+    "difficulty": "easy",
+    "question": "What do hobbits usually not wear?",
+    "options": [
+      "Hats",
+      "Shoes",
+      "Waistcoats",
+      "Rings"
+    ],
+    "answer": 1,
+    "explanation": "Their feet have tough soles and thick hair.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-glamdring",
+    "difficulty": "medium",
+    "question": "What is the name of Gandalf's sword?",
+    "options": [
+      "Glamdring",
+      "Orcrist",
+      "Narsil",
+      "Herugrim"
+    ],
+    "answer": 0,
+    "explanation": "Glamdring, found in a troll hoard in The Hobbit.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-narsil",
+    "difficulty": "medium",
+    "question": "Andúril is reforged from the shards of which sword?",
+    "options": [
+      "Glamdring",
+      "Narsil",
+      "Ringil",
+      "Anglachel"
+    ],
+    "answer": 1,
+    "explanation": "Narsil, the sword of Elendil.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-mithrandir",
+    "difficulty": "medium",
+    "question": "What do the Elves call Gandalf?",
+    "options": [
+      "Olórin",
+      "Mithrandir",
+      "Incánus",
+      "Tharkûn"
+    ],
+    "answer": 1,
+    "explanation": "Mithrandir, the Grey Pilgrim.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-denethor-sons",
+    "difficulty": "medium",
+    "question": "Who is the father of Boromir and Faramir?",
+    "options": [
+      "Théoden",
+      "Ecthelion",
+      "Denethor",
+      "Imrahil"
+    ],
+    "answer": 2,
+    "explanation": "Denethor II, Steward of Gondor.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-prancing-pony",
+    "difficulty": "medium",
+    "question": "What is the name of the inn at Bree?",
+    "options": [
+      "The Green Dragon",
+      "The Prancing Pony",
+      "The Golden Perch",
+      "The Ivy Bush"
+    ],
+    "answer": 1,
+    "explanation": "The Prancing Pony, kept by Barliman Butterbur.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-shelob",
+    "difficulty": "medium",
+    "question": "What kind of creature is Shelob?",
+    "options": [
+      "A dragon",
+      "A giant spider",
+      "A troll",
+      "A wolf"
+    ],
+    "answer": 1,
+    "explanation": "An ancient giant spider in the pass of Cirith Ungol.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-bilbo-ring-year",
+    "difficulty": "medium",
+    "question": "In which year of the Third Age does Bilbo find the Ring?",
+    "options": [
+      "2770",
+      "2941",
+      "3001",
+      "3018"
+    ],
+    "answer": 1,
+    "explanation": "T.A. 2941, during the Quest of Erebor.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-ringwraiths",
+    "difficulty": "medium",
+    "question": "By what other name are the Nazgûl known?",
+    "options": [
+      "Barrow-wights",
+      "Ringwraiths",
+      "Watchers",
+      "Wargs"
+    ],
+    "answer": 1,
+    "explanation": "The Ringwraiths: nine kings of Men enslaved by their rings.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-lembas",
+    "difficulty": "medium",
+    "question": "What is the Elven waybread called?",
+    "options": [
+      "Cram",
+      "Lembas",
+      "Miruvor",
+      "Seedcake"
+    ],
+    "answer": 1,
+    "explanation": "Lembas: one bite can keep a traveller going for a day.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-celebrimbor",
+    "difficulty": "medium",
+    "question": "Which Elven-smith forged the Three Rings?",
+    "options": [
+      "Fëanor",
+      "Gil-galad",
+      "Celebrimbor",
+      "Círdan"
+    ],
+    "answer": 2,
+    "explanation": "Celebrimbor of Eregion, without Sauron's touch.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-erebor",
+    "difficulty": "medium",
+    "question": "Thorin's company sets out to reclaim which mountain?",
+    "options": [
+      "Caradhras",
+      "Erebor",
+      "Mount Doom",
+      "Weathertop"
+    ],
+    "answer": 1,
+    "explanation": "Erebor, the Lonely Mountain.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-eleventy-one",
+    "difficulty": "hard",
+    "question": "How old does Bilbo turn at his farewell party?",
+    "options": [
+      "99",
+      "100",
+      "111",
+      "120"
+    ],
+    "answer": 2,
+    "explanation": "Eleventy-one, sharing the day with Frodo's coming of age at 33.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-istari-nature",
+    "difficulty": "hard",
+    "question": "What are the wizards (Istari) in their true nature?",
+    "options": [
+      "Valar",
+      "Maiar",
+      "Elves of Valinor",
+      "Men of Númenor"
+    ],
+    "answer": 1,
+    "explanation": "Maiar, spirits sent from the West in the shape of old men.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-narya",
+    "difficulty": "hard",
+    "question": "Which of the Three Rings does Gandalf bear?",
+    "options": [
+      "Vilya",
+      "Nenya",
+      "Narya",
+      "None of them"
+    ],
+    "answer": 2,
+    "explanation": "Narya, the Ring of Fire, given to him by Círdan.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-nenya",
+    "difficulty": "hard",
+    "question": "Which of the Three Rings does Galadriel keep?",
+    "options": [
+      "Vilya",
+      "Nenya",
+      "Narya",
+      "The One"
+    ],
+    "answer": 1,
+    "explanation": "Nenya, the Ring of Water.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-numenor",
+    "difficulty": "hard",
+    "question": "What was the island kingdom of Men that sank beneath the sea?",
+    "options": [
+      "Gondolin",
+      "Doriath",
+      "Númenor",
+      "Nargothrond"
+    ],
+    "answer": 2,
+    "explanation": "Númenor, drowned at the end of its pride.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-khazad-dum",
+    "difficulty": "hard",
+    "question": "What is the Dwarven name for Moria?",
+    "options": [
+      "Erebor",
+      "Khazad-dûm",
+      "Belegost",
+      "Nogrod"
+    ],
+    "answer": 1,
+    "explanation": "Khazad-dûm, the Dwarrowdelf.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-morgoth",
+    "difficulty": "hard",
+    "question": "Who was the first Dark Lord, whom Sauron once served?",
+    "options": [
+      "Ungoliant",
+      "Glaurung",
+      "Morgoth",
+      "Durin's Bane"
+    ],
+    "answer": 2,
+    "explanation": "Morgoth, the fallen Vala.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-palantiri",
+    "difficulty": "hard",
+    "question": "What are the seeing-stones of Númenor called?",
+    "options": [
+      "Silmarils",
+      "Palantíri",
+      "Elessars",
+      "Arkenstones"
+    ],
+    "answer": 1,
+    "explanation": "Palantíri, \"those that see from afar\".",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-earendil",
+    "difficulty": "hard",
+    "question": "Who is Elrond's father?",
+    "options": [
+      "Thingol",
+      "Eärendil",
+      "Elendil",
+      "Círdan"
+    ],
+    "answer": 1,
+    "explanation": "Eärendil the Mariner, who sails the sky with a Silmaril.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-ar-pharazon",
+    "difficulty": "hard",
+    "question": "Which king of Númenor brought Sauron back as a captive?",
+    "options": [
+      "Elendil",
+      "Tar-Minyatur",
+      "Ar-Pharazôn",
+      "Isildur"
+    ],
+    "answer": 2,
+    "explanation": "Ar-Pharazôn the Golden, who was ruined by it.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-fangorn",
+    "difficulty": "hard",
+    "question": "What is Treebeard's name in Elvish?",
+    "options": [
+      "Bregalad",
+      "Fangorn",
+      "Skinbark",
+      "Leaflock"
+    ],
+    "answer": 1,
+    "explanation": "Fangorn, the same as his forest.",
+    "continuity": "canon"
+  },
+  {
+    "id": "q-witch-king-slain",
+    "difficulty": "medium",
+    "question": "Who strikes down the Witch-king on the Pelennor Fields?",
+    "options": [
+      "Aragorn",
+      "Éomer",
+      "Éowyn",
+      "Gandalf"
+    ],
+    "answer": 2,
+    "explanation": "Éowyn, with Merry's help: \"no living man\" could do it.",
+    "continuity": "canon",
+    "spoiler": true
+  },
+  {
+    "id": "q-smaug-slain",
+    "difficulty": "easy",
+    "question": "Who kills Smaug?",
+    "options": [
+      "Thorin",
+      "Bard",
+      "Gandalf",
+      "Bilbo"
+    ],
+    "answer": 1,
+    "explanation": "Bard the Bowman, with a black arrow.",
+    "continuity": "canon",
+    "spoiler": true
+  },
+  {
+    "id": "q-gandalf-returns",
+    "difficulty": "easy",
+    "question": "After his fall in Moria, how does Gandalf return?",
+    "options": [
+      "As Gandalf the White",
+      "As a ghost",
+      "As an eagle",
+      "He does not return"
+    ],
+    "answer": 0,
+    "explanation": "He comes back as Gandalf the White.",
+    "continuity": "canon",
+    "spoiler": true
+  },
+  {
+    "id": "q-ring-end",
+    "difficulty": "medium",
+    "question": "What finally sends the One Ring into the fire?",
+    "options": [
+      "Frodo throws it",
+      "Sam throws it",
+      "Gollum falls with it",
+      "Gandalf casts it"
+    ],
+    "answer": 2,
+    "explanation": "Gollum bites it from Frodo's hand and falls.",
+    "continuity": "canon",
+    "spoiler": true
+  }
+]

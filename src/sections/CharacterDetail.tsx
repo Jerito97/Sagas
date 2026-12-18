@@ -8,6 +8,7 @@ import { EventCard } from '../components/EventCard';
 import { hiddenCount, kinOf, visible, type Link as KinLink } from '../core/relations';
 import { compareInUniverse } from '../core/orders';
 import { t } from '../i18n/en';
+import { vocab } from '../i18n/vocab';
 
 export function CharacterDetail({ id }: { id: string }) {
   const { data, progress } = useSaga();
@@ -87,7 +88,7 @@ export function CharacterDetail({ id }: { id: string }) {
           )}
           {c.homeworld && (
             <div>
-              <dt>{t.characters.homeworld}</dt>
+              <dt>{vocab(saga).homeworld}</dt>
               <dd>
                 {planet ? <Link href={`${base}/explore/planets/${planet.id}`}>{planet.name}</Link> : c.homeworld}
               </dd>

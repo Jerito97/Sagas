@@ -30,7 +30,8 @@ export const Region = z.enum([
 export const Planet = z
   .object({
     ...Base,
-    region: Region.optional(),
+    /** Región: en Star Wars se usa la lista de Region; otras sagas usan sus propios nombres. */
+    region: z.string().min(1).optional(),
     /** Terreno o clima en pocas palabras ("Desert", "Ice", "Forest moon"). */
     terrain: z.string().optional(),
   })

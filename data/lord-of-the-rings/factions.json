@@ -1,0 +1,155 @@
+[
+  {
+    "id": "the-fellowship",
+    "name": "The Fellowship of the Ring",
+    "continuity": "canon",
+    "kind": "other",
+    "summary": "The nine companions chosen in Rivendell to take the Ring to Mordor: four hobbits, a wizard, two Men, an Elf and a Dwarf.",
+    "founded": 3018,
+    "related": [
+      "the-one-ring"
+    ]
+  },
+  {
+    "id": "istari",
+    "name": "Istari",
+    "continuity": "canon",
+    "kind": "order",
+    "summary": "The order of wizards sent from the West in the Third Age to unite the free peoples against Sauron.",
+    "related": [
+      "maiar"
+    ]
+  },
+  {
+    "id": "white-council",
+    "name": "The White Council",
+    "continuity": "canon",
+    "kind": "order",
+    "summary": "A council of the Wise — Elves and wizards — formed to watch for and resist Sauron.",
+    "leaders": [
+      "saruman"
+    ]
+  },
+  {
+    "id": "nazgul",
+    "name": "The Nazgûl",
+    "continuity": "canon",
+    "kind": "military",
+    "summary": "The Nine Ringwraiths: kings of Men who took rings from Sauron and became his deathless servants.",
+    "leaders": [
+      "witch-king-of-angmar"
+    ],
+    "related": [
+      "the-great-rings"
+    ]
+  },
+  {
+    "id": "rangers-of-the-north",
+    "name": "Rangers of the North",
+    "continuity": "canon",
+    "kind": "military",
+    "summary": "The last Dúnedain of the north, who guard lands like the Shire without thanks or recognition.",
+    "leaders": [
+      "aragorn"
+    ]
+  },
+  {
+    "id": "realm-of-gondor",
+    "name": "Gondor",
+    "continuity": "canon",
+    "kind": "government",
+    "summary": "The southern realm founded by Elendil's sons, ruled by Stewards since its line of kings failed.",
+    "leaders": [
+      "denethor"
+    ],
+    "related": [
+      "minas-tirith",
+      "stewards-of-gondor"
+    ]
+  },
+  {
+    "id": "rohirrim",
+    "name": "The Rohirrim",
+    "continuity": "canon",
+    "kind": "government",
+    "summary": "The horse-lords of Rohan, a proud people of riders, old allies of Gondor.",
+    "leaders": [
+      "theoden"
+    ],
+    "related": [
+      "edoras"
+    ]
+  },
+  {
+    "id": "dwarves-of-erebor",
+    "name": "Dwarves of Erebor",
+    "continuity": "canon",
+    "kind": "clan",
+    "summary": "The Dwarves of the Lonely Mountain and their exiled kin, of the line of Durin.",
+    "leaders": [
+      "thorin-oakenshield"
+    ],
+    "related": [
+      "erebor",
+      "dwarf"
+    ]
+  },
+  {
+    "id": "elves-of-lothlorien",
+    "name": "Elves of Lothlórien",
+    "continuity": "canon",
+    "kind": "clan",
+    "summary": "The Elves of the Golden Wood, who keep the old ways under Galadriel's protection.",
+    "leaders": [
+      "galadriel",
+      "celeborn"
+    ],
+    "related": [
+      "lothlorien",
+      "elf"
+    ]
+  },
+  {
+    "id": "ents-of-fangorn",
+    "name": "Ents",
+    "continuity": "canon",
+    "kind": "clan",
+    "summary": "The ancient shepherds of the trees, slow to anger and terrible once roused.",
+    "leaders": [
+      "treebeard"
+    ],
+    "related": [
+      "fangorn",
+      "ent"
+    ]
+  },
+  {
+    "id": "uruk-hai",
+    "name": "Uruk-hai",
+    "continuity": "canon",
+    "kind": "military",
+    "summary": "A breed of large, strong orcs that do not fear the sun, serving Saruman.",
+    "leaders": [
+      "saruman"
+    ],
+    "related": [
+      "isengard",
+      "orc"
+    ]
+  },
+  {
+    "id": "armies-of-mordor",
+    "name": "Armies of Mordor",
+    "continuity": "canon",
+    "kind": "military",
+    "summary": "The orcs, trolls and allied Men under Sauron's command.",
+    "leaders": [
+      "sauron"
+    ],
+    "related": [
+      "mordor",
+      "orc",
+      "troll"
+    ]
+  }
+]

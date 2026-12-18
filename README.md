@@ -263,6 +263,28 @@ El validador revisa que `homeworld` y `affiliations` de los personajes, y `leade
 
 La ficha de cada entrada arma sola las listas inversas: quiénes nacieron en un planeta, qué personajes pertenecen a una facción, qué naves usa y dónde se la menciona.
 
+## Textos propios de cada saga (`labels` en `sagas.json`)
+
+Por defecto la app usa los nombres de Star Wars ("Planets", "Force users"…). Cada saga puede reemplazarlos:
+
+```jsonc
+"labels": {
+  "forceUsers": "Wizards & Ring-wielders",   // filtro de personajes y leyenda de árboles
+  "homeworld": "Home",
+  "placeGlyph": "map",                       // lugares con ícono de mapa en vez de planeta
+  "kinds": { "planets": "Places", "factions": "Peoples & realms", "glossary": "Lore & artifacts" },
+  "singular": { "planets": "Place" },
+  "factionKinds": { "government": "Realms" },
+  "categories": { "force": "Powers", "technology": "Artifacts" }
+}
+```
+
+En El Señor de los Anillos `planets.json` guarda **lugares** y `region` es texto libre (las regiones se muestran en el orden en que aparecen en el archivo).
+
+### Calendario de las Edades (`"calendar": "ages"`)
+
+Un solo número encadena las Edades: Tercera Edad = el año tal cual (T.A. 3019 → `3019`); Segunda Edad = año − 3441 (S.A. 3441 → `0`, S.A. 1 → `-3440`); Primera Edad = año − 4031 (F.A. 590 → `-3441`); Cuarta Edad = año + 3021 (Fo.A. 1 → `3022`); `-4031` o menos = Años de los Árboles.
+
 ## Imágenes propias (opcional)
 
 Si dejás un archivo en `data/<saga>/art/<carpeta>/<id>.svg` (también sirve `.webp` o `.png`), la app lo usa en lugar del dibujo generado. Si no existe, sigue el dibujo automático.

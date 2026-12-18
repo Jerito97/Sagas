@@ -1,0 +1,740 @@
+[
+  {
+    "id": "frodo-baggins",
+    "name": "Frodo Baggins",
+    "species": "Hobbit",
+    "homeworld": "the-shire",
+    "affiliations": [
+      "the-fellowship"
+    ],
+    "role": "Ring-bearer",
+    "born": 2968,
+    "continuity": "canon",
+    "summary": "Bilbo's heir and younger cousin, a thoughtful hobbit who agrees to carry the One Ring to Mordor.",
+    "appearsIn": [
+      "the-fellowship-of-the-ring",
+      "the-two-towers",
+      "the-return-of-the-king",
+      "the-fellowship-of-the-ring-book",
+      "the-two-towers-book",
+      "the-return-of-the-king-book",
+      "an-unexpected-journey",
+      "bakshi-the-lord-of-the-rings",
+      "rankin-bass-the-return-of-the-king"
+    ]
+  },
+  {
+    "id": "samwise-gamgee",
+    "name": "Samwise Gamgee",
+    "aliases": [
+      "Sam"
+    ],
+    "species": "Hobbit",
+    "homeworld": "the-shire",
+    "affiliations": [
+      "the-fellowship"
+    ],
+    "role": "Gardener and companion",
+    "born": 2980,
+    "continuity": "canon",
+    "summary": "Frodo's gardener and most loyal friend, who refuses to let him walk into Mordor alone.",
+    "appearsIn": [
+      "the-fellowship-of-the-ring",
+      "the-two-towers",
+      "the-return-of-the-king",
+      "the-fellowship-of-the-ring-book",
+      "the-two-towers-book",
+      "the-return-of-the-king-book",
+      "bakshi-the-lord-of-the-rings",
+      "rankin-bass-the-return-of-the-king"
+    ]
+  },
+  {
+    "id": "meriadoc-brandybuck",
+    "name": "Meriadoc Brandybuck",
+    "aliases": [
+      "Merry"
+    ],
+    "species": "Hobbit",
+    "homeworld": "the-shire",
+    "affiliations": [
+      "the-fellowship"
+    ],
+    "born": 2982,
+    "continuity": "canon",
+    "summary": "A clever, practical hobbit from Buckland who ends up riding with the horse-lords of Rohan.",
+    "appearsIn": [
+      "the-fellowship-of-the-ring",
+      "the-two-towers",
+      "the-return-of-the-king",
+      "the-fellowship-of-the-ring-book",
+      "the-two-towers-book",
+      "the-return-of-the-king-book"
+    ]
+  },
+  {
+    "id": "peregrin-took",
+    "name": "Peregrin Took",
+    "aliases": [
+      "Pippin"
+    ],
+    "species": "Hobbit",
+    "homeworld": "the-shire",
+    "affiliations": [
+      "the-fellowship"
+    ],
+    "born": 2990,
+    "continuity": "canon",
+    "summary": "The youngest of the Fellowship, curious and impulsive, who ends up in the service of Gondor.",
+    "appearsIn": [
+      "the-fellowship-of-the-ring",
+      "the-two-towers",
+      "the-return-of-the-king",
+      "the-fellowship-of-the-ring-book",
+      "the-two-towers-book",
+      "the-return-of-the-king-book"
+    ]
+  },
+  {
+    "id": "bilbo-baggins",
+    "name": "Bilbo Baggins",
+    "species": "Hobbit",
+    "homeworld": "the-shire",
+    "role": "Burglar, then author",
+    "born": 2890,
+    "continuity": "canon",
+    "summary": "A respectable hobbit who once went on an adventure with dwarves and came back with a magic ring and a lot of stories.",
+    "appearsIn": [
+      "an-unexpected-journey",
+      "the-desolation-of-smaug",
+      "the-battle-of-the-five-armies",
+      "the-fellowship-of-the-ring",
+      "the-two-towers",
+      "the-return-of-the-king",
+      "the-hobbit-book",
+      "the-fellowship-of-the-ring-book",
+      "rankin-bass-the-hobbit"
+    ]
+  },
+  {
+    "id": "gandalf",
+    "name": "Gandalf",
+    "aliases": [
+      "Mithrandir",
+      "Gandalf the Grey"
+    ],
+    "spoilerAliases": [
+      "Gandalf the White"
+    ],
+    "species": "Maia (one of the Istari)",
+    "affiliations": [
+      "istari",
+      "white-council",
+      "the-fellowship"
+    ],
+    "role": "Wizard",
+    "forceSensitive": true,
+    "continuity": "canon",
+    "summary": "A wandering wizard, fond of hobbits and fireworks, who has spent centuries quietly opposing Sauron.",
+    "appearsIn": [
+      "the-fellowship-of-the-ring",
+      "the-two-towers",
+      "the-return-of-the-king",
+      "the-fellowship-of-the-ring-book",
+      "the-two-towers-book",
+      "the-return-of-the-king-book",
+      "an-unexpected-journey",
+      "the-desolation-of-smaug",
+      "the-battle-of-the-five-armies",
+      "the-hobbit-book",
+      "the-rings-of-power"
+    ]
+  },
+  {
+    "id": "aragorn",
+    "name": "Aragorn",
+    "aliases": [
+      "Strider"
+    ],
+    "spoilerAliases": [
+      "King Elessar"
+    ],
+    "species": "Man (Dúnedain)",
+    "affiliations": [
+      "rangers-of-the-north",
+      "the-fellowship"
+    ],
+    "role": "Ranger and heir of Isildur",
+    "born": 2931,
+    "continuity": "canon",
+    "summary": "A weathered Ranger of the North who is also the hidden heir to the thrones of Gondor and Arnor.",
+    "appearsIn": [
+      "the-fellowship-of-the-ring",
+      "the-two-towers",
+      "the-return-of-the-king",
+      "the-fellowship-of-the-ring-book",
+      "the-two-towers-book",
+      "the-return-of-the-king-book"
+    ]
+  },
+  {
+    "id": "legolas",
+    "name": "Legolas",
+    "species": "Elf",
+    "homeworld": "mirkwood",
+    "affiliations": [
+      "the-fellowship"
+    ],
+    "role": "Archer",
+    "continuity": "canon",
+    "summary": "An Elf prince of the Woodland Realm, a superb archer with keen senses.",
+    "appearsIn": [
+      "the-fellowship-of-the-ring",
+      "the-two-towers",
+      "the-return-of-the-king",
+      "the-fellowship-of-the-ring-book",
+      "the-two-towers-book",
+      "the-return-of-the-king-book",
+      "the-desolation-of-smaug",
+      "the-battle-of-the-five-armies"
+    ]
+  },
+  {
+    "id": "gimli",
+    "name": "Gimli",
+    "species": "Dwarf",
+    "homeworld": "erebor",
+    "affiliations": [
+      "the-fellowship"
+    ],
+    "role": "Warrior",
+    "born": 2879,
+    "continuity": "canon",
+    "summary": "A proud, stubborn Dwarf warrior who represents his people in the Fellowship.",
+    "appearsIn": [
+      "the-fellowship-of-the-ring",
+      "the-two-towers",
+      "the-return-of-the-king",
+      "the-fellowship-of-the-ring-book",
+      "the-two-towers-book",
+      "the-return-of-the-king-book"
+    ]
+  },
+  {
+    "id": "boromir",
+    "name": "Boromir",
+    "species": "Man of Gondor",
+    "homeworld": "minas-tirith",
+    "affiliations": [
+      "realm-of-gondor",
+      "the-fellowship"
+    ],
+    "born": 2978,
+    "continuity": "canon",
+    "summary": "The eldest son of Gondor's Steward: brave and strong, and tempted by the Ring as a weapon for his people.",
+    "spoilerSummary": "He falls defending Merry and Pippin from Uruk-hai, having redeemed himself.",
+    "appearsIn": [
+      "the-fellowship-of-the-ring",
+      "the-two-towers",
+      "the-return-of-the-king",
+      "the-fellowship-of-the-ring-book"
+    ]
+  },
+  {
+    "id": "faramir",
+    "name": "Faramir",
+    "species": "Man of Gondor",
+    "homeworld": "minas-tirith",
+    "affiliations": [
+      "realm-of-gondor"
+    ],
+    "born": 2983,
+    "continuity": "canon",
+    "summary": "Boromir's younger brother, a captain of Gondor who values wisdom over glory.",
+    "appearsIn": [
+      "the-two-towers",
+      "the-return-of-the-king",
+      "the-two-towers-book",
+      "the-return-of-the-king-book"
+    ]
+  },
+  {
+    "id": "denethor",
+    "name": "Denethor II",
+    "species": "Man of Gondor",
+    "homeworld": "minas-tirith",
+    "affiliations": [
+      "realm-of-gondor"
+    ],
+    "role": "Steward of Gondor",
+    "continuity": "canon",
+    "summary": "The Steward ruling Gondor in the absence of its king: brilliant, proud and worn down by despair.",
+    "appearsIn": [
+      "the-return-of-the-king",
+      "the-return-of-the-king-book"
+    ]
+  },
+  {
+    "id": "theoden",
+    "name": "Théoden",
+    "species": "Man of Rohan",
+    "homeworld": "edoras",
+    "affiliations": [
+      "rohirrim"
+    ],
+    "role": "King of Rohan",
+    "born": 2948,
+    "continuity": "canon",
+    "summary": "King of Rohan, aged before his time by a treacherous counselor.",
+    "appearsIn": [
+      "the-two-towers",
+      "the-return-of-the-king",
+      "the-two-towers-book",
+      "the-return-of-the-king-book"
+    ]
+  },
+  {
+    "id": "eowyn",
+    "name": "Éowyn",
+    "species": "Man of Rohan",
+    "homeworld": "edoras",
+    "affiliations": [
+      "rohirrim"
+    ],
+    "role": "Shieldmaiden",
+    "born": 2995,
+    "continuity": "canon",
+    "summary": "Théoden's niece, a shieldmaiden of Rohan who refuses to be left behind while others fight.",
+    "spoilerSummary": "She faces the Witch-king on the Pelennor Fields and strikes him down with Merry's help.",
+    "appearsIn": [
+      "the-two-towers",
+      "the-return-of-the-king",
+      "the-two-towers-book",
+      "the-return-of-the-king-book"
+    ]
+  },
+  {
+    "id": "eomer",
+    "name": "Éomer",
+    "species": "Man of Rohan",
+    "homeworld": "edoras",
+    "affiliations": [
+      "rohirrim"
+    ],
+    "role": "Marshal of the Riddermark",
+    "born": 2991,
+    "continuity": "canon",
+    "summary": "Éowyn's brother, a marshal of the Riddermark loyal to his king even when banished.",
+    "appearsIn": [
+      "the-two-towers",
+      "the-return-of-the-king",
+      "the-two-towers-book",
+      "the-return-of-the-king-book"
+    ]
+  },
+  {
+    "id": "grima-wormtongue",
+    "name": "Gríma Wormtongue",
+    "species": "Man of Rohan",
+    "homeworld": "edoras",
+    "role": "Counselor",
+    "continuity": "canon",
+    "summary": "Théoden's chief counselor, who whispers the king into weakness on Saruman's behalf.",
+    "appearsIn": [
+      "the-two-towers",
+      "the-two-towers-book",
+      "the-return-of-the-king-book"
+    ]
+  },
+  {
+    "id": "gollum",
+    "name": "Gollum",
+    "aliases": [
+      "Sméagol"
+    ],
+    "species": "Stoor (early hobbit-folk), corrupted by the Ring",
+    "role": "Former Ring-bearer",
+    "continuity": "canon",
+    "summary": "A wretched creature consumed by centuries of possessing the Ring, torn between love and hatred for it.",
+    "appearsIn": [
+      "the-fellowship-of-the-ring",
+      "the-two-towers",
+      "the-return-of-the-king",
+      "the-fellowship-of-the-ring-book",
+      "the-two-towers-book",
+      "the-return-of-the-king-book",
+      "an-unexpected-journey",
+      "the-hobbit-book"
+    ]
+  },
+  {
+    "id": "sauron",
+    "name": "Sauron",
+    "aliases": [
+      "The Dark Lord",
+      "The Necromancer"
+    ],
+    "spoilerAliases": [
+      "Annatar",
+      "Halbrand"
+    ],
+    "species": "Maia",
+    "homeworld": "barad-dur",
+    "affiliations": [
+      "armies-of-mordor"
+    ],
+    "role": "Dark Lord",
+    "forceSensitive": true,
+    "continuity": "canon",
+    "summary": "The Dark Lord: a fallen spirit who forged the One Ring to rule all the others, and who cannot be truly defeated while it exists.",
+    "appearsIn": [
+      "the-fellowship-of-the-ring",
+      "the-two-towers",
+      "the-return-of-the-king",
+      "the-fellowship-of-the-ring-book",
+      "the-two-towers-book",
+      "the-return-of-the-king-book",
+      "the-battle-of-the-five-armies",
+      "the-rings-of-power",
+      "the-silmarillion",
+      "the-fall-of-numenor"
+    ]
+  },
+  {
+    "id": "saruman",
+    "name": "Saruman",
+    "aliases": [
+      "Saruman the White"
+    ],
+    "species": "Maia (one of the Istari)",
+    "homeworld": "isengard",
+    "affiliations": [
+      "istari",
+      "white-council"
+    ],
+    "role": "Wizard",
+    "forceSensitive": true,
+    "continuity": "canon",
+    "summary": "Head of the order of wizards, a master of ring-lore whose studies have made him dangerously ambitious.",
+    "spoilerSummary": "He has secretly allied with Sauron and breeds an army of Uruk-hai at Isengard.",
+    "appearsIn": [
+      "the-fellowship-of-the-ring",
+      "the-two-towers",
+      "the-return-of-the-king",
+      "the-fellowship-of-the-ring-book",
+      "the-two-towers-book",
+      "the-return-of-the-king-book",
+      "an-unexpected-journey",
+      "the-battle-of-the-five-armies"
+    ]
+  },
+  {
+    "id": "radagast",
+    "name": "Radagast",
+    "aliases": [
+      "Radagast the Brown"
+    ],
+    "species": "Maia (one of the Istari)",
+    "affiliations": [
+      "istari"
+    ],
+    "role": "Wizard",
+    "forceSensitive": true,
+    "continuity": "canon",
+    "summary": "A wizard who prefers the company of birds and beasts to that of Elves and Men.",
+    "appearsIn": [
+      "an-unexpected-journey",
+      "the-desolation-of-smaug",
+      "the-battle-of-the-five-armies",
+      "the-fellowship-of-the-ring-book"
+    ]
+  },
+  {
+    "id": "elrond",
+    "name": "Elrond",
+    "species": "Half-elven",
+    "homeworld": "rivendell",
+    "affiliations": [
+      "white-council"
+    ],
+    "role": "Lord of Rivendell",
+    "forceSensitive": true,
+    "continuity": "canon",
+    "summary": "The Half-elven lord of Rivendell, a healer and loremaster who fought in the Last Alliance.",
+    "appearsIn": [
+      "the-fellowship-of-the-ring",
+      "the-two-towers",
+      "the-return-of-the-king",
+      "the-fellowship-of-the-ring-book",
+      "the-two-towers-book",
+      "the-return-of-the-king-book",
+      "an-unexpected-journey",
+      "the-rings-of-power",
+      "the-silmarillion"
+    ]
+  },
+  {
+    "id": "arwen",
+    "name": "Arwen",
+    "aliases": [
+      "Undómiel"
+    ],
+    "species": "Elf",
+    "homeworld": "rivendell",
+    "role": "Elven lady",
+    "continuity": "canon",
+    "summary": "Elrond's daughter, of whom it is said that the beauty of the Elves came back into the world in her.",
+    "appearsIn": [
+      "the-fellowship-of-the-ring",
+      "the-two-towers",
+      "the-return-of-the-king",
+      "the-return-of-the-king-book"
+    ]
+  },
+  {
+    "id": "celebrian",
+    "name": "Celebrían",
+    "species": "Elf",
+    "role": "Elven lady",
+    "continuity": "canon",
+    "summary": "Daughter of Galadriel and Celeborn, wife of Elrond and mother of Arwen. She sailed West long before the War of the Ring.",
+    "appearsIn": [
+      "unfinished-tales",
+      "the-return-of-the-king-book"
+    ]
+  },
+  {
+    "id": "galadriel",
+    "name": "Galadriel",
+    "species": "Elf",
+    "homeworld": "lothlorien",
+    "affiliations": [
+      "white-council",
+      "elves-of-lothlorien"
+    ],
+    "role": "Lady of Lórien",
+    "forceSensitive": true,
+    "continuity": "canon",
+    "summary": "The Lady of Lothlórien, one of the oldest and most powerful Elves still in Middle-earth.",
+    "appearsIn": [
+      "the-fellowship-of-the-ring",
+      "the-two-towers",
+      "the-return-of-the-king",
+      "the-fellowship-of-the-ring-book",
+      "the-two-towers-book",
+      "the-return-of-the-king-book",
+      "an-unexpected-journey",
+      "the-battle-of-the-five-armies",
+      "the-rings-of-power",
+      "the-silmarillion"
+    ]
+  },
+  {
+    "id": "celeborn",
+    "name": "Celeborn",
+    "species": "Elf",
+    "homeworld": "lothlorien",
+    "affiliations": [
+      "elves-of-lothlorien"
+    ],
+    "role": "Lord of Lórien",
+    "continuity": "canon",
+    "summary": "Lord of Lothlórien and Galadriel's husband.",
+    "appearsIn": [
+      "the-fellowship-of-the-ring",
+      "the-return-of-the-king",
+      "the-fellowship-of-the-ring-book"
+    ]
+  },
+  {
+    "id": "treebeard",
+    "name": "Treebeard",
+    "aliases": [
+      "Fangorn"
+    ],
+    "species": "Ent",
+    "homeworld": "fangorn",
+    "affiliations": [
+      "ents-of-fangorn"
+    ],
+    "role": "Shepherd of the trees",
+    "continuity": "canon",
+    "summary": "The oldest of the Ents, shepherds of the trees, who never says anything unless it is worth taking a long time to say.",
+    "appearsIn": [
+      "the-two-towers",
+      "the-two-towers-book",
+      "the-return-of-the-king-book"
+    ]
+  },
+  {
+    "id": "tom-bombadil",
+    "name": "Tom Bombadil",
+    "species": "Unknown",
+    "role": "Master of wood, water and hill",
+    "forceSensitive": true,
+    "continuity": "canon",
+    "summary": "A merry, mysterious being in the Old Forest on whom the Ring has no power at all.",
+    "appearsIn": [
+      "the-fellowship-of-the-ring-book",
+      "the-adventures-of-tom-bombadil",
+      "the-rings-of-power"
+    ]
+  },
+  {
+    "id": "witch-king-of-angmar",
+    "name": "Witch-king of Angmar",
+    "aliases": [
+      "Lord of the Nazgûl"
+    ],
+    "species": "Man (Ringwraith)",
+    "homeworld": "minas-morgul",
+    "affiliations": [
+      "nazgul"
+    ],
+    "role": "Lord of the Nazgûl",
+    "continuity": "canon",
+    "summary": "The chief of the Nine Ringwraiths, once a king of Men, and Sauron's most feared servant.",
+    "appearsIn": [
+      "the-fellowship-of-the-ring",
+      "the-two-towers",
+      "the-return-of-the-king",
+      "the-fellowship-of-the-ring-book",
+      "the-two-towers-book",
+      "the-return-of-the-king-book"
+    ]
+  },
+  {
+    "id": "thorin-oakenshield",
+    "name": "Thorin Oakenshield",
+    "species": "Dwarf",
+    "homeworld": "erebor",
+    "affiliations": [
+      "dwarves-of-erebor"
+    ],
+    "role": "King under the Mountain",
+    "continuity": "canon",
+    "summary": "The exiled heir of the Dwarf kingdom under the Lonely Mountain, determined to win back his home and its treasure.",
+    "appearsIn": [
+      "an-unexpected-journey",
+      "the-desolation-of-smaug",
+      "the-battle-of-the-five-armies",
+      "the-hobbit-book"
+    ]
+  },
+  {
+    "id": "smaug",
+    "name": "Smaug",
+    "species": "Dragon",
+    "homeworld": "erebor",
+    "role": "Dragon",
+    "continuity": "canon",
+    "summary": "A vast, vain and greedy dragon who seized the Lonely Mountain and its treasure.",
+    "appearsIn": [
+      "the-desolation-of-smaug",
+      "the-battle-of-the-five-armies",
+      "the-hobbit-book"
+    ]
+  },
+  {
+    "id": "bard",
+    "name": "Bard the Bowman",
+    "species": "Man",
+    "homeworld": "dale",
+    "role": "Bowman",
+    "continuity": "canon",
+    "summary": "A grim but honest bargeman of Lake-town, descended from the old lords of Dale.",
+    "appearsIn": [
+      "the-desolation-of-smaug",
+      "the-battle-of-the-five-armies",
+      "the-hobbit-book"
+    ]
+  },
+  {
+    "id": "elendil",
+    "name": "Elendil",
+    "species": "Man (Númenórean)",
+    "homeworld": "numenor",
+    "role": "High King of Arnor and Gondor",
+    "died": 0,
+    "continuity": "canon",
+    "summary": "A lord of Númenor who escaped its downfall and founded the realms of Arnor and Gondor in Middle-earth.",
+    "appearsIn": [
+      "the-rings-of-power",
+      "the-silmarillion",
+      "the-fall-of-numenor"
+    ]
+  },
+  {
+    "id": "isildur",
+    "name": "Isildur",
+    "species": "Man (Númenórean)",
+    "homeworld": "numenor",
+    "role": "King of Gondor",
+    "died": 2,
+    "continuity": "canon",
+    "summary": "Elendil's son, who cut the One Ring from Sauron's hand and refused to destroy it.",
+    "appearsIn": [
+      "the-fellowship-of-the-ring",
+      "the-rings-of-power",
+      "the-silmarillion",
+      "the-fall-of-numenor"
+    ]
+  },
+  {
+    "id": "celebrimbor",
+    "name": "Celebrimbor",
+    "species": "Elf",
+    "role": "Smith",
+    "continuity": "canon",
+    "summary": "A master Elven-smith of Eregion who forged the Rings of Power with the help of a mysterious stranger.",
+    "appearsIn": [
+      "the-rings-of-power",
+      "the-silmarillion",
+      "unfinished-tales"
+    ]
+  },
+  {
+    "id": "rosie-cotton",
+    "name": "Rosie Cotton",
+    "species": "Hobbit",
+    "homeworld": "the-shire",
+    "continuity": "canon",
+    "summary": "A hobbit lass of Bywater who has long been fond of Sam.",
+    "appearsIn": [
+      "the-return-of-the-king",
+      "the-return-of-the-king-book"
+    ]
+  },
+  {
+    "id": "helm-hammerhand",
+    "name": "Helm Hammerhand",
+    "species": "Man of Rohan",
+    "homeworld": "edoras",
+    "affiliations": [
+      "rohirrim"
+    ],
+    "role": "King of Rohan",
+    "died": 2759,
+    "continuity": "canon",
+    "summary": "The ninth king of Rohan, a man of terrible strength remembered in legend for his last winter.",
+    "appearsIn": [
+      "the-war-of-the-rohirrim",
+      "the-return-of-the-king-book"
+    ]
+  },
+  {
+    "id": "hera",
+    "name": "Héra",
+    "species": "Man of Rohan",
+    "homeworld": "edoras",
+    "affiliations": [
+      "rohirrim"
+    ],
+    "role": "Daughter of the king",
+    "continuity": "canon",
+    "summary": "Helm's daughter, a bold young rider who leads the story of The War of the Rohirrim. Created for the film.",
+    "appearsIn": [
+      "the-war-of-the-rohirrim"
+    ]
+  }
+]

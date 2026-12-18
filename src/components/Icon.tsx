@@ -30,6 +30,9 @@ const paths: Record<string, string> = {
   shield: 'M12 3l8 3v6c0 4.5-3.4 7.8-8 9-4.6-1.2-8-4.5-8-9V6zM12 8v8M8.5 11h7',
   ship: 'M12 3l3 7 6 3-6 1.5L12 21l-3-6.5L3 13l6-3zM12 10v4',
   glossary: 'M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11M9 7h6M9 10h4',
+  map: 'M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14',
+  mountain: 'M2 20l7-12 4 6 3-4 6 10zM9 8l2 3',
+  ring: 'M12 5a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM12 8a4 4 0 1 1 0 8 4 4 0 0 1 0-8z',
   alert: 'M12 4 2.5 20h19zM12 10v4M12 17h0',
 };
 

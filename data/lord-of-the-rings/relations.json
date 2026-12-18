@@ -1,0 +1,76 @@
+[
+  {
+    "from": "bilbo-baggins",
+    "to": "frodo-baggins",
+    "type": "parent",
+    "adoptive": true,
+    "note": "adopted heir and cousin"
+  },
+  {
+    "from": "elendil",
+    "to": "isildur",
+    "type": "parent"
+  },
+  {
+    "from": "galadriel",
+    "to": "celeborn",
+    "type": "partner"
+  },
+  {
+    "from": "galadriel",
+    "to": "celebrian",
+    "type": "parent"
+  },
+  {
+    "from": "celeborn",
+    "to": "celebrian",
+    "type": "parent"
+  },
+  {
+    "from": "elrond",
+    "to": "celebrian",
+    "type": "partner"
+  },
+  {
+    "from": "elrond",
+    "to": "arwen",
+    "type": "parent"
+  },
+  {
+    "from": "celebrian",
+    "to": "arwen",
+    "type": "parent"
+  },
+  {
+    "from": "aragorn",
+    "to": "arwen",
+    "type": "partner"
+  },
+  {
+    "from": "denethor",
+    "to": "boromir",
+    "type": "parent"
+  },
+  {
+    "from": "denethor",
+    "to": "faramir",
+    "type": "parent"
+  },
+  {
+    "from": "faramir",
+    "to": "eowyn",
+    "type": "partner",
+    "spoiler": true
+  },
+  {
+    "from": "samwise-gamgee",
+    "to": "rosie-cotton",
+    "type": "partner",
+    "spoiler": true
+  },
+  {
+    "from": "helm-hammerhand",
+    "to": "hera",
+    "type": "parent"
+  }
+]

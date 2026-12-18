@@ -5,20 +5,74 @@
     "tagline": "Explore · Follow · Discover",
     "enabled": true,
     "calendar": "bby-aby",
-    "workTypes": ["film", "series", "animated", "book", "comic", "game"]
+    "workTypes": [
+      "film",
+      "series",
+      "animated",
+      "book",
+      "comic",
+      "game"
+    ]
   },
   {
     "id": "harry-potter",
     "name": "Harry Potter",
     "enabled": false,
     "calendar": "gregorian",
-    "workTypes": ["film", "book", "special", "game"]
+    "workTypes": [
+      "film",
+      "book",
+      "special",
+      "game"
+    ]
   },
   {
     "id": "lord-of-the-rings",
     "name": "The Lord of the Rings",
-    "enabled": false,
+    "enabled": true,
     "calendar": "ages",
-    "workTypes": ["film", "book", "series", "animated", "game"]
+    "workTypes": [
+      "film",
+      "book",
+      "series",
+      "animated",
+      "game"
+    ],
+    "tagline": "Read · Watch · Wander",
+    "labels": {
+      "forceUsers": "Wizards & Ring-wielders",
+      "homeworld": "Home",
+      "encyclopediaSub": "Places, peoples, artifacts and lore",
+      "searchPlaceholder": "Works, characters, places…",
+      "searchHint": "Search across everything: works, characters, events, places, peoples and lore.",
+      "placeGlyph": "map",
+      "kinds": {
+        "planets": "Places",
+        "factions": "Peoples & realms",
+        "glossary": "Lore & artifacts"
+      },
+      "kindSub": {
+        "planets": "Lands, cities and strongholds of Middle-earth",
+        "factions": "Realms, orders, armies and folk",
+        "glossary": "Powers, artifacts, customs and creatures"
+      },
+      "singular": {
+        "planets": "Place",
+        "factions": "People or realm",
+        "glossary": "Lore"
+      },
+      "factionKinds": {
+        "government": "Realms",
+        "military": "Armies & wardens",
+        "order": "Orders & councils",
+        "clan": "Folk",
+        "other": "Fellowships"
+      },
+      "categories": {
+        "force": "Powers",
+        "technology": "Artifacts",
+        "species": "Peoples & creatures"
+      }
+    }
   }
 ]

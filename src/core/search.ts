@@ -1,6 +1,7 @@
 import MiniSearch from 'minisearch';
 import type { SagaData } from './data';
 import { t } from '../i18n/en';
+import { vocab } from '../i18n/vocab';
 import { encyclopediaKinds, type EncyclopediaKind } from './entities';
 
 const kindOf: Record<EncyclopediaKind, ResultKind> = { planets: 'planet', factions: 'faction', ships: 'ship', glossary: 'term' };
@@ -25,6 +26,7 @@ export function buildDocs(data: SagaData, spoilers: boolean): SearchDoc[] {
   const base = `/${data.saga.id}`;
   const cal = data.calendar;
   const docs: SearchDoc[] = [];
+  const enc = vocab(data.saga).encyclopedia;
   for (const w of data.works) {
     docs.push({
       id: `work:${w.id}`,
@@ -103,7 +105,7 @@ export function buildDocs(data: SagaData, spoilers: boolean): SearchDoc[] {
         id: `${kindOf[kind]}:${e.id}`,
         kind: kindOf[kind],
         title: e.name,
-        sub: [t.encyclopedia.singular[kind], extra[0] || extra[2] || ('category' in e ? t.encyclopedia.categories[e.category] : '')].filter(Boolean).join(' · '),
+        sub: [enc.singular[kind], extra[0] || extra[2] || ('category' in e ? enc.categories[e.category] : '')].filter(Boolean).join(' · '),
         href: `${base}/explore/${kind}/${e.id}`,
         names: e.name,
         body: [e.summary, spoilers ? e.spoilerSummary : '', ...extra].filter(Boolean).join(' '),

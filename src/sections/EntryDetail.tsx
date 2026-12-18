@@ -8,6 +8,7 @@ import { SpoilerToggle } from '../components/SpoilerToggle';
 import { backlinks, resolveRef, shown, type EncyclopediaKind } from '../core/entities';
 import { compareInUniverse } from '../core/orders';
 import { t } from '../i18n/en';
+import { vocab } from '../i18n/vocab';
 
 export function EntryDetail({ kind, id }: { kind: EncyclopediaKind; id: string }) {
   const { data, progress } = useSaga();
@@ -15,7 +16,8 @@ export function EntryDetail({ kind, id }: { kind: EncyclopediaKind; id: string }
   const base = `/${data.saga.id}`;
   const back = `${base}/explore/${kind}`;
   const e = data[kind].find((x) => x.id === id);
-  const enc = t.encyclopedia;
+  const v = vocab(data.saga);
+  const enc = v.encyclopedia;
 
   if (!e) {
     return (
@@ -40,7 +42,7 @@ export function EntryDetail({ kind, id }: { kind: EncyclopediaKind; id: string }
     );
   }
 
-  const labels = { ...t.typeSingular, ...t.refKinds };
+  const labels = { ...t.typeSingular, ...v.refKinds };
   const cal = data.calendar;
   const char = (cid: string) => data.charactersById.get(cid);
   const linkList = (items: { href: string; title: string; extra?: string }[]) => (

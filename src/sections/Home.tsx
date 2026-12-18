@@ -3,6 +3,7 @@ import { useSaga } from '../app/saga-context';
 import { Panel, ProgressRing, RowLink } from '../components/ui';
 import { Icon } from '../components/Icon';
 import { t } from '../i18n/en';
+import { vocab } from '../i18n/vocab';
 import { mainStat, pct } from '../core/stats';
 import { nextUp, resolveOrder } from '../core/orders';
 import { sagaHeroes } from '../sagas';
@@ -80,7 +81,7 @@ export function Home() {
       <Panel title={t.explore.title}>
         <div class="rows">
           {data.planets.length + data.factions.length + data.ships.length + data.glossary.length > 0 && (
-            <RowLink href={`${base}/explore`} icon="planet" title={t.encyclopedia.title} subtitle={t.encyclopedia.sub} />
+            <RowLink href={`${base}/explore`} icon="planet" title={t.encyclopedia.title} subtitle={vocab(data.saga).encyclopedia.sub} />
           )}
           {data.trees.length > 0 && <RowLink href={`${base}/trees`} icon="tree" title={t.explore.trees} subtitle={t.explore.treesSub} />}
           {data.quiz.length > 0 && <RowLink href={`${base}/quiz`} icon="trophy" title={t.explore.quiz} subtitle={t.explore.quizSub} />}

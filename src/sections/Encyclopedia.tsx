@@ -8,12 +8,14 @@ import { encyclopediaKinds, shown, type EncyclopediaEntry, type EncyclopediaKind
 import type { SagaData } from '../core/data';
 import { Region } from '../core/schema/encyclopedia';
 import { t } from '../i18n/en';
+import { vocab, type Vocab } from '../i18n/vocab';
 
 const norm = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
 /** Portada: las cuatro colecciones con su cantidad. */
 export function EncyclopediaHub() {
   const { data, progress } = useSaga();
+  const v = vocab(data.saga);
   const count = (k: EncyclopediaKind) => data[k].filter((x) => shown(x, !!progress.spoilers)).length;
   const base = `/${data.saga.id}`;
   return (
@@ -24,7 +26,7 @@ export function EncyclopediaHub() {
           {encyclopediaKinds
             .filter((k) => data[k].length > 0)
             .map((k) => (
-              <RowLink href={`${base}/explore/${k}`} icon={kindIcon[k]} title={`${t.encyclopedia.kinds[k]} · ${count(k)}`} subtitle={t.encyclopedia.kindSub[k]} />
+              <RowLink href={`${base}/explore/${k}`} icon={kindIcon[k]} title={`${v.encyclopedia.kinds[k]} · ${count(k)}`} subtitle={v.encyclopedia.kindSub[k]} />
             ))}
         </div>
       </Panel>
@@ -33,12 +35,11 @@ export function EncyclopediaHub() {
 }
 
 /** Grupo de una entrada en la lista, en el orden en que se muestran los grupos. */
-function grouping(kind: EncyclopediaKind): { groups: string[]; of: (e: EncyclopediaEntry) => string; label: (g: string) => string } {
-  const e = t.encyclopedia;
+function grouping(kind: EncyclopediaKind, e: Vocab['encyclopedia'], present: string[]): { groups: string[]; of: (e: EncyclopediaEntry) => string; label: (g: string) => string } {
   switch (kind) {
     case 'planets':
       return {
-        groups: [...Region.options, ''],
+        groups: [...Region.options, ...present.filter((r) => !(Region.options as readonly string[]).includes(r) && r), ''],
         of: (x) => ('region' in x && x.region) || '',
         label: (g) => g || e.unknownRegion,
       };
@@ -71,8 +72,9 @@ export function EncyclopediaList({ kind }: { kind: EncyclopediaKind }) {
   const base = `/${data.saga.id}`;
   const [q, setQ] = useSessionState(`${data.saga.id}:enc:${kind}:q`, '');
   const [group, setGroup] = useSessionState(`${data.saga.id}:enc:${kind}:group`, 'all');
-  const g = grouping(kind);
+  const v = vocab(data.saga);
   const all = data[kind];
+  const g = grouping(kind, v.encyclopedia, [...new Set(all.map((x) => ('region' in x && x.region) || ''))]);
   const visibleAll = all.filter((x) => shown(x, spoilers));
   const hidden = all.length - visibleAll.length;
   const needle = norm(q.trim());
@@ -81,7 +83,7 @@ export function EncyclopediaList({ kind }: { kind: EncyclopediaKind }) {
 
   return (
     <main class="page">
-      <Header title={t.encyclopedia.kinds[kind]} back={`${base}/explore`} />
+      <Header title={v.encyclopedia.kinds[kind]} back={`${base}/explore`} />
       <div class="filters">
         <input
           class="search-input"
@@ -92,7 +94,7 @@ export function EncyclopediaList({ kind }: { kind: EncyclopediaKind }) {
           onInput={(e) => setQ((e.target as HTMLInputElement).value)}
         />
         {present.length > 1 && (
-          <Chips label={t.encyclopedia.kinds[kind]} value={group} onChange={setGroup} options={[{ value: 'all', label: t.encyclopedia.all }, ...present.map((k) => ({ value: k, label: g.label(k) }))]} />
+          <Chips label={v.encyclopedia.kinds[kind]} value={group} onChange={setGroup} options={[{ value: 'all', label: t.encyclopedia.all }, ...present.map((k) => ({ value: k, label: g.label(k) }))]} />
         )}
         <p class="count mono">{t.encyclopedia.count(list.length)}</p>
       </div>
@@ -104,6 +106,7 @@ export function EncyclopediaList({ kind }: { kind: EncyclopediaKind }) {
             <div class="list">
               {list
                 .filter((x) => g.of(x) === k)
+                .sort((a, b) => a.name.localeCompare(b.name))
                 .map((x) => {
                   const sub = entrySub(data, kind, x);
                   return (

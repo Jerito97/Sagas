@@ -13,6 +13,24 @@ export const SagaEntry = z
     calendar: z.enum(['bby-aby', 'gregorian', 'ages']),
     /** Tipos de obra válidos en esta saga, en el orden en que aparecen los filtros. */
     workTypes: z.array(WorkType).min(1),
+    /** Textos propios de la saga que reemplazan a los de Star Wars (ver src/i18n/vocab.ts). */
+    labels: z
+      .object({
+        forceUsers: z.string().optional(),
+        homeworld: z.string().optional(),
+        encyclopediaSub: z.string().optional(),
+        searchPlaceholder: z.string().optional(),
+        searchHint: z.string().optional(),
+        /** Cómo se dibujan los lugares: esferas (planetas) o un ícono de mapa. */
+        placeGlyph: z.enum(['planet', 'map']).optional(),
+        kinds: z.record(z.string(), z.string()).optional(),
+        kindSub: z.record(z.string(), z.string()).optional(),
+        singular: z.record(z.string(), z.string()).optional(),
+        factionKinds: z.record(z.string(), z.string()).optional(),
+        categories: z.record(z.string(), z.string()).optional(),
+      })
+      .strict()
+      .optional(),
   })
   .strict();
 

@@ -83,7 +83,8 @@ export function loadSaga(sagaId: string): Promise<SagaData> {
         trees,
         timeline,
         quiz,
-        planets: byName(planets),
+        // Los lugares conservan el orden del archivo: define el orden de las regiones.
+        planets,
         factions: byName(factions),
         ships: byName(ships),
         glossary: byName(glossary),

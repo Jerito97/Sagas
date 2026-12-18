@@ -2,6 +2,7 @@ import { useSaga } from '../app/saga-context';
 import { Chips, Header } from '../components/ui';
 import { CharacterRow } from '../components/CharacterRow';
 import { t } from '../i18n/en';
+import { vocab } from '../i18n/vocab';
 import { useSessionState } from '../core/session-state';
 
 const norm = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -39,7 +40,7 @@ export function Characters() {
           onChange={setGroup}
           options={[
             { value: 'all', label: t.characters.all },
-            { value: 'force', label: t.characters.force },
+            { value: 'force', label: vocab(saga).forceUsers },
             { value: 'others', label: t.characters.others },
           ]}
         />

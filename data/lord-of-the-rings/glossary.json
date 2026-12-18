@@ -1,0 +1,273 @@
+[
+  {
+    "id": "ainur",
+    "name": "Ainur",
+    "continuity": "canon",
+    "category": "force",
+    "summary": "The holy spirits created before the world, who sang it into being. Those who entered the world became the Valar and the Maiar."
+  },
+  {
+    "id": "valar",
+    "name": "Valar",
+    "continuity": "canon",
+    "category": "force",
+    "summary": "The great powers of the world, who dwell in Valinor and shaped Arda.",
+    "related": [
+      "valinor"
+    ]
+  },
+  {
+    "id": "maiar",
+    "name": "Maiar",
+    "continuity": "canon",
+    "category": "force",
+    "summary": "Lesser spirits who serve the Valar. Gandalf, Saruman, Sauron and the Balrogs are all Maiar.",
+    "related": [
+      "istari"
+    ]
+  },
+  {
+    "id": "the-one-ring",
+    "name": "The One Ring",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "A plain gold ring forged by Sauron to control all the other Rings of Power. It makes its bearer invisible and slowly takes hold of them.",
+    "related": [
+      "mount-doom",
+      "the-great-rings"
+    ]
+  },
+  {
+    "id": "the-great-rings",
+    "name": "The Rings of Power",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "The rings forged in the Second Age: three for the Elves, seven for the Dwarves, nine for Men, and the One to rule them.",
+    "related": [
+      "the-one-ring",
+      "celebrimbor"
+    ]
+  },
+  {
+    "id": "the-three-rings",
+    "name": "The Three Rings",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "Narya, Nenya and Vilya, the Elven rings made without Sauron's touch, used to preserve and heal.",
+    "related": [
+      "the-great-rings"
+    ]
+  },
+  {
+    "id": "the-silmarils",
+    "name": "The Silmarils",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "Three jewels made by Fëanor that held the light of the Two Trees. Their theft drives the history of the First Age.",
+    "related": [
+      "the-silmarillion"
+    ]
+  },
+  {
+    "id": "palantir",
+    "name": "Palantír",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "A seeing-stone brought from Númenor that lets its user see far away and speak with other stones."
+  },
+  {
+    "id": "mithril",
+    "name": "Mithril",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "A light, unbreakable silver metal mined only in Moria. Bilbo owns a shirt of it.",
+    "related": [
+      "moria"
+    ]
+  },
+  {
+    "id": "sting",
+    "name": "Sting",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "An Elven dagger, used by Bilbo as a sword, that glows blue when orcs are near.",
+    "related": [
+      "bilbo-baggins",
+      "frodo-baggins"
+    ]
+  },
+  {
+    "id": "anduril",
+    "name": "Andúril",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "The sword of the king: Elendil's blade Narsil, broken in the war against Sauron and reforged for Aragorn.",
+    "related": [
+      "aragorn",
+      "elendil"
+    ]
+  },
+  {
+    "id": "glamdring",
+    "name": "Glamdring",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "An ancient Elven sword from Gondolin, carried by Gandalf.",
+    "related": [
+      "gandalf"
+    ]
+  },
+  {
+    "id": "phial-of-galadriel",
+    "name": "Phial of Galadriel",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "A small crystal vessel holding the light of Eärendil's star, given to Frodo as a light in dark places.",
+    "related": [
+      "galadriel"
+    ]
+  },
+  {
+    "id": "arkenstone",
+    "name": "Arkenstone",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "The great white jewel of the Dwarf kings of Erebor, the heart of the mountain.",
+    "related": [
+      "erebor",
+      "thorin-oakenshield"
+    ]
+  },
+  {
+    "id": "lembas",
+    "name": "Lembas",
+    "continuity": "canon",
+    "category": "culture",
+    "summary": "Elven waybread wrapped in leaves; a little of it sustains a traveller for a long march."
+  },
+  {
+    "id": "elvish-languages",
+    "name": "Elvish languages",
+    "continuity": "canon",
+    "category": "culture",
+    "summary": "Tolkien invented complete Elvish languages, chiefly Quenya and Sindarin, long before he wrote the stories set in them."
+  },
+  {
+    "id": "second-breakfast",
+    "name": "Second breakfast",
+    "continuity": "canon",
+    "category": "culture",
+    "summary": "One of the several meals hobbits like to fit in each day, between breakfast and elevenses."
+  },
+  {
+    "id": "red-book-of-westmarch",
+    "name": "The Red Book of Westmarch",
+    "continuity": "canon",
+    "category": "culture",
+    "summary": "The book begun by Bilbo and continued by Frodo, presented as the source of The Hobbit and The Lord of the Rings.",
+    "related": [
+      "bilbo-baggins",
+      "frodo-baggins"
+    ]
+  },
+  {
+    "id": "stewards-of-gondor",
+    "name": "Stewards of Gondor",
+    "continuity": "canon",
+    "category": "politics",
+    "summary": "The house that has ruled Gondor in the king's name for nearly a thousand years, waiting for a king who may never return.",
+    "related": [
+      "denethor",
+      "realm-of-gondor"
+    ]
+  },
+  {
+    "id": "beacons-of-gondor",
+    "name": "The beacons",
+    "continuity": "canon",
+    "category": "military",
+    "summary": "A chain of signal fires on the mountain tops between Gondor and Rohan, lit to call for aid."
+  },
+  {
+    "id": "hobbit",
+    "name": "Hobbits",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "A small, comfortable people who love food, gardens and peace, and who turn out to be remarkably tough.",
+    "related": [
+      "the-shire"
+    ]
+  },
+  {
+    "id": "elf",
+    "name": "Elves",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "The Firstborn: immortal, wise and fair, bound to the world until it ends or they sail West."
+  },
+  {
+    "id": "dwarf",
+    "name": "Dwarves",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "Stout, hardy miners and craftsmen made by the Vala Aulë, famous for their halls and their grudges."
+  },
+  {
+    "id": "men",
+    "name": "Men",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "The Second-born, mortal and restless, who will inherit Middle-earth in the Fourth Age."
+  },
+  {
+    "id": "ent",
+    "name": "Ents",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "Tree-like giants who shepherd the forests, among the oldest living things in Middle-earth.",
+    "related": [
+      "treebeard"
+    ]
+  },
+  {
+    "id": "orc",
+    "name": "Orcs",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "Brutal soldiers of the Dark Lords, said to have been bred in mockery of the Elves."
+  },
+  {
+    "id": "troll",
+    "name": "Trolls",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "Huge, dim creatures; most of them turn to stone in sunlight."
+  },
+  {
+    "id": "balrog",
+    "name": "Balrogs",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "Fallen Maiar of fire and shadow who served Morgoth. One survives deep under Moria.",
+    "related": [
+      "moria"
+    ]
+  },
+  {
+    "id": "great-eagles",
+    "name": "Great Eagles",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "Giant eagles who serve the Valar and come to the aid of the free peoples in the darkest moments."
+  },
+  {
+    "id": "dragon",
+    "name": "Dragons",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "Monstrous, cunning fire-breathers bred by Morgoth, greedy for gold.",
+    "related": [
+      "smaug"
+    ]
+  }
+]

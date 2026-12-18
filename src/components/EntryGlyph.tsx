@@ -31,9 +31,17 @@ function hash(id: string) {
 
 /** Arte propio: los planetas se dibujan como esferas generativas; el resto usa su ícono en un hexágono. */
 export function EntryGlyph({ kind, id, terrain, size = 44 }: { kind: EncyclopediaKind; id: string; terrain?: string; size?: number }) {
-  const sagaId = useSaga().data.saga.id;
+  const saga = useSaga().data.saga;
+  const sagaId = saga.id;
   const art = kind === 'glossary' ? undefined : artFor(sagaId, kind as ArtFolder, id);
   if (art) return <img class="entry-glyph art-img" src={art} width={size} height={size} alt="" loading="lazy" />;
+  if (kind === 'planets' && saga.labels?.placeGlyph === 'map') {
+    return (
+      <span class="entry-glyph hex-glyph glyph-places" style={{ width: `${size}px`, height: `${size}px` }} aria-hidden="true">
+        <Icon name={/volcan|mountain|peak/i.test(terrain ?? '') ? 'mountain' : 'map'} size={Math.round(size * 0.5)} />
+      </span>
+    );
+  }
   if (kind === 'planets') {
     const h = hue(id, terrain);
     const ring = hash(id) % 4 === 0;

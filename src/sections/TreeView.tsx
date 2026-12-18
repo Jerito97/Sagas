@@ -7,6 +7,7 @@ import { Icon } from '../components/Icon';
 import { hiddenCount, visible } from '../core/relations';
 import { layoutTree, NODE_H, NODE_W } from '../core/tree-layout';
 import { t } from '../i18n/en';
+import { vocab } from '../i18n/vocab';
 
 /** Parte un nombre en hasta dos líneas para que entre en el nodo. */
 function lines(name: string): string[] {
@@ -134,7 +135,7 @@ export function TreeView({ id, focus }: { id: string; focus?: string }) {
             </li>
           )}
           <li>
-            <span class="legend-box is-force" /> {t.characters.force}
+            <span class="legend-box is-force" /> {vocab(data.saga).forceUsers}
           </li>
         </ul>
         <p class="dim small-note">

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "years-of-the-trees",
+    "name": "Years of the Trees",
+    "continuity": "canon",
+    "start": -6000,
+    "end": -4031,
+    "description": "Before the Sun and Moon: the Valar shape the world, the Elves awaken under the stars and the Silmarils are made.",
+    "needsReview": true,
+    "reviewNote": "Tolkien counts these in \"Years of the Valar\", not in ordinary years; the range here is only for ordering."
+  },
+  {
+    "id": "first-age",
+    "name": "First Age",
+    "continuity": "canon",
+    "start": -4030,
+    "end": -3441,
+    "description": "The long war of the Elves and their allies against Morgoth in Beleriand, ending in the War of Wrath."
+  },
+  {
+    "id": "second-age",
+    "name": "Second Age",
+    "continuity": "canon",
+    "start": -3440,
+    "end": 0,
+    "description": "The rise and fall of Númenor, the forging of the Rings of Power and the Last Alliance against Sauron."
+  },
+  {
+    "id": "third-age",
+    "name": "Third Age",
+    "continuity": "canon",
+    "start": 1,
+    "end": 3021,
+    "description": "The age of The Hobbit and The Lord of the Rings, ending when the Ring-bearers sail into the West."
+  },
+  {
+    "id": "fourth-age",
+    "name": "Fourth Age",
+    "continuity": "canon",
+    "start": 3022,
+    "end": 3241,
+    "description": "The age of Men, after the War of the Ring."
+  }
+]

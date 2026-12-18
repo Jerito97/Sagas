@@ -1,0 +1,473 @@
+[
+  {
+    "id": "the-fellowship-of-the-ring",
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "type": "film",
+    "continuity": "canon",
+    "era": "third-age",
+    "inUniverseStart": 3001,
+    "inUniverseEnd": 3019,
+    "releaseDate": "2001-12-19",
+    "creators": [
+      "Peter Jackson"
+    ],
+    "summary": "A hobbit inherits a plain gold ring that turns out to be the most dangerous object in the world, and sets out with eight companions to destroy it.",
+    "essential": true,
+    "entryPoint": true,
+    "related": [
+      "the-two-towers",
+      "the-fellowship-of-the-ring-book"
+    ]
+  },
+  {
+    "id": "the-two-towers",
+    "title": "The Lord of the Rings: The Two Towers",
+    "type": "film",
+    "continuity": "canon",
+    "era": "third-age",
+    "inUniverseStart": 3019,
+    "inUniverseEnd": 3019,
+    "releaseDate": "2002-12-18",
+    "creators": [
+      "Peter Jackson"
+    ],
+    "summary": "The Fellowship is scattered: two hobbits press on toward Mordor with an unlikely guide, while their friends are drawn into the war for Rohan.",
+    "essential": true,
+    "related": [
+      "the-fellowship-of-the-ring",
+      "the-return-of-the-king",
+      "the-two-towers-book"
+    ]
+  },
+  {
+    "id": "the-return-of-the-king",
+    "title": "The Lord of the Rings: The Return of the King",
+    "type": "film",
+    "continuity": "canon",
+    "era": "third-age",
+    "inUniverseStart": 3019,
+    "inUniverseEnd": 3021,
+    "releaseDate": "2003-12-17",
+    "creators": [
+      "Peter Jackson"
+    ],
+    "summary": "Gondor braces for Sauron's full assault as Frodo and Sam make the last, hardest stretch of their journey.",
+    "essential": true,
+    "related": [
+      "the-two-towers",
+      "the-return-of-the-king-book"
+    ]
+  },
+  {
+    "id": "an-unexpected-journey",
+    "title": "The Hobbit: An Unexpected Journey",
+    "type": "film",
+    "continuity": "canon",
+    "era": "third-age",
+    "inUniverseStart": 2941,
+    "inUniverseEnd": 2941,
+    "releaseDate": "2012-12-14",
+    "creators": [
+      "Peter Jackson"
+    ],
+    "summary": "Bilbo Baggins is talked into joining thirteen dwarves and a wizard on a quest to reclaim a mountain kingdom from a dragon.",
+    "essential": false,
+    "related": [
+      "the-desolation-of-smaug",
+      "the-hobbit-book"
+    ]
+  },
+  {
+    "id": "the-desolation-of-smaug",
+    "title": "The Hobbit: The Desolation of Smaug",
+    "type": "film",
+    "continuity": "canon",
+    "era": "third-age",
+    "inUniverseStart": 2941,
+    "inUniverseEnd": 2941,
+    "releaseDate": "2013-12-13",
+    "creators": [
+      "Peter Jackson"
+    ],
+    "summary": "The company crosses Mirkwood and reaches the Lonely Mountain, where something enormous is sleeping on the gold.",
+    "essential": false,
+    "related": [
+      "an-unexpected-journey",
+      "the-battle-of-the-five-armies"
+    ]
+  },
+  {
+    "id": "the-battle-of-the-five-armies",
+    "title": "The Hobbit: The Battle of the Five Armies",
+    "type": "film",
+    "continuity": "canon",
+    "era": "third-age",
+    "inUniverseStart": 2941,
+    "inUniverseEnd": 2941,
+    "releaseDate": "2014-12-17",
+    "creators": [
+      "Peter Jackson"
+    ],
+    "summary": "With the mountain reclaimed, greed and old grudges bring several armies to its gates.",
+    "essential": false,
+    "related": [
+      "the-desolation-of-smaug"
+    ]
+  },
+  {
+    "id": "the-war-of-the-rohirrim",
+    "title": "The Lord of the Rings: The War of the Rohirrim",
+    "type": "film",
+    "continuity": "canon",
+    "era": "third-age",
+    "inUniverseStart": 2758,
+    "inUniverseEnd": 2759,
+    "releaseDate": "2024-12-13",
+    "creators": [
+      "Kenji Kamiyama"
+    ],
+    "summary": "An animated film set about two centuries before the trilogy: the legendary king Helm Hammerhand and his daughter defend Rohan against a vengeful rival lord.",
+    "essential": false
+  },
+  {
+    "id": "the-rings-of-power",
+    "title": "The Lord of the Rings: The Rings of Power",
+    "type": "series",
+    "continuity": "non-canon",
+    "era": "second-age",
+    "inUniverseStart": -1941,
+    "inUniverseEnd": -1841,
+    "releaseDate": "2022-09-01",
+    "creators": [
+      "J. D. Payne",
+      "Patrick McKay"
+    ],
+    "summary": "A series set in the Second Age, following Elves, Dwarves, Men and Harfoots as a long-defeated evil stirs again and the Rings of Power are forged.",
+    "essential": false,
+    "releaseEnd": "2024-10-03",
+    "seasons": [
+      {
+        "n": 1,
+        "releaseDate": "2022-09-01"
+      },
+      {
+        "n": 2,
+        "releaseDate": "2024-08-29"
+      }
+    ],
+    "needsReview": true,
+    "reviewNote": "A loose adaptation: the series compresses thousands of years of the Second Age, so its years are approximate."
+  },
+  {
+    "id": "bakshi-the-lord-of-the-rings",
+    "title": "The Lord of the Rings (1978 animated film)",
+    "type": "film",
+    "continuity": "canon",
+    "era": "third-age",
+    "inUniverseStart": 3001,
+    "inUniverseEnd": 3019,
+    "releaseDate": "1978-11-15",
+    "creators": [
+      "Ralph Bakshi"
+    ],
+    "summary": "Ralph Bakshi's animated adaptation of roughly the first half of the story, partly made with rotoscoped live action.",
+    "essential": false,
+    "fringe": true
+  },
+  {
+    "id": "rankin-bass-the-hobbit",
+    "title": "The Hobbit (1977 animated film)",
+    "type": "film",
+    "continuity": "canon",
+    "era": "third-age",
+    "inUniverseStart": 2941,
+    "inUniverseEnd": 2941,
+    "releaseDate": "1977-11-27",
+    "creators": [
+      "Jules Bass",
+      "Arthur Rankin Jr."
+    ],
+    "summary": "A made-for-television animated version of The Hobbit by Rankin/Bass.",
+    "essential": false,
+    "fringe": true
+  },
+  {
+    "id": "rankin-bass-the-return-of-the-king",
+    "title": "The Return of the King (1980 animated film)",
+    "type": "film",
+    "continuity": "canon",
+    "era": "third-age",
+    "inUniverseStart": 3019,
+    "inUniverseEnd": 3021,
+    "releaseDate": "1980-05-11",
+    "creators": [
+      "Jules Bass",
+      "Arthur Rankin Jr."
+    ],
+    "summary": "Rankin/Bass's television follow-up, covering the end of the War of the Ring.",
+    "essential": false,
+    "fringe": true
+  },
+  {
+    "id": "the-hobbit-book",
+    "title": "The Hobbit",
+    "type": "book",
+    "continuity": "canon",
+    "era": "third-age",
+    "inUniverseStart": 2941,
+    "inUniverseEnd": 2941,
+    "releaseDate": "1937-09-21",
+    "creators": [
+      "J. R. R. Tolkien"
+    ],
+    "summary": "A comfortable hobbit is hired as a burglar by thirteen dwarves. Lighter and funnier than what follows, and the best way into Middle-earth.",
+    "essential": true,
+    "entryPoint": true
+  },
+  {
+    "id": "the-fellowship-of-the-ring-book",
+    "title": "The Fellowship of the Ring",
+    "type": "book",
+    "continuity": "canon",
+    "era": "third-age",
+    "inUniverseStart": 3001,
+    "inUniverseEnd": 3019,
+    "releaseDate": "1954-07-29",
+    "creators": [
+      "J. R. R. Tolkien"
+    ],
+    "summary": "First volume of The Lord of the Rings: from Bilbo's farewell party to the breaking of the Fellowship.",
+    "essential": true,
+    "related": [
+      "the-two-towers-book"
+    ]
+  },
+  {
+    "id": "the-two-towers-book",
+    "title": "The Two Towers",
+    "type": "book",
+    "continuity": "canon",
+    "era": "third-age",
+    "inUniverseStart": 3019,
+    "inUniverseEnd": 3019,
+    "releaseDate": "1954-11-11",
+    "creators": [
+      "J. R. R. Tolkien"
+    ],
+    "summary": "Second volume: the war in Rohan and the road to Mordor, told in two separate halves.",
+    "essential": true,
+    "related": [
+      "the-fellowship-of-the-ring-book",
+      "the-return-of-the-king-book"
+    ]
+  },
+  {
+    "id": "the-return-of-the-king-book",
+    "title": "The Return of the King",
+    "type": "book",
+    "continuity": "canon",
+    "era": "third-age",
+    "inUniverseStart": 3019,
+    "inUniverseEnd": 3021,
+    "releaseDate": "1955-10-20",
+    "creators": [
+      "J. R. R. Tolkien"
+    ],
+    "summary": "Final volume, with long appendices on the history, languages and calendars of Middle-earth.",
+    "essential": true,
+    "related": [
+      "the-two-towers-book"
+    ]
+  },
+  {
+    "id": "the-silmarillion",
+    "title": "The Silmarillion",
+    "type": "book",
+    "continuity": "canon",
+    "era": "years-of-the-trees",
+    "inUniverseStart": -4500,
+    "inUniverseEnd": 3021,
+    "releaseDate": "1977-09-15",
+    "creators": [
+      "J. R. R. Tolkien"
+    ],
+    "summary": "The deep history behind everything: the making of the world, the Elves' war over three stolen jewels, the fall of Númenor and the forging of the Rings. Edited by Christopher Tolkien.",
+    "essential": false
+  },
+  {
+    "id": "unfinished-tales",
+    "title": "Unfinished Tales",
+    "type": "book",
+    "continuity": "canon",
+    "era": "first-age",
+    "inUniverseStart": -3561,
+    "inUniverseEnd": 3019,
+    "releaseDate": "1980-10-02",
+    "creators": [
+      "J. R. R. Tolkien"
+    ],
+    "summary": "Stories and essays Tolkien never finished, from the First Age to the hunt for the Ring. Edited by Christopher Tolkien.",
+    "essential": false
+  },
+  {
+    "id": "the-children-of-hurin",
+    "title": "The Children of Húrin",
+    "type": "book",
+    "continuity": "canon",
+    "era": "first-age",
+    "inUniverseStart": -3566,
+    "inUniverseEnd": -3530,
+    "releaseDate": "2007-04-17",
+    "creators": [
+      "J. R. R. Tolkien"
+    ],
+    "summary": "The tragic tale of Túrin Turambar, cursed by Morgoth, told as a single complete story.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Check First Age years."
+  },
+  {
+    "id": "beren-and-luthien",
+    "title": "Beren and Lúthien",
+    "type": "book",
+    "continuity": "canon",
+    "era": "first-age",
+    "inUniverseStart": -3567,
+    "inUniverseEnd": -3528,
+    "releaseDate": "2017-06-01",
+    "creators": [
+      "J. R. R. Tolkien"
+    ],
+    "summary": "A mortal man and an Elven princess attempt the impossible: to steal a Silmaril from Morgoth's crown.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Check First Age years."
+  },
+  {
+    "id": "the-fall-of-gondolin",
+    "title": "The Fall of Gondolin",
+    "type": "book",
+    "continuity": "canon",
+    "era": "first-age",
+    "inUniverseStart": -3521,
+    "inUniverseEnd": -3521,
+    "releaseDate": "2018-08-30",
+    "creators": [
+      "J. R. R. Tolkien"
+    ],
+    "summary": "The hidden Elven city of Gondolin and its destruction, in the versions Tolkien wrote over his life.",
+    "essential": false
+  },
+  {
+    "id": "the-fall-of-numenor",
+    "title": "The Fall of Númenor",
+    "type": "book",
+    "continuity": "canon",
+    "era": "second-age",
+    "inUniverseStart": -3440,
+    "inUniverseEnd": 0,
+    "releaseDate": "2022-11-10",
+    "creators": [
+      "J. R. R. Tolkien"
+    ],
+    "summary": "Tolkien's writings about the Second Age gathered in order, from the founding of Númenor to the Last Alliance. Edited by Brian Sibley.",
+    "essential": false
+  },
+  {
+    "id": "the-adventures-of-tom-bombadil",
+    "title": "The Adventures of Tom Bombadil",
+    "type": "book",
+    "continuity": "canon",
+    "era": "third-age",
+    "inUniverseStart": null,
+    "inUniverseEnd": null,
+    "releaseDate": "1962-11-22",
+    "creators": [
+      "J. R. R. Tolkien"
+    ],
+    "summary": "A small collection of poems presented as hobbit verse from the Shire.",
+    "essential": false,
+    "fringe": true
+  },
+  {
+    "id": "the-lord-of-the-rings-online",
+    "title": "The Lord of the Rings Online",
+    "type": "game",
+    "continuity": "non-canon",
+    "era": "third-age",
+    "inUniverseStart": 3018,
+    "inUniverseEnd": 3019,
+    "releaseDate": "2007-04-24",
+    "creators": [
+      "Turbine"
+    ],
+    "summary": "An online role-playing game in which players live through the War of the Ring alongside the main story.",
+    "essential": false
+  },
+  {
+    "id": "the-battle-for-middle-earth",
+    "title": "The Battle for Middle-earth",
+    "type": "game",
+    "continuity": "non-canon",
+    "era": "third-age",
+    "inUniverseStart": 3019,
+    "inUniverseEnd": 3019,
+    "releaseDate": "2004-12-06",
+    "creators": [
+      "EA Los Angeles"
+    ],
+    "summary": "A real-time strategy game recreating the great battles of the films.",
+    "essential": false
+  },
+  {
+    "id": "shadow-of-mordor",
+    "title": "Middle-earth: Shadow of Mordor",
+    "type": "game",
+    "continuity": "non-canon",
+    "era": "third-age",
+    "inUniverseStart": 2951,
+    "inUniverseEnd": 2951,
+    "releaseDate": "2014-09-30",
+    "creators": [
+      "Monolith Productions"
+    ],
+    "summary": "A ranger bound to an Elf wraith takes revenge inside Mordor. An original story that takes liberties with the lore.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Check in-universe year."
+  },
+  {
+    "id": "shadow-of-war",
+    "title": "Middle-earth: Shadow of War",
+    "type": "game",
+    "continuity": "non-canon",
+    "era": "third-age",
+    "inUniverseStart": 2951,
+    "inUniverseEnd": 3019,
+    "releaseDate": "2017-10-10",
+    "creators": [
+      "Monolith Productions"
+    ],
+    "summary": "Sequel to Shadow of Mordor, about forging a new ring and raising an army against Sauron.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Check in-universe span."
+  },
+  {
+    "id": "return-to-moria",
+    "title": "The Lord of the Rings: Return to Moria",
+    "type": "game",
+    "continuity": "non-canon",
+    "era": "fourth-age",
+    "inUniverseStart": 3022,
+    "inUniverseEnd": 3022,
+    "releaseDate": "2023-10-24",
+    "creators": [
+      "Free Range Games"
+    ],
+    "summary": "A survival and crafting game in which a company of Dwarves tries to reclaim Moria in the Fourth Age.",
+    "essential": false,
+    "needsReview": true,
+    "reviewNote": "Check in-universe year."
+  }
+]

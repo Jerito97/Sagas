@@ -1,0 +1,280 @@
+[
+  {
+    "id": "the-shire",
+    "name": "The Shire",
+    "continuity": "canon",
+    "region": "Eriador",
+    "terrain": "Green hills and farmland",
+    "summary": "The quiet homeland of the hobbits, a land of gardens, inns and well-stocked pantries that most of the world barely knows exists.",
+    "appearsIn": [
+      "the-fellowship-of-the-ring",
+      "an-unexpected-journey",
+      "the-hobbit-book",
+      "the-fellowship-of-the-ring-book"
+    ]
+  },
+  {
+    "id": "bree",
+    "name": "Bree",
+    "continuity": "canon",
+    "region": "Eriador",
+    "terrain": "Village at a crossroads",
+    "summary": "A village where Men and hobbits live side by side, and where travellers on the Great East Road stop for news and ale.",
+    "appearsIn": [
+      "the-fellowship-of-the-ring",
+      "the-fellowship-of-the-ring-book"
+    ]
+  },
+  {
+    "id": "weathertop",
+    "name": "Weathertop",
+    "continuity": "canon",
+    "region": "Eriador",
+    "terrain": "Hill crowned by a ruined watchtower",
+    "summary": "A lonely hill topped by the ruins of an ancient watchtower, Amon Sûl.",
+    "appearsIn": [
+      "the-fellowship-of-the-ring",
+      "the-fellowship-of-the-ring-book"
+    ]
+  },
+  {
+    "id": "rivendell",
+    "name": "Rivendell",
+    "continuity": "canon",
+    "region": "Eriador",
+    "terrain": "Hidden valley",
+    "summary": "Elrond's house in a hidden valley: a refuge of healing, music and lore for anyone fighting the Shadow.",
+    "appearsIn": [
+      "the-fellowship-of-the-ring",
+      "an-unexpected-journey",
+      "the-fellowship-of-the-ring-book",
+      "the-hobbit-book"
+    ]
+  },
+  {
+    "id": "grey-havens",
+    "name": "The Grey Havens",
+    "continuity": "canon",
+    "region": "Eriador",
+    "terrain": "Harbor",
+    "summary": "The harbor of the Elves on the western shore, from which their ships sail into the West.",
+    "appearsIn": [
+      "the-return-of-the-king",
+      "the-return-of-the-king-book"
+    ]
+  },
+  {
+    "id": "moria",
+    "name": "Moria",
+    "continuity": "canon",
+    "region": "Misty Mountains",
+    "terrain": "Mountain halls under the earth",
+    "summary": "The vast ancient realm of the Dwarves beneath the Misty Mountains, abandoned after its miners woke something terrible.",
+    "appearsIn": [
+      "the-fellowship-of-the-ring",
+      "the-fellowship-of-the-ring-book",
+      "return-to-moria"
+    ]
+  },
+  {
+    "id": "lothlorien",
+    "name": "Lothlórien",
+    "continuity": "canon",
+    "region": "Rhovanion",
+    "terrain": "Golden forest",
+    "summary": "A forest of golden mallorn trees ruled by Galadriel and Celeborn, where time seems to pass differently.",
+    "appearsIn": [
+      "the-fellowship-of-the-ring",
+      "the-fellowship-of-the-ring-book"
+    ]
+  },
+  {
+    "id": "mirkwood",
+    "name": "Mirkwood",
+    "continuity": "canon",
+    "region": "Rhovanion",
+    "terrain": "Dark forest",
+    "summary": "A great forest gone dark and dangerous, home to giant spiders and to the Woodland Realm of the Elves.",
+    "appearsIn": [
+      "the-desolation-of-smaug",
+      "the-hobbit-book"
+    ]
+  },
+  {
+    "id": "erebor",
+    "name": "Erebor",
+    "continuity": "canon",
+    "region": "Rhovanion",
+    "terrain": "Lonely mountain",
+    "summary": "The Lonely Mountain, once the richest Dwarf kingdom of the north.",
+    "appearsIn": [
+      "the-desolation-of-smaug",
+      "the-battle-of-the-five-armies",
+      "the-hobbit-book"
+    ]
+  },
+  {
+    "id": "dale",
+    "name": "Dale",
+    "continuity": "canon",
+    "region": "Rhovanion",
+    "terrain": "Town in the shadow of a mountain",
+    "summary": "A town of Men that grew prosperous trading with the Dwarves of Erebor.",
+    "appearsIn": [
+      "the-battle-of-the-five-armies",
+      "the-hobbit-book"
+    ]
+  },
+  {
+    "id": "fangorn",
+    "name": "Fangorn Forest",
+    "continuity": "canon",
+    "region": "Rohan",
+    "terrain": "Ancient forest",
+    "summary": "An old, brooding forest on the edge of Rohan, home to the Ents.",
+    "appearsIn": [
+      "the-two-towers",
+      "the-two-towers-book"
+    ]
+  },
+  {
+    "id": "isengard",
+    "name": "Isengard",
+    "continuity": "canon",
+    "region": "Rohan",
+    "terrain": "Fortress ring around a black tower",
+    "summary": "A fortress built by Gondor long ago around the tower of Orthanc, now held by Saruman.",
+    "appearsIn": [
+      "the-fellowship-of-the-ring",
+      "the-two-towers",
+      "the-two-towers-book"
+    ]
+  },
+  {
+    "id": "edoras",
+    "name": "Edoras",
+    "continuity": "canon",
+    "region": "Rohan",
+    "terrain": "Hilltop hall",
+    "summary": "The capital of Rohan, where the golden hall of Meduseld stands on a hill above the plains.",
+    "appearsIn": [
+      "the-two-towers",
+      "the-war-of-the-rohirrim",
+      "the-two-towers-book"
+    ]
+  },
+  {
+    "id": "helms-deep",
+    "name": "Helm's Deep",
+    "continuity": "canon",
+    "region": "Rohan",
+    "terrain": "Fortified gorge",
+    "summary": "A fortress in a gorge of the White Mountains, Rohan's last refuge in times of war.",
+    "appearsIn": [
+      "the-two-towers",
+      "the-war-of-the-rohirrim",
+      "the-two-towers-book"
+    ]
+  },
+  {
+    "id": "minas-tirith",
+    "name": "Minas Tirith",
+    "continuity": "canon",
+    "region": "Gondor",
+    "terrain": "White city on the mountainside",
+    "summary": "The great white city of Gondor, built in seven levels against the side of a mountain.",
+    "appearsIn": [
+      "the-return-of-the-king",
+      "the-return-of-the-king-book"
+    ]
+  },
+  {
+    "id": "osgiliath",
+    "name": "Osgiliath",
+    "continuity": "canon",
+    "region": "Gondor",
+    "terrain": "Ruined city on the river",
+    "summary": "Gondor's ancient capital, now a ruin on the Anduin fought over by Gondor and Mordor.",
+    "appearsIn": [
+      "the-two-towers",
+      "the-return-of-the-king",
+      "the-return-of-the-king-book"
+    ]
+  },
+  {
+    "id": "mordor",
+    "name": "Mordor",
+    "continuity": "canon",
+    "region": "Mordor",
+    "terrain": "Volcanic wasteland",
+    "summary": "Sauron's realm, a barren land walled by mountains, full of ash, smoke and armies.",
+    "appearsIn": [
+      "the-two-towers",
+      "the-return-of-the-king",
+      "the-return-of-the-king-book",
+      "shadow-of-mordor"
+    ]
+  },
+  {
+    "id": "mount-doom",
+    "name": "Mount Doom",
+    "continuity": "canon",
+    "region": "Mordor",
+    "terrain": "Volcano",
+    "summary": "The volcano in which the One Ring was forged, and the only place it can be unmade.",
+    "appearsIn": [
+      "the-fellowship-of-the-ring",
+      "the-return-of-the-king",
+      "the-return-of-the-king-book"
+    ]
+  },
+  {
+    "id": "barad-dur",
+    "name": "Barad-dûr",
+    "continuity": "canon",
+    "region": "Mordor",
+    "terrain": "Dark tower",
+    "summary": "Sauron's great fortress, rebuilt on foundations that cannot be destroyed while the Ring exists.",
+    "appearsIn": [
+      "the-two-towers",
+      "the-return-of-the-king"
+    ]
+  },
+  {
+    "id": "minas-morgul",
+    "name": "Minas Morgul",
+    "continuity": "canon",
+    "region": "Mordor",
+    "terrain": "Haunted city in a valley",
+    "summary": "Once a city of Gondor, taken by the Nazgûl and turned into a place of dread.",
+    "appearsIn": [
+      "the-return-of-the-king",
+      "the-two-towers-book"
+    ]
+  },
+  {
+    "id": "numenor",
+    "name": "Númenor",
+    "continuity": "canon",
+    "region": "Beyond the Sea",
+    "terrain": "Island kingdom",
+    "summary": "The island granted to the Edain in the Second Age, which became the mightiest kingdom of Men before it was destroyed.",
+    "appearsIn": [
+      "the-rings-of-power",
+      "the-fall-of-numenor",
+      "the-silmarillion"
+    ]
+  },
+  {
+    "id": "valinor",
+    "name": "Valinor",
+    "continuity": "canon",
+    "region": "Beyond the Sea",
+    "terrain": "The Undying Lands",
+    "summary": "The land of the Valar in the far West, beyond the reach of mortal ships.",
+    "appearsIn": [
+      "the-silmarillion",
+      "the-rings-of-power"
+    ]
+  }
+]

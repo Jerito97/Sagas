@@ -1,0 +1,40 @@
+[
+  {
+    "id": "line-of-elrond",
+    "name": "The line of Elrond",
+    "kind": "family",
+    "description": "Galadriel's family down to Arwen, and the mortal she chooses.",
+    "members": [
+      "galadriel",
+      "celeborn",
+      "celebrian",
+      "elrond",
+      "arwen",
+      "aragorn"
+    ]
+  },
+  {
+    "id": "house-of-the-stewards",
+    "name": "House of the Stewards",
+    "kind": "family",
+    "description": "Denethor and his two very different sons.",
+    "members": [
+      "denethor",
+      "boromir",
+      "faramir",
+      "eowyn"
+    ]
+  },
+  {
+    "id": "hobbits-of-the-shire",
+    "name": "Hobbits of the Shire",
+    "kind": "family",
+    "description": "Bilbo, his heir and the gardener who went with him.",
+    "members": [
+      "bilbo-baggins",
+      "frodo-baggins",
+      "samwise-gamgee",
+      "rosie-cotton"
+    ]
+  }
+]

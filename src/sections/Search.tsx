@@ -7,6 +7,7 @@ import { SpoilerToggle } from '../components/SpoilerToggle';
 import { buildDocs, buildIndex, search, type Hit, type ResultKind } from '../core/search';
 import { useSessionState } from '../core/session-state';
 import { t } from '../i18n/en';
+import { vocab } from '../i18n/vocab';
 
 const ICONS: Record<ResultKind, string> = { work: 'works', character: 'users', event: 'clock', era: 'calendar', tree: 'tree', planet: 'planet', faction: 'shield', ship: 'ship', term: 'glossary' };
 
@@ -35,13 +36,13 @@ export function Search() {
           class="search-input"
           type="search"
           enterKeyHint="search"
-          placeholder={t.search.placeholder}
+          placeholder={vocab(data.saga).search.placeholder}
           aria-label={t.search.title}
           value={q}
           onInput={(e) => setQ((e.target as HTMLInputElement).value)}
         />
         <div class="tree-toolbar">
-          <p class="dim small-note">{q ? `${hits.length} results` : t.search.hint}</p>
+          <p class="dim small-note">{q ? `${hits.length} results` : vocab(data.saga).search.hint}</p>
           <SpoilerToggle sagaId={data.saga.id} on={spoilers} />
         </div>
       </div>
@@ -50,7 +51,7 @@ export function Search() {
 
       {[...groups.entries()].map(([kind, list]) => (
         <section class="search-group">
-          <h2 class="kin-title">{t.search.kinds[kind]}</h2>
+          <h2 class="kin-title">{vocab(data.saga).search.kinds[kind]}</h2>
           <div class="list compact">
             {list.slice(0, 12).map((h) => (
               <Link href={h.href} class="search-hit">

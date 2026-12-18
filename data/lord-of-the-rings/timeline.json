@@ -1,0 +1,453 @@
+[
+  {
+    "id": "awakening-of-the-elves",
+    "year": -4300,
+    "title": "The Elves awaken",
+    "description": "The first Elves wake beneath the stars by the lake of Cuiviénen, before there is any Sun or Moon.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "the-silmarillion"
+    ]
+  },
+  {
+    "id": "theft-of-the-silmarils",
+    "year": -4040,
+    "title": "The Silmarils are stolen",
+    "description": "Morgoth destroys the Two Trees of Valinor and steals the three jewels made by Fëanor, starting the long war of the First Age.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "the-silmarillion"
+    ]
+  },
+  {
+    "id": "first-sunrise",
+    "year": -4030,
+    "title": "The first rising of the Sun",
+    "description": "The Sun and Moon rise for the first time; the First Age begins and Men awaken in the east.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "the-silmarillion"
+    ]
+  },
+  {
+    "id": "quest-for-the-silmaril",
+    "year": -3566,
+    "title": "Beren and Lúthien's quest",
+    "description": "A mortal and an Elven princess set out to take a Silmaril from Morgoth's iron crown.",
+    "continuity": "canon",
+    "importance": "minor",
+    "works": [
+      "beren-and-luthien",
+      "the-silmarillion"
+    ],
+    "needsReview": true,
+    "reviewNote": "Approximate year."
+  },
+  {
+    "id": "fall-of-gondolin-event",
+    "year": -3521,
+    "title": "The fall of Gondolin",
+    "description": "The last great hidden city of the Elves is betrayed and destroyed.",
+    "continuity": "canon",
+    "importance": "minor",
+    "works": [
+      "the-fall-of-gondolin",
+      "the-silmarillion"
+    ]
+  },
+  {
+    "id": "war-of-wrath",
+    "year": -3441,
+    "title": "The War of Wrath",
+    "description": "The Valar finally march against Morgoth and overthrow him; Beleriand sinks beneath the sea and the First Age ends.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "the-silmarillion"
+    ]
+  },
+  {
+    "id": "founding-of-numenor",
+    "year": -3409,
+    "title": "Númenor is founded",
+    "description": "The Edain who fought Morgoth are given an island in the sea, where they become the greatest kingdom of Men.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "the-fall-of-numenor",
+      "the-silmarillion"
+    ]
+  },
+  {
+    "id": "forging-of-the-rings",
+    "year": -1941,
+    "title": "The Rings of Power are forged",
+    "description": "The Elven-smiths of Eregion, taught by a stranger calling himself Annatar, begin forging rings of great power.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "the-rings-of-power",
+      "the-silmarillion"
+    ],
+    "characters": [
+      "celebrimbor"
+    ],
+    "needsReview": true,
+    "reviewNote": "Approximate: Tolkien places the work around S.A. 1500–1590."
+  },
+  {
+    "id": "one-ring-forged",
+    "year": -1841,
+    "title": "The One Ring is forged",
+    "description": "In the fires of Mount Doom, Sauron forges a master ring to rule all the others, and the Elves take off their rings at once.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "the-silmarillion",
+      "the-fellowship-of-the-ring"
+    ],
+    "characters": [
+      "sauron"
+    ]
+  },
+  {
+    "id": "downfall-of-numenor",
+    "year": -122,
+    "title": "The downfall of Númenor",
+    "description": "Seduced by Sauron, Númenor's king sails against the Undying Lands; the island is swallowed by the sea. Elendil and his sons escape.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "the-fall-of-numenor",
+      "the-silmarillion"
+    ],
+    "characters": [
+      "elendil",
+      "isildur"
+    ]
+  },
+  {
+    "id": "last-alliance",
+    "year": 0,
+    "title": "The Last Alliance defeats Sauron",
+    "description": "Elves and Men besiege Barad-dûr. Isildur cuts the Ring from Sauron's hand and keeps it. The Second Age ends.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "the-fellowship-of-the-ring",
+      "the-fall-of-numenor"
+    ],
+    "characters": [
+      "isildur",
+      "elendil",
+      "elrond"
+    ]
+  },
+  {
+    "id": "gladden-fields",
+    "year": 2,
+    "title": "Isildur falls at the Gladden Fields",
+    "description": "Ambushed by orcs, Isildur is killed in the river Anduin and the Ring is lost for more than two thousand years.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "the-fellowship-of-the-ring",
+      "unfinished-tales"
+    ],
+    "characters": [
+      "isildur"
+    ]
+  },
+  {
+    "id": "coming-of-the-istari",
+    "year": 1000,
+    "title": "The wizards arrive",
+    "description": "Five wizards come from the West to help the free peoples resist Sauron, forbidden to match his power with power.",
+    "continuity": "canon",
+    "importance": "minor",
+    "characters": [
+      "gandalf",
+      "saruman",
+      "radagast"
+    ],
+    "needsReview": true,
+    "reviewNote": "Approximate year (around T.A. 1000)."
+  },
+  {
+    "id": "smeagol-finds-the-ring",
+    "year": 2463,
+    "title": "Sméagol takes the Ring",
+    "description": "Déagol finds the Ring while fishing; his friend Sméagol murders him for it and slowly becomes Gollum.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "the-fellowship-of-the-ring-book"
+    ],
+    "characters": [
+      "gollum"
+    ]
+  },
+  {
+    "id": "long-winter",
+    "year": 2758,
+    "title": "The Long Winter and Helm's last stand",
+    "description": "Rohan is invaded during a terrible winter; King Helm holds out in the fortress later named Helm's Deep.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "the-war-of-the-rohirrim"
+    ],
+    "characters": [
+      "helm-hammerhand",
+      "hera"
+    ]
+  },
+  {
+    "id": "smaug-takes-erebor",
+    "year": 2770,
+    "title": "Smaug takes the Lonely Mountain",
+    "description": "A dragon descends on the Dwarf kingdom of Erebor and the town of Dale, driving the Dwarves into exile.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "the-hobbit-book",
+      "an-unexpected-journey"
+    ],
+    "characters": [
+      "smaug",
+      "thorin-oakenshield"
+    ]
+  },
+  {
+    "id": "quest-of-erebor",
+    "year": 2941,
+    "title": "The Quest of Erebor",
+    "description": "Bilbo travels with Thorin's company to the Lonely Mountain, and finds a ring in the dark under the Misty Mountains.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "the-hobbit-book",
+      "an-unexpected-journey",
+      "the-desolation-of-smaug",
+      "the-battle-of-the-five-armies"
+    ],
+    "characters": [
+      "bilbo-baggins",
+      "gandalf",
+      "thorin-oakenshield",
+      "gollum"
+    ]
+  },
+  {
+    "id": "bilbos-party",
+    "year": 3001,
+    "title": "Bilbo's farewell party",
+    "description": "At his eleventy-first birthday party Bilbo vanishes before the guests' eyes and leaves the Ring to Frodo.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "the-fellowship-of-the-ring",
+      "the-fellowship-of-the-ring-book"
+    ],
+    "characters": [
+      "bilbo-baggins",
+      "frodo-baggins",
+      "gandalf"
+    ]
+  },
+  {
+    "id": "frodo-leaves-the-shire",
+    "year": 3018,
+    "title": "Frodo leaves the Shire",
+    "description": "Warned by Gandalf, Frodo sets out with Sam, Merry and Pippin, pursued by black riders.",
+    "continuity": "canon",
+    "importance": "major",
+    "order": 1,
+    "works": [
+      "the-fellowship-of-the-ring",
+      "the-fellowship-of-the-ring-book"
+    ],
+    "characters": [
+      "frodo-baggins",
+      "samwise-gamgee",
+      "meriadoc-brandybuck",
+      "peregrin-took"
+    ]
+  },
+  {
+    "id": "council-of-elrond",
+    "year": 3018,
+    "title": "The Council of Elrond",
+    "description": "In Rivendell, representatives of the free peoples decide the Ring must be destroyed, and nine walkers are chosen.",
+    "continuity": "canon",
+    "importance": "major",
+    "order": 2,
+    "works": [
+      "the-fellowship-of-the-ring",
+      "the-fellowship-of-the-ring-book"
+    ],
+    "characters": [
+      "elrond",
+      "frodo-baggins",
+      "aragorn",
+      "gandalf",
+      "legolas",
+      "gimli",
+      "boromir"
+    ]
+  },
+  {
+    "id": "gandalf-falls-in-moria",
+    "year": 3019,
+    "title": "The Bridge of Khazad-dûm",
+    "description": "In the mines of Moria the Fellowship meets an ancient demon of fire, and Gandalf stands against it.",
+    "continuity": "canon",
+    "importance": "major",
+    "order": 1,
+    "spoiler": true,
+    "works": [
+      "the-fellowship-of-the-ring",
+      "the-fellowship-of-the-ring-book"
+    ]
+  },
+  {
+    "id": "breaking-of-the-fellowship",
+    "year": 3019,
+    "title": "The Fellowship breaks",
+    "description": "At the falls of Rauros the company is scattered: Frodo and Sam head for Mordor alone.",
+    "continuity": "canon",
+    "importance": "major",
+    "order": 2,
+    "works": [
+      "the-fellowship-of-the-ring",
+      "the-two-towers"
+    ],
+    "characters": [
+      "frodo-baggins",
+      "samwise-gamgee"
+    ]
+  },
+  {
+    "id": "helms-deep-battle",
+    "year": 3019,
+    "title": "The Battle of Helm's Deep",
+    "description": "Saruman's army of Uruk-hai assaults the fortress of Rohan through the night.",
+    "continuity": "canon",
+    "importance": "major",
+    "order": 3,
+    "works": [
+      "the-two-towers",
+      "the-two-towers-book"
+    ],
+    "characters": [
+      "aragorn",
+      "theoden",
+      "legolas",
+      "gimli"
+    ]
+  },
+  {
+    "id": "ents-march",
+    "year": 3019,
+    "title": "The Ents march on Isengard",
+    "description": "Roused at last, the Ents descend on Saruman's fortress.",
+    "continuity": "canon",
+    "importance": "minor",
+    "order": 4,
+    "works": [
+      "the-two-towers",
+      "the-two-towers-book"
+    ],
+    "characters": [
+      "treebeard",
+      "meriadoc-brandybuck",
+      "peregrin-took"
+    ]
+  },
+  {
+    "id": "pelennor-fields",
+    "year": 3019,
+    "title": "The Battle of the Pelennor Fields",
+    "description": "The greatest battle of the age is fought before the walls of Minas Tirith.",
+    "continuity": "canon",
+    "importance": "major",
+    "order": 5,
+    "works": [
+      "the-return-of-the-king",
+      "the-return-of-the-king-book"
+    ],
+    "characters": [
+      "aragorn",
+      "theoden",
+      "eowyn",
+      "eomer",
+      "gandalf"
+    ]
+  },
+  {
+    "id": "destruction-of-the-ring",
+    "year": 3019,
+    "title": "The Ring is destroyed",
+    "description": "On the slopes of Mount Doom the quest reaches its end, and Sauron's power is broken.",
+    "continuity": "canon",
+    "importance": "major",
+    "order": 6,
+    "spoiler": true,
+    "works": [
+      "the-return-of-the-king",
+      "the-return-of-the-king-book"
+    ],
+    "characters": [
+      "frodo-baggins",
+      "samwise-gamgee",
+      "gollum"
+    ]
+  },
+  {
+    "id": "coronation-of-aragorn",
+    "year": 3019,
+    "title": "The King returns",
+    "description": "Aragorn is crowned king of Gondor and Arnor.",
+    "continuity": "canon",
+    "importance": "major",
+    "order": 7,
+    "spoiler": true,
+    "works": [
+      "the-return-of-the-king",
+      "the-return-of-the-king-book"
+    ],
+    "characters": [
+      "aragorn",
+      "arwen"
+    ]
+  },
+  {
+    "id": "scouring-of-the-shire",
+    "year": 3019,
+    "title": "The Scouring of the Shire",
+    "description": "The hobbits come home to find the Shire taken over by ruffians, and have to free it themselves.",
+    "continuity": "canon",
+    "importance": "minor",
+    "order": 8,
+    "spoiler": true,
+    "works": [
+      "the-return-of-the-king-book"
+    ]
+  },
+  {
+    "id": "ring-bearers-sail",
+    "year": 3021,
+    "title": "The Ring-bearers sail West",
+    "description": "From the Grey Havens the last of the great Elves depart, and the Third Age comes to an end.",
+    "continuity": "canon",
+    "importance": "major",
+    "spoiler": true,
+    "works": [
+      "the-return-of-the-king",
+      "the-return-of-the-king-book"
+    ]
+  }
+]

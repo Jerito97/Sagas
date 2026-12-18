@@ -1,0 +1,84 @@
+[
+  {
+    "id": "films-story",
+    "name": "Films in story order",
+    "description": "The Hobbit first, then The Lord of the Rings",
+    "icon": "calendar",
+    "kind": "computed",
+    "sortBy": "inUniverse",
+    "filter": {
+      "continuity": [
+        "canon"
+      ],
+      "types": [
+        "film"
+      ]
+    }
+  },
+  {
+    "id": "release",
+    "name": "Release order",
+    "description": "Films and series as they came out",
+    "icon": "clapper",
+    "kind": "computed",
+    "sortBy": "release",
+    "filter": {
+      "continuity": [
+        "canon",
+        "non-canon"
+      ],
+      "types": [
+        "film",
+        "series"
+      ]
+    }
+  },
+  {
+    "id": "essential",
+    "name": "The essentials",
+    "description": "The trilogy and the books it comes from",
+    "icon": "star",
+    "kind": "computed",
+    "sortBy": "release",
+    "filter": {
+      "continuity": [
+        "canon"
+      ],
+      "essentialOnly": true
+    }
+  },
+  {
+    "id": "reading",
+    "name": "Reading order",
+    "description": "Start with The Hobbit, then go deeper",
+    "icon": "book",
+    "kind": "curated",
+    "items": [
+      "the-hobbit-book",
+      "the-fellowship-of-the-ring-book",
+      "the-two-towers-book",
+      "the-return-of-the-king-book",
+      "the-silmarillion",
+      "unfinished-tales",
+      "the-children-of-hurin",
+      "beren-and-luthien",
+      "the-fall-of-gondolin",
+      "the-fall-of-numenor"
+    ]
+  },
+  {
+    "id": "completist",
+    "name": "Completist",
+    "description": "Everything, side content included",
+    "icon": "trophy",
+    "kind": "computed",
+    "sortBy": "inUniverse",
+    "filter": {
+      "continuity": [
+        "canon",
+        "non-canon"
+      ],
+      "includeFringe": true
+    }
+  }
+]
