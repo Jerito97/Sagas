@@ -15,6 +15,7 @@ import { Characters } from '../sections/Characters';
 import { CharacterDetail } from '../sections/CharacterDetail';
 import { Trees } from '../sections/Trees';
 import { TreeView } from '../sections/TreeView';
+import { Timeline } from '../sections/Timeline';
 import { sagas } from '../core/data';
 import { t } from '../i18n/en';
 
@@ -90,6 +91,11 @@ export function App() {
               <TreeView id={p.id} focus={p.focus} />
             </SagaShell>
           )}
+        </Route>
+        <Route path="/:saga/timeline">
+          <SagaShell>
+            <Timeline />
+          </SagaShell>
         </Route>
         <Route path="/:saga/progress">
           <SagaShell>

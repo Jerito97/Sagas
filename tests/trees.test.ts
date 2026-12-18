@@ -44,3 +44,16 @@ describe('layout de árboles', () => {
     }
   }
 });
+
+import timeline from '../data/star-wars/timeline.json';
+import type { TimelineEvent } from '../src/core/schema';
+
+describe('línea de tiempo y spoilers', () => {
+  it('ningún suceso visible sin spoilers vincula a Anakin con Vader', () => {
+    const vaderWorks = ['rogue-one', 'a-new-hope', 'the-empire-strikes-back', 'return-of-the-jedi', 'obi-wan-kenobi-series', 'rebels'];
+    for (const ev of timeline as TimelineEvent[]) {
+      if (ev.spoiler || !ev.characters?.includes('anakin-skywalker')) continue;
+      expect(ev.works?.some((w) => vaderWorks.includes(w)) ?? false, ev.id).toBe(false);
+    }
+  });
+});

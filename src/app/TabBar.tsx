@@ -9,8 +9,8 @@ export function TabBar({ sagaId }: { sagaId: string }) {
     { href: base, icon: 'home', label: t.tabs.home, match: (p: string) => p === base },
     { href: `${base}/works`, icon: 'works', label: t.tabs.works, match: (p: string) => p.startsWith(`${base}/works`) },
     { href: `${base}/characters`, icon: 'users', label: t.tabs.characters, match: (p: string) => p.startsWith(`${base}/characters`) },
+    { href: `${base}/timeline`, icon: 'clock', label: t.tabs.timeline, match: (p: string) => p.startsWith(`${base}/timeline`) },
     { href: `${base}/trees`, icon: 'tree', label: t.tabs.trees, match: (p: string) => p.startsWith(`${base}/trees`) },
-    { href: `${base}/start`, icon: 'start', label: t.tabs.start, match: (p: string) => p.startsWith(`${base}/start`) },
   ];
   return (
     <nav class="tabbar" aria-label={t.labels.sections}>

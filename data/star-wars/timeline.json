@@ -1,0 +1,603 @@
+[
+  {
+    "id": "rule-of-two",
+    "year": -1032,
+    "title": "The Rule of Two",
+    "description": "After a devastating defeat, the Sith go into hiding. From now on there will only ever be two: a master and an apprentice.",
+    "continuity": "canon",
+    "importance": "major",
+    "needsReview": true,
+    "reviewNote": "Canon dates this around a thousand years before the prequels; check the exact year."
+  },
+  {
+    "id": "great-hyperspace-disaster",
+    "year": -232,
+    "title": "The Great Hyperspace Disaster",
+    "description": "A catastrophe in hyperspace threatens the frontier at the height of the High Republic, and the Jedi rush to contain it.",
+    "continuity": "canon",
+    "importance": "minor",
+    "needsReview": true,
+    "reviewNote": "Comes from the High Republic books, not from a loaded work."
+  },
+  {
+    "id": "acolyte-murders",
+    "year": -132,
+    "title": "Jedi are being hunted",
+    "description": "A series of killings strikes members of the Jedi Order, in the last days of the High Republic.",
+    "continuity": "canon",
+    "importance": "minor",
+    "works": [
+      "the-acolyte"
+    ]
+  },
+  {
+    "id": "invasion-of-naboo",
+    "year": -32,
+    "order": 1,
+    "title": "Invasion of Naboo",
+    "description": "The Trade Federation blockades and occupies Naboo. Queen Amidala escapes with the help of two Jedi.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "the-phantom-menace"
+    ],
+    "characters": [
+      "padme-amidala",
+      "qui-gon-jinn",
+      "obi-wan-kenobi",
+      "palpatine"
+    ]
+  },
+  {
+    "id": "anakin-found",
+    "year": -32,
+    "order": 2,
+    "title": "A boy on Tatooine",
+    "description": "Stranded on Tatooine, Qui-Gon Jinn meets Anakin Skywalker, a young enslaved boy unusually strong in the Force.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "the-phantom-menace"
+    ],
+    "characters": [
+      "anakin-skywalker",
+      "qui-gon-jinn",
+      "shmi-skywalker"
+    ]
+  },
+  {
+    "id": "battle-of-naboo",
+    "year": -32,
+    "order": 3,
+    "title": "Battle of Naboo",
+    "description": "Naboo is liberated; the Sith reveal themselves to the Jedi for the first time in a millennium.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "the-phantom-menace"
+    ],
+    "characters": [
+      "padme-amidala",
+      "maul",
+      "obi-wan-kenobi"
+    ]
+  },
+  {
+    "id": "palpatine-chancellor",
+    "year": -32,
+    "order": 4,
+    "title": "Palpatine becomes Chancellor",
+    "description": "Riding the crisis, the senator from Naboo is elected Supreme Chancellor of the Republic.",
+    "continuity": "canon",
+    "importance": "minor",
+    "works": [
+      "the-phantom-menace"
+    ],
+    "characters": [
+      "palpatine"
+    ]
+  },
+  {
+    "id": "death-of-qui-gon",
+    "year": -32,
+    "order": 3.5,
+    "title": "Death of Qui-Gon Jinn",
+    "description": "Qui-Gon falls in a duel on Naboo; Obi-Wan takes Anakin as his apprentice.",
+    "continuity": "canon",
+    "importance": "minor",
+    "spoiler": true,
+    "works": [
+      "the-phantom-menace"
+    ],
+    "characters": [
+      "qui-gon-jinn",
+      "obi-wan-kenobi",
+      "anakin-skywalker"
+    ]
+  },
+  {
+    "id": "battle-of-geonosis",
+    "year": -22,
+    "order": 1,
+    "title": "The Clone Wars begin",
+    "description": "The Republic deploys a clone army for the first time at Geonosis, and open war breaks out with the Separatists.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "attack-of-the-clones"
+    ],
+    "characters": [
+      "dooku",
+      "yoda",
+      "obi-wan-kenobi",
+      "anakin-skywalker",
+      "mace-windu"
+    ]
+  },
+  {
+    "id": "anakin-padme-wedding",
+    "year": -22,
+    "order": 2,
+    "title": "A secret wedding",
+    "description": "Anakin Skywalker and Padmé Amidala marry in secret on Naboo, against the Jedi Code.",
+    "continuity": "canon",
+    "importance": "minor",
+    "spoiler": true,
+    "works": [
+      "attack-of-the-clones"
+    ],
+    "characters": [
+      "anakin-skywalker",
+      "padme-amidala"
+    ]
+  },
+  {
+    "id": "ahsoka-apprentice",
+    "year": -22,
+    "order": 3,
+    "title": "Anakin gets a Padawan",
+    "description": "Ahsoka Tano is assigned to Anakin Skywalker as his apprentice.",
+    "continuity": "canon",
+    "importance": "minor",
+    "works": [
+      "the-clone-wars-film",
+      "the-clone-wars"
+    ],
+    "characters": [
+      "ahsoka-tano",
+      "anakin-skywalker"
+    ]
+  },
+  {
+    "id": "ahsoka-leaves",
+    "year": -19,
+    "order": 0,
+    "title": "Ahsoka leaves the Order",
+    "description": "Ahsoka Tano walks away from the Jedi Order.",
+    "continuity": "canon",
+    "importance": "minor",
+    "spoiler": true,
+    "works": [
+      "the-clone-wars"
+    ],
+    "characters": [
+      "ahsoka-tano"
+    ],
+    "needsReview": true,
+    "reviewNote": "Placed at the end of the Clone Wars; some sources date it a year earlier."
+  },
+  {
+    "id": "order-66",
+    "year": -19,
+    "order": 1,
+    "title": "Order 66",
+    "description": "The clone troopers turn on their Jedi generals. The Jedi Order is almost wiped out in a single day.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "revenge-of-the-sith",
+      "the-clone-wars",
+      "the-bad-batch"
+    ],
+    "characters": [
+      "palpatine",
+      "yoda",
+      "obi-wan-kenobi",
+      "depa-billaba",
+      "kanan-jarrus"
+    ]
+  },
+  {
+    "id": "empire-proclaimed",
+    "year": -19,
+    "order": 2,
+    "title": "The Galactic Empire is proclaimed",
+    "description": "The Chancellor declares the Republic reorganized into the first Galactic Empire.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "revenge-of-the-sith"
+    ],
+    "characters": [
+      "palpatine"
+    ]
+  },
+  {
+    "id": "fall-of-anakin",
+    "year": -19,
+    "order": 1.5,
+    "title": "The fall of Anakin Skywalker",
+    "description": "Anakin turns to the dark side and becomes Darth Vader.",
+    "continuity": "canon",
+    "importance": "major",
+    "spoiler": true,
+    "works": [
+      "revenge-of-the-sith"
+    ],
+    "characters": [
+      "anakin-skywalker",
+      "palpatine",
+      "obi-wan-kenobi",
+      "padme-amidala"
+    ]
+  },
+  {
+    "id": "twins-born",
+    "year": -19,
+    "order": 3,
+    "title": "Luke and Leia are born",
+    "description": "Padmé gives birth to twins. To protect them, they are separated: Leia goes to Alderaan, Luke to Tatooine.",
+    "continuity": "canon",
+    "importance": "major",
+    "spoiler": true,
+    "works": [
+      "revenge-of-the-sith"
+    ],
+    "characters": [
+      "luke-skywalker",
+      "leia-organa",
+      "padme-amidala",
+      "bail-organa",
+      "owen-lars",
+      "beru-whitesun-lars"
+    ]
+  },
+  {
+    "id": "kessel-run",
+    "year": -10,
+    "yearEnd": -10,
+    "title": "The Kessel Run",
+    "description": "Han Solo makes the famous run to Kessel and wins the Millennium Falcon from Lando Calrissian.",
+    "continuity": "canon",
+    "importance": "minor",
+    "works": [
+      "solo"
+    ],
+    "characters": [
+      "han-solo"
+    ]
+  },
+  {
+    "id": "obi-wan-vs-vader-9bby",
+    "year": -9,
+    "title": "Obi-Wan's rescue mission",
+    "description": "Obi-Wan Kenobi leaves Tatooine to rescue a kidnapped ten-year-old Leia Organa.",
+    "continuity": "canon",
+    "importance": "minor",
+    "works": [
+      "obi-wan-kenobi-series"
+    ],
+    "characters": [
+      "obi-wan-kenobi",
+      "leia-organa"
+    ]
+  },
+  {
+    "id": "aldhani-heist",
+    "year": -5,
+    "order": 1,
+    "title": "The Aldhani heist",
+    "description": "A small rebel cell steals an Imperial payroll; a spark that pushes many toward open rebellion.",
+    "continuity": "canon",
+    "importance": "minor",
+    "works": [
+      "andor"
+    ]
+  },
+  {
+    "id": "ghost-meets-ezra",
+    "year": -5,
+    "order": 2,
+    "title": "The Ghost crew meets Ezra",
+    "description": "A street kid on Lothal crosses paths with a small rebel cell and its Jedi.",
+    "continuity": "canon",
+    "importance": "minor",
+    "works": [
+      "rebels"
+    ],
+    "characters": [
+      "ezra-bridger",
+      "kanan-jarrus",
+      "sabine-wren"
+    ]
+  },
+  {
+    "id": "rebel-alliance",
+    "year": -2,
+    "title": "The Rebel Alliance is formed",
+    "description": "Scattered rebel cells unite into the Alliance to Restore the Republic.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "rebels",
+      "andor"
+    ],
+    "characters": [
+      "bail-organa"
+    ],
+    "needsReview": true,
+    "reviewNote": "Commonly dated to 2 BBY."
+  },
+  {
+    "id": "liberation-of-lothal",
+    "year": -1,
+    "title": "Liberation of Lothal",
+    "description": "The Ghost crew frees Lothal from Imperial control.",
+    "continuity": "canon",
+    "importance": "minor",
+    "works": [
+      "rebels"
+    ],
+    "characters": [
+      "ezra-bridger",
+      "sabine-wren"
+    ]
+  },
+  {
+    "id": "battle-of-scarif",
+    "year": 0,
+    "order": 1,
+    "title": "Battle of Scarif",
+    "description": "The Rebellion steals the plans of the Empire's planet-killing battle station.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "rogue-one"
+    ],
+    "characters": [
+      "leia-organa"
+    ]
+  },
+  {
+    "id": "destruction-of-alderaan",
+    "year": 0,
+    "order": 2,
+    "title": "Destruction of Alderaan",
+    "description": "The Death Star demonstrates its power by destroying Alderaan.",
+    "continuity": "canon",
+    "importance": "major",
+    "spoiler": true,
+    "works": [
+      "a-new-hope"
+    ],
+    "characters": [
+      "leia-organa",
+      "bail-organa",
+      "breha-organa"
+    ]
+  },
+  {
+    "id": "battle-of-yavin",
+    "year": 0,
+    "order": 3,
+    "title": "Battle of Yavin",
+    "description": "The first great Rebel victory: the Death Star is destroyed. Year zero of the galactic calendar used in this app.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "a-new-hope"
+    ],
+    "characters": [
+      "luke-skywalker",
+      "han-solo",
+      "leia-organa",
+      "obi-wan-kenobi"
+    ]
+  },
+  {
+    "id": "battle-of-hoth",
+    "year": 3,
+    "title": "Battle of Hoth",
+    "description": "The Empire finds the hidden Rebel base on Hoth and forces the Rebellion to flee.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "the-empire-strikes-back"
+    ],
+    "characters": [
+      "luke-skywalker",
+      "han-solo",
+      "leia-organa"
+    ]
+  },
+  {
+    "id": "father-revealed",
+    "year": 3,
+    "order": 2,
+    "title": "\"I am your father\"",
+    "description": "Luke learns the truth about Darth Vader.",
+    "continuity": "canon",
+    "importance": "major",
+    "spoiler": true,
+    "works": [
+      "the-empire-strikes-back"
+    ],
+    "characters": [
+      "luke-skywalker",
+      "anakin-skywalker"
+    ]
+  },
+  {
+    "id": "battle-of-endor",
+    "year": 4,
+    "order": 1,
+    "title": "Battle of Endor",
+    "description": "The Rebellion launches a decisive attack on the second Death Star while Luke confronts Vader and the Emperor.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "return-of-the-jedi"
+    ],
+    "characters": [
+      "luke-skywalker",
+      "leia-organa",
+      "han-solo",
+      "palpatine"
+    ]
+  },
+  {
+    "id": "fall-of-the-emperor",
+    "year": 4,
+    "order": 2,
+    "title": "The fall of the Emperor",
+    "description": "Palpatine and Darth Vader die at Endor, and Anakin Skywalker is redeemed. The Empire begins to collapse.",
+    "continuity": "canon",
+    "importance": "major",
+    "spoiler": true,
+    "works": [
+      "return-of-the-jedi"
+    ],
+    "characters": [
+      "palpatine",
+      "anakin-skywalker",
+      "luke-skywalker"
+    ]
+  },
+  {
+    "id": "battle-of-jakku",
+    "year": 5,
+    "title": "Battle of Jakku",
+    "description": "The last great battle between the New Republic and the Empire; the war formally ends soon after.",
+    "continuity": "canon",
+    "importance": "major",
+    "needsReview": true,
+    "reviewNote": "Not shown in a loaded work; date commonly given as 5 ABY."
+  },
+  {
+    "id": "mando-finds-grogu",
+    "year": 9,
+    "title": "A bounty called Grogu",
+    "description": "A Mandalorian bounty hunter is hired to find a mysterious asset, and decides to protect it instead.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "the-mandalorian"
+    ],
+    "characters": [
+      "din-djarin",
+      "grogu"
+    ]
+  },
+  {
+    "id": "mandalore-retaken",
+    "year": 9,
+    "order": 2,
+    "title": "Mandalore is retaken",
+    "description": "The Mandalorians return to their homeworld.",
+    "continuity": "canon",
+    "importance": "minor",
+    "works": [
+      "the-mandalorian"
+    ],
+    "characters": [
+      "din-djarin",
+      "grogu"
+    ]
+  },
+  {
+    "id": "jedi-academy-falls",
+    "year": 28,
+    "title": "Luke's Jedi temple falls",
+    "description": "Luke Skywalker's new generation of Jedi is destroyed by one of his own students.",
+    "continuity": "canon",
+    "importance": "major",
+    "spoiler": true,
+    "works": [
+      "the-last-jedi"
+    ],
+    "characters": [
+      "luke-skywalker",
+      "kylo-ren"
+    ],
+    "needsReview": true,
+    "reviewNote": "Usually dated around 28 ABY."
+  },
+  {
+    "id": "hosnian-destroyed",
+    "year": 34,
+    "order": 1,
+    "title": "The Hosnian system is destroyed",
+    "description": "The First Order's Starkiller Base wipes out the New Republic's capital.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "the-force-awakens"
+    ],
+    "characters": [
+      "kylo-ren",
+      "rey"
+    ]
+  },
+  {
+    "id": "starkiller-base",
+    "year": 34,
+    "order": 2,
+    "title": "Battle of Starkiller Base",
+    "description": "The Resistance destroys the First Order's superweapon.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "the-force-awakens"
+    ],
+    "characters": [
+      "rey",
+      "han-solo",
+      "leia-organa",
+      "kylo-ren"
+    ]
+  },
+  {
+    "id": "battle-of-crait",
+    "year": 34,
+    "order": 3,
+    "title": "Battle of Crait",
+    "description": "The cornered Resistance makes a last stand on a salt planet.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "the-last-jedi"
+    ],
+    "characters": [
+      "luke-skywalker",
+      "leia-organa",
+      "rey",
+      "kylo-ren"
+    ]
+  },
+  {
+    "id": "battle-of-exegol",
+    "year": 35,
+    "title": "Battle of Exegol",
+    "description": "The final battle of the Skywalker saga.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "the-rise-of-skywalker"
+    ],
+    "characters": [
+      "rey",
+      "kylo-ren",
+      "palpatine"
+    ]
+  }
+]

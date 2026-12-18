@@ -417,3 +417,54 @@ ul { list-style: none; margin: 0; padding: 0; }
 .legend-line.is-dashed { border-top-style: dashed; }
 .legend-line.is-partner { border-top-color: var(--amber); }
 .legend-box { display: inline-block; width: 16px; height: 12px; border-radius: 3px; border: 1.5px solid var(--accent); }
+
+/* ---------- Línea de tiempo ---------- */
+.era-jump .chip { font-size: 14px; padding: 5px 12px; }
+.tl-era { display: flex; flex-direction: column; gap: 8px; scroll-margin-top: 70px; margin-top: 6px; }
+.tl-era-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; border-bottom: 1px solid var(--panel-border); padding-bottom: 4px; }
+.tl { list-style: none; margin: 0; padding: 0 0 0 14px; border-left: 2px solid var(--panel-border); display: flex; flex-direction: column; gap: 14px; }
+.tl-year { position: relative; display: flex; flex-direction: column; gap: 8px; }
+.tl-year::before {
+  content: '';
+  position: absolute;
+  left: -21px; top: 4px;
+  width: 12px; height: 12px;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 2px solid var(--accent);
+  box-shadow: 0 0 8px var(--accent);
+}
+.tl-year-label { color: var(--accent); font-size: 14px; font-weight: 700; }
+.tl-items { display: flex; flex-direction: column; gap: 8px; }
+.event-card {
+  padding: 10px 12px;
+  border: 1px solid var(--panel-border);
+  border-radius: var(--radius);
+  background: var(--panel);
+  display: flex; flex-direction: column; gap: 4px;
+}
+.event-card.is-major { border-left: 3px solid var(--amber); }
+.event-card.is-hidden { border-style: dashed; background: transparent; }
+.event-year { color: var(--accent); }
+.event-title { font-size: 18px; font-weight: 700; display: flex; align-items: center; gap: 6px; }
+.event-desc { font-size: 16px; line-height: 1.4; }
+.event-links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.tag {
+  padding: 2px 9px;
+  border-radius: 999px;
+  border: 1px solid var(--panel-border);
+  font-size: 13px; font-weight: 600;
+  color: var(--accent);
+}
+.tag-work { color: var(--amber); border-color: rgba(255, 179, 71, 0.4); }
+.tl-work {
+  display: flex; align-items: center; gap: 8px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px dashed var(--panel-border);
+  color: var(--text-dim);
+  font-size: 15px;
+}
+.tl-work-type { font-family: var(--font-mono); font-size: 12px; text-transform: uppercase; color: var(--amber); }
+.tl-work-seen { color: var(--accent); margin-left: auto; }
+.list.compact .event-card { background: rgba(0, 0, 0, 0.18); }

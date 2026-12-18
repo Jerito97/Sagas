@@ -4,6 +4,7 @@ import { Badge, Header, Panel } from '../components/ui';
 import { Avatar } from '../components/Avatar';
 import { Icon } from '../components/Icon';
 import { SpoilerToggle } from '../components/SpoilerToggle';
+import { EventCard } from '../components/EventCard';
 import { hiddenCount, kinOf, visible, type Link as KinLink } from '../core/relations';
 import { compareInUniverse } from '../core/orders';
 import { t } from '../i18n/en';
@@ -157,6 +158,18 @@ export function CharacterDetail({ id }: { id: string }) {
               </li>
             ))}
           </ul>
+        </Panel>
+      )}
+
+      {data.timeline.some((ev) => ev.characters?.includes(c.id)) && (
+        <Panel title={t.timeline.keyEvents}>
+          <div class="list compact">
+            {data.timeline
+              .filter((ev) => ev.characters?.includes(c.id))
+              .map((ev) => (
+                <EventCard ev={ev} data={data} spoilers={spoilers} showYear />
+              ))}
+          </div>
         </Panel>
       )}
 

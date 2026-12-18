@@ -7,6 +7,7 @@ import { SeenButton } from '../components/SeenButton';
 import { VerdictBadge, workYears } from '../components/WorkCard';
 import { Icon } from '../components/Icon';
 import { CharacterRow } from '../components/CharacterRow';
+import { EventCard } from '../components/EventCard';
 import { t, formatDate } from '../i18n/en';
 
 export function WorkDetail({ id }: { id: string }) {
@@ -124,6 +125,18 @@ export function WorkDetail({ id }: { id: string }) {
             </p>
           )}
           {work.reviewNote && <p class="dim">{work.reviewNote}</p>}
+        </Panel>
+      )}
+
+      {data.timeline.some((ev) => ev.works?.includes(work.id)) && (
+        <Panel title={t.timeline.keyEvents}>
+          <div class="list compact">
+            {data.timeline
+              .filter((ev) => ev.works?.includes(work.id))
+              .map((ev) => (
+                <EventCard ev={ev} data={data} spoilers={!!progress.spoilers} showYear />
+              ))}
+          </div>
         </Panel>
       )}
 

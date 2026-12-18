@@ -9,6 +9,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { SagasFile, sagaFileSchemas, type SagaFileName } from '../src/core/schema';
 import type { z } from 'zod';
+import { eraForYear } from '../src/core/eras';
 
 export interface Report {
   errors: string[];
@@ -147,6 +148,20 @@ export function validateData(dataDir: string): Report {
       const label = `${saga.id}/trees.json "${tr.id}"`;
       for (const m of tr.members) if (!charIds.has(m)) report.errors.push(`${label}: el miembro "${m}" no está en characters.json`);
       if (new Set(tr.members).size !== tr.members.length) report.errors.push(`${label}: hay miembros repetidos`);
+    }
+
+    const timeline = (parsed['timeline.json'] ?? []) as unknown as z.infer<(typeof sagaFileSchemas)['timeline.json']>;
+    for (const ev of timeline) {
+      const label = `${saga.id}/timeline.json "${ev.id}"`;
+      for (const w of ev.works ?? []) if (!workIds.has(w)) report.errors.push(`${label}: works apunta a "${w}", que no está en works.json`);
+      for (const c of ev.characters ?? []) if (!charIds.has(c)) report.errors.push(`${label}: characters apunta a "${c}", que no está en characters.json`);
+      if (ev.era) {
+        const era = eraIds.get(ev.era);
+        if (!era) report.errors.push(`${label}: era apunta a "${ev.era}", que no está en eras.json`);
+        else if (ev.year < era.start || ev.year > era.end) report.warnings.push(`${label}: el año ${ev.year} cae fuera de la era "${ev.era}"`);
+      } else if (!eraForYear(ev.year, ev.continuity, eras)) {
+        report.warnings.push(`${label}: ninguna era de ${ev.continuity} contiene el año ${ev.year}; se mostrará sin era`);
+      }
     }
 
     for (const o of orders) {

@@ -33,6 +33,7 @@ data/
     characters.json        personajes
     relations.json         familia y maestro/aprendiz
     trees.json             árboles a dibujar
+    timeline.json          sucesos de la línea de tiempo
 src/
   app/        shell, ruteo (hash), contexto de saga, tab bar
   core/       esquemas (Zod), calendario, carga de datos, órdenes, progreso
@@ -186,6 +187,30 @@ Cada entrada es una relación entre dos personajes (no llevan `id`):
 - `members`: quiénes entran. El dibujo (generaciones, parejas, posiciones) se calcula solo: para sumar a alguien al árbol, agregalo a `members` y cargá sus relaciones.
 - Ojo con los ids: son únicos en toda la saga, así que un árbol no puede llamarse igual que un personaje (por eso `palpatine-family`), ni una obra igual que un personaje (por eso la serie es `obi-wan-kenobi-series`).
 
+## `timeline.json`: línea de tiempo
+
+```jsonc
+{
+  "id": "battle-of-yavin",          // obligatorio, único en la saga
+  "year": 0,                        // obligatorio, mismo formato de años que las obras
+  "yearEnd": 0,                     // opcional: si dura varios años
+  "order": 3,                       // opcional: desempata sucesos del mismo año (menor = antes)
+  "title": "Battle of Yavin",
+  "description": "…",               // en inglés, escrita de cero
+  "continuity": "canon",
+  "era": "age-of-rebellion",        // opcional: si falta, se deduce por el año
+  "importance": "major",            // major (aparece en "Key moments") | minor
+  "spoiler": false,                 // true: se ve como "Plot event hidden" sin "Spoilers on"
+  "works": ["a-new-hope"],          // opcional: ids de obras
+  "characters": ["luke-skywalker"], // opcional: ids de personajes
+  "needsReview": false, "reviewNote": "…"
+}
+```
+
+- Cada suceso aparece también en las fichas de sus obras y personajes ("Key events").
+- Ojo con los spoilers indirectos: un suceso visible no debería etiquetar a un personaje cuya presencia revela un giro (por ejemplo, Anakin en un suceso donde aparece Vader). Hay un test que lo controla para Anakin.
+- "Events + works" mezcla en la línea las obras según su `inUniverseStart`.
+
 ## Sumar una saga nueva
 
 1. Entrada en `data/sagas.json` (con `enabled: false` mientras se arma).
@@ -194,4 +219,4 @@ Cada entrada es una relación entre dos personajes (no llevan `id`):
 4. `src/sagas/<id>/Hero.tsx` (arte de cabecera), registrado en `src/sagas/index.ts`.
 5. Si hace falta, un calendario nuevo en `src/core/calendar`.
 
-Próximos archivos (fases siguientes): `timeline.json`, `factions.json`, `planets.json`, `ships.json`, `glossary.json`, `quiz.json`. Su esquema se documenta acá cuando entren.
+Próximos archivos (fases siguientes): `factions.json`, `planets.json`, `ships.json`, `glossary.json`, `quiz.json`. Su esquema se documenta acá cuando entren.

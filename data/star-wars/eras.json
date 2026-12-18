@@ -1,5 +1,15 @@
 [
   {
+    "id": "old-republic",
+    "name": "The Old Republic",
+    "continuity": "canon",
+    "start": -25000,
+    "end": -501,
+    "description": "Thousands of years of Republic history and wars between Jedi and Sith, long before the films.",
+    "needsReview": true,
+    "reviewNote": "Lucasfilm names this era but gives no exact boundaries."
+  },
+  {
     "id": "high-republic",
     "name": "The High Republic",
     "continuity": "canon",

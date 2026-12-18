@@ -24,6 +24,7 @@ const paths: Record<string, string> = {
   eye: 'M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z',
   users: 'M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21a7 7 0 0 1 14 0M16 3.5a4 4 0 0 1 0 7.5M18 14a6 6 0 0 1 4 7',
   tree: 'M12 3v5M6 13V9h12v4M12 8v5M4 13h4v4H4zM10 13h4v4h-4zM16 13h4v4h-4zM6 17v2M18 17v2',
+  clock: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l3.5 2',
   alert: 'M12 4 2.5 20h19zM12 10v4M12 17h0',
 };
 
