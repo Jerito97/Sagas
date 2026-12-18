@@ -263,6 +263,18 @@ El validador revisa que `homeworld` y `affiliations` de los personajes, y `leade
 
 La ficha de cada entrada arma sola las listas inversas: quiénes nacieron en un planeta, qué personajes pertenecen a una facción, qué naves usa y dónde se la menciona.
 
+## Imágenes propias (opcional)
+
+Si dejás un archivo en `data/<saga>/art/<carpeta>/<id>.svg` (también sirve `.webp` o `.png`), la app lo usa en lugar del dibujo generado. Si no existe, sigue el dibujo automático.
+
+| Carpeta | Dónde se ve |
+|---|---|
+| `characters/` | avatar hexagonal del personaje (se recorta en hexágono) |
+| `planets/`, `ships/`, `factions/` | ícono en listas y fichas de la enciclopedia |
+| `works/` | póster cuadrado de la obra |
+
+Ej: `data/star-wars/art/characters/yoda.svg`. Usá formato cuadrado (viewBox `0 0 96 96`) y arte propio: nada de fotos, pósters ni logos oficiales.
+
 ## Buscador
 
 No necesita datos propios: indexa obras, personajes, sucesos, eras, árboles, planetas, facciones, naves y glosario. Tolera errores de tipeo y acentos. Sin spoilers no indexa `spoilerAliases`, `spoilerSummary` ni sucesos o entradas con `spoiler: true`.

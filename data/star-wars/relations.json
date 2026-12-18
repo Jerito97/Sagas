@@ -247,5 +247,16 @@
     "to": "rey",
     "type": "master",
     "spoiler": true
+  },
+  {
+    "from": "jango-fett",
+    "to": "boba-fett",
+    "type": "parent",
+    "note": "Boba is his unaltered clone, raised as his son"
+  },
+  {
+    "from": "kanan-jarrus",
+    "to": "hera-syndulla",
+    "type": "partner"
   }
 ]

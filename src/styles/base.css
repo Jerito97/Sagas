@@ -553,3 +553,4 @@ ul { list-style: none; margin: 0; padding: 0; }
 .detail-hero .entry-glyph { justify-self: center; }
 .detail-kicker { color: var(--amber); font-size: 13px; text-transform: uppercase; letter-spacing: 0.12em; }
 .badge-link { display: inline-flex; }
+.art-img { object-fit: cover; border-radius: 8px; }

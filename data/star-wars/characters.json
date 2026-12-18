@@ -703,5 +703,478 @@
       "the-force-awakens",
       "the-last-jedi"
     ]
+  },
+  {
+    "id": "chewbacca",
+    "name": "Chewbacca",
+    "aliases": [
+      "Chewie"
+    ],
+    "species": "Wookiee",
+    "homeworld": "kashyyyk",
+    "affiliations": [
+      "rebel-alliance",
+      "the-resistance"
+    ],
+    "role": "Co-pilot of the Millennium Falcon",
+    "born": -200,
+    "continuity": "canon",
+    "summary": "A Wookiee warrior and pilot, Han Solo's inseparable co-pilot on the Millennium Falcon. Speaks only Shyriiwook, but everyone seems to understand him.",
+    "needsReview": true,
+    "reviewNote": "Birth year (about 200 BBY) comes from reference books; check.",
+    "appearsIn": [
+      "revenge-of-the-sith",
+      "solo",
+      "a-new-hope",
+      "the-empire-strikes-back",
+      "return-of-the-jedi",
+      "the-force-awakens",
+      "the-last-jedi",
+      "the-rise-of-skywalker"
+    ]
+  },
+  {
+    "id": "r2-d2",
+    "name": "R2-D2",
+    "aliases": [
+      "Artoo"
+    ],
+    "species": "Astromech droid",
+    "role": "Astromech droid",
+    "continuity": "canon",
+    "summary": "A plucky astromech droid who keeps ending up at the center of galactic events, usually by doing exactly what he was told not to.",
+    "appearsIn": [
+      "the-phantom-menace",
+      "attack-of-the-clones",
+      "revenge-of-the-sith",
+      "a-new-hope",
+      "the-empire-strikes-back",
+      "return-of-the-jedi",
+      "the-force-awakens",
+      "the-last-jedi",
+      "the-rise-of-skywalker",
+      "the-clone-wars",
+      "rogue-one"
+    ]
+  },
+  {
+    "id": "c-3po",
+    "name": "C-3PO",
+    "aliases": [
+      "Threepio"
+    ],
+    "species": "Protocol droid",
+    "homeworld": "tatooine",
+    "role": "Protocol droid",
+    "continuity": "canon",
+    "summary": "A fussy protocol droid fluent in millions of forms of communication, built from scrap by a young Anakin Skywalker.",
+    "appearsIn": [
+      "the-phantom-menace",
+      "attack-of-the-clones",
+      "revenge-of-the-sith",
+      "a-new-hope",
+      "the-empire-strikes-back",
+      "return-of-the-jedi",
+      "the-force-awakens",
+      "the-last-jedi",
+      "the-rise-of-skywalker",
+      "the-clone-wars",
+      "rogue-one"
+    ]
+  },
+  {
+    "id": "lando-calrissian",
+    "name": "Lando Calrissian",
+    "species": "Human",
+    "affiliations": [
+      "rebel-alliance"
+    ],
+    "role": "Gambler, administrator, general",
+    "born": -43,
+    "continuity": "canon",
+    "summary": "A smooth gambler and smuggler who later runs Cloud City. Charming, opportunistic and, when it counts, a reliable friend.",
+    "needsReview": true,
+    "reviewNote": "Birth year (about 43 BBY); check.",
+    "appearsIn": [
+      "solo",
+      "the-empire-strikes-back",
+      "return-of-the-jedi",
+      "the-rise-of-skywalker"
+    ]
+  },
+  {
+    "id": "jango-fett",
+    "name": "Jango Fett",
+    "species": "Human",
+    "role": "Bounty hunter",
+    "died": -22,
+    "continuity": "canon",
+    "summary": "A feared bounty hunter chosen as the genetic template for the Republic's clone army.",
+    "appearsIn": [
+      "attack-of-the-clones"
+    ]
+  },
+  {
+    "id": "boba-fett",
+    "name": "Boba Fett",
+    "species": "Human (clone)",
+    "homeworld": "kamino",
+    "role": "Bounty hunter",
+    "born": -32,
+    "continuity": "canon",
+    "summary": "An unaltered clone of Jango Fett, raised as his son, who becomes the galaxy's most famous bounty hunter.",
+    "appearsIn": [
+      "attack-of-the-clones",
+      "the-clone-wars",
+      "the-empire-strikes-back",
+      "return-of-the-jedi",
+      "the-mandalorian",
+      "the-book-of-boba-fett"
+    ]
+  },
+  {
+    "id": "cassian-andor",
+    "name": "Cassian Andor",
+    "species": "Human",
+    "affiliations": [
+      "rebel-alliance"
+    ],
+    "role": "Rebel intelligence officer",
+    "born": -26,
+    "continuity": "canon",
+    "summary": "A thief turned rebel intelligence officer, willing to do the dirty work the cause needs.",
+    "needsReview": true,
+    "reviewNote": "Birth year (about 26 BBY); check.",
+    "appearsIn": [
+      "andor",
+      "rogue-one"
+    ]
+  },
+  {
+    "id": "jyn-erso",
+    "name": "Jyn Erso",
+    "species": "Human",
+    "affiliations": [
+      "rebel-alliance"
+    ],
+    "role": "Rebel",
+    "born": -22,
+    "continuity": "canon",
+    "summary": "The daughter of an Imperial weapons scientist, raised by an extremist rebel and pulled into the hunt for the Death Star plans.",
+    "appearsIn": [
+      "rogue-one"
+    ]
+  },
+  {
+    "id": "mon-mothma",
+    "name": "Mon Mothma",
+    "species": "Human",
+    "homeworld": "chandrila",
+    "affiliations": [
+      "galactic-republic",
+      "rebel-alliance",
+      "the-new-republic"
+    ],
+    "role": "Senator and rebel leader",
+    "continuity": "canon",
+    "summary": "A Senator from Chandrila who secretly finances and organizes the rebellion, then leads the Alliance openly.",
+    "appearsIn": [
+      "andor",
+      "rebels",
+      "rogue-one",
+      "return-of-the-jedi"
+    ]
+  },
+  {
+    "id": "wilhuff-tarkin",
+    "name": "Wilhuff Tarkin",
+    "aliases": [
+      "Grand Moff Tarkin"
+    ],
+    "species": "Human",
+    "affiliations": [
+      "galactic-empire"
+    ],
+    "role": "Grand Moff",
+    "died": 0,
+    "continuity": "canon",
+    "summary": "A ruthless Imperial governor who believes in rule through fear, and the commander of the Death Star.",
+    "appearsIn": [
+      "the-clone-wars",
+      "revenge-of-the-sith",
+      "rebels",
+      "rogue-one",
+      "a-new-hope"
+    ]
+  },
+  {
+    "id": "jabba-the-hutt",
+    "name": "Jabba the Hutt",
+    "species": "Hutt",
+    "homeworld": "tatooine",
+    "affiliations": [
+      "hutt-clan"
+    ],
+    "role": "Crime lord",
+    "continuity": "canon",
+    "summary": "A powerful Hutt crime lord who rules Tatooine's underworld from his desert palace.",
+    "appearsIn": [
+      "the-phantom-menace",
+      "the-clone-wars-film",
+      "the-clone-wars",
+      "a-new-hope",
+      "return-of-the-jedi"
+    ]
+  },
+  {
+    "id": "jar-jar-binks",
+    "name": "Jar Jar Binks",
+    "species": "Gungan",
+    "homeworld": "naboo",
+    "affiliations": [
+      "galactic-republic"
+    ],
+    "role": "Gungan representative",
+    "continuity": "canon",
+    "summary": "A clumsy, well-meaning Gungan exile who ends up as a representative in the Galactic Senate.",
+    "appearsIn": [
+      "the-phantom-menace",
+      "attack-of-the-clones",
+      "revenge-of-the-sith",
+      "the-clone-wars"
+    ]
+  },
+  {
+    "id": "captain-rex",
+    "name": "Rex",
+    "aliases": [
+      "CT-7567",
+      "Captain Rex"
+    ],
+    "species": "Human (clone)",
+    "homeworld": "kamino",
+    "affiliations": [
+      "grand-army-of-the-republic",
+      "rebel-alliance"
+    ],
+    "role": "Clone captain",
+    "born": -32,
+    "continuity": "canon",
+    "summary": "A veteran clone captain who serves alongside Anakin and Ahsoka and comes to question his orders.",
+    "appearsIn": [
+      "the-clone-wars",
+      "the-bad-batch",
+      "rebels"
+    ]
+  },
+  {
+    "id": "cad-bane",
+    "name": "Cad Bane",
+    "species": "Duros",
+    "role": "Bounty hunter",
+    "continuity": "canon",
+    "summary": "A cold, calculating Duros bounty hunter with a wide-brimmed hat and no loyalties.",
+    "appearsIn": [
+      "the-clone-wars",
+      "the-bad-batch",
+      "the-book-of-boba-fett"
+    ]
+  },
+  {
+    "id": "hera-syndulla",
+    "name": "Hera Syndulla",
+    "species": "Twi'lek",
+    "homeworld": "ryloth",
+    "affiliations": [
+      "rebel-alliance",
+      "the-new-republic"
+    ],
+    "role": "Pilot and general",
+    "continuity": "canon",
+    "summary": "A Twi'lek pilot and captain of the Ghost, whose crew grows into a key rebel cell.",
+    "appearsIn": [
+      "the-clone-wars",
+      "rebels",
+      "ahsoka"
+    ]
+  },
+  {
+    "id": "bo-katan-kryze",
+    "name": "Bo-Katan Kryze",
+    "species": "Human",
+    "homeworld": "mandalore",
+    "affiliations": [
+      "mandalorians"
+    ],
+    "role": "Mandalorian leader",
+    "continuity": "canon",
+    "summary": "A Mandalorian warrior of noble blood who fights for decades to reclaim and reunite her people.",
+    "appearsIn": [
+      "the-clone-wars",
+      "rebels",
+      "the-mandalorian"
+    ]
+  },
+  {
+    "id": "moff-gideon",
+    "name": "Moff Gideon",
+    "species": "Human",
+    "affiliations": [
+      "galactic-empire"
+    ],
+    "role": "Imperial warlord",
+    "continuity": "canon",
+    "summary": "An Imperial officer who keeps a private remnant force alive after the Empire's fall and hunts Grogu.",
+    "appearsIn": [
+      "the-mandalorian"
+    ]
+  },
+  {
+    "id": "thrawn",
+    "name": "Thrawn",
+    "aliases": [
+      "Grand Admiral Thrawn",
+      "Mitth'raw'nuruodo"
+    ],
+    "species": "Chiss",
+    "affiliations": [
+      "galactic-empire"
+    ],
+    "role": "Grand Admiral",
+    "continuity": "both",
+    "summary": "A Chiss military genius in Imperial service who studies an enemy's art and culture to defeat them.",
+    "appearsIn": [
+      "rebels",
+      "ahsoka",
+      "heir-to-the-empire",
+      "dark-force-rising",
+      "the-last-command"
+    ]
+  },
+  {
+    "id": "qira",
+    "name": "Qi'ra",
+    "species": "Human",
+    "homeworld": "corellia",
+    "affiliations": [
+      "crimson-dawn"
+    ],
+    "role": "Crimson Dawn lieutenant",
+    "continuity": "canon",
+    "summary": "Han Solo's childhood friend from the streets of Corellia, who climbs the ranks of a crime syndicate.",
+    "appearsIn": [
+      "solo"
+    ]
+  },
+  {
+    "id": "finn",
+    "name": "Finn",
+    "aliases": [
+      "FN-2187"
+    ],
+    "species": "Human",
+    "affiliations": [
+      "first-order",
+      "the-resistance"
+    ],
+    "role": "Deserter turned Resistance fighter",
+    "born": 11,
+    "continuity": "canon",
+    "summary": "A stormtrooper who refuses to kill and deserts the First Order, then finds a cause worth fighting for.",
+    "needsReview": true,
+    "reviewNote": "Birth year (about 11 ABY); check.",
+    "appearsIn": [
+      "the-force-awakens",
+      "the-last-jedi",
+      "the-rise-of-skywalker"
+    ]
+  },
+  {
+    "id": "poe-dameron",
+    "name": "Poe Dameron",
+    "species": "Human",
+    "homeworld": "yavin-4",
+    "affiliations": [
+      "the-resistance"
+    ],
+    "role": "Resistance pilot",
+    "born": 2,
+    "continuity": "canon",
+    "summary": "The Resistance's best pilot: daring, charismatic and sometimes too quick to fly into a fight.",
+    "appearsIn": [
+      "resistance",
+      "the-force-awakens",
+      "the-last-jedi",
+      "the-rise-of-skywalker"
+    ]
+  },
+  {
+    "id": "bb-8",
+    "name": "BB-8",
+    "species": "Astromech droid",
+    "role": "Astromech droid",
+    "continuity": "canon",
+    "summary": "A rolling astromech droid, loyal to Poe Dameron, who carries a vital piece of a map.",
+    "appearsIn": [
+      "the-force-awakens",
+      "the-last-jedi",
+      "the-rise-of-skywalker",
+      "resistance"
+    ]
+  },
+  {
+    "id": "rose-tico",
+    "name": "Rose Tico",
+    "species": "Human",
+    "affiliations": [
+      "the-resistance"
+    ],
+    "role": "Resistance engineer",
+    "continuity": "canon",
+    "summary": "A Resistance maintenance worker and engineer who turns grief into determination.",
+    "appearsIn": [
+      "the-last-jedi",
+      "the-rise-of-skywalker"
+    ]
+  },
+  {
+    "id": "armitage-hux",
+    "name": "Armitage Hux",
+    "species": "Human",
+    "affiliations": [
+      "first-order"
+    ],
+    "role": "First Order general",
+    "continuity": "canon",
+    "summary": "An ambitious First Order general, cold and resentful, who commands Starkiller Base.",
+    "appearsIn": [
+      "the-force-awakens",
+      "the-last-jedi",
+      "the-rise-of-skywalker"
+    ]
+  },
+  {
+    "id": "osha-aniseya",
+    "name": "Osha Aniseya",
+    "species": "Human",
+    "role": "Former Padawan",
+    "forceSensitive": true,
+    "continuity": "canon",
+    "summary": "A former Jedi Padawan working as a mechanic, pulled back into the Order's affairs by a series of murders.",
+    "appearsIn": [
+      "the-acolyte"
+    ]
+  },
+  {
+    "id": "mae-aniseya",
+    "name": "Mae Aniseya",
+    "species": "Human",
+    "role": "Assassin",
+    "forceSensitive": true,
+    "continuity": "canon",
+    "summary": "Osha's twin sister, an assassin hunting Jedi for reasons of her own.",
+    "appearsIn": [
+      "the-acolyte"
+    ]
   }
 ]

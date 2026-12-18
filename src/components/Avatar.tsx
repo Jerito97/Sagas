@@ -1,4 +1,6 @@
 import type { Character } from '../core/schema';
+import { artFor } from '../core/art';
+import { useSaga } from '../app/saga-context';
 
 function hash(s: string): number {
   let h = 2166136261;
@@ -17,6 +19,7 @@ export function Avatar({ character, size = 48 }: { character: Character; size?: 
     .map((w) => w[0])
     .join('') || character.name[0];
   const gid = `av-${character.id}`;
+  const art = artFor(useSaga().data.saga.id, 'characters', character.id);
   return (
     <svg class="avatar" width={size} height={size} viewBox="0 0 100 100" aria-hidden="true">
       <defs>
@@ -24,14 +27,20 @@ export function Avatar({ character, size = 48 }: { character: Character; size?: 
           <stop offset="0" stop-color={`hsl(${hue} 55% 38%)`} />
           <stop offset="1" stop-color={`hsl(${(hue + 30) % 360} 60% 10%)`} />
         </radialGradient>
+        <clipPath id={`${gid}-clip`}>
+          <polygon points="50,3 91,26 91,74 50,97 9,74 9,26" />
+        </clipPath>
       </defs>
       <polygon points="50,3 91,26 91,74 50,97 9,74 9,26" fill={`url(#${gid})`} stroke="var(--panel-border)" stroke-width="2" />
+      {art && <image href={art} x="0" y="0" width="100" height="100" preserveAspectRatio="xMidYMid slice" clip-path={`url(#${gid}-clip)`} />}
       {character.forceSensitive && (
         <polygon points="50,3 91,26 91,74 50,97 9,74 9,26" fill="none" stroke="var(--accent)" stroke-width="3" opacity="0.85" />
       )}
-      <text x="50" y="52" text-anchor="middle" dominant-baseline="central" class="avatar-label">
-        {initials}
-      </text>
+      {!art && (
+        <text x="50" y="52" text-anchor="middle" dominant-baseline="central" class="avatar-label">
+          {initials}
+        </text>
+      )}
     </svg>
   );
 }

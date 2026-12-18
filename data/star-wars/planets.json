@@ -1,37 +1,85 @@
 [
   {
-    "id": "tatooine",
-    "name": "Tatooine",
+    "id": "ahch-to",
+    "name": "Ahch-To",
     "continuity": "canon",
-    "region": "Outer Rim",
-    "terrain": "Desert",
-    "summary": "A twin-sun desert world far from the galactic center, run in practice by Hutt crime lords. Moisture farmers, scavengers and smugglers scrape by in its scattered settlements.",
+    "region": "Unknown Regions",
+    "terrain": "Ocean islands",
+    "summary": "An ocean planet of rocky islands, said to hold the first Jedi temple.",
     "appearsIn": [
-      "the-phantom-menace",
-      "attack-of-the-clones",
-      "a-new-hope",
-      "return-of-the-jedi",
-      "obi-wan-kenobi-series",
-      "the-book-of-boba-fett",
-      "the-mandalorian"
-    ],
-    "related": [
-      "hutt-clan",
-      "tusken-raiders",
-      "jawa"
+      "the-force-awakens",
+      "the-last-jedi"
     ]
   },
   {
-    "id": "naboo",
-    "name": "Naboo",
+    "id": "alderaan",
+    "name": "Alderaan",
     "continuity": "canon",
-    "region": "Mid Rim",
-    "terrain": "Grasslands, lakes and swamps",
-    "summary": "A green, peaceful world that elects its monarchs. Its surface is shared by human cities such as Theed and the underwater cities of the native Gungans.",
+    "region": "Core Worlds",
+    "terrain": "Mountains and grasslands",
+    "summary": "A cultured, demilitarized Core world ruled by the House of Organa and known for its diplomats and its quiet support of the rebellion.",
+    "spoilerSummary": "The Empire destroys Alderaan with the first Death Star to demonstrate the station's power.",
     "appearsIn": [
-      "the-phantom-menace",
-      "attack-of-the-clones",
-      "revenge-of-the-sith"
+      "revenge-of-the-sith",
+      "obi-wan-kenobi-series",
+      "a-new-hope"
+    ],
+    "related": [
+      "death-star"
+    ]
+  },
+  {
+    "id": "aq-vetina",
+    "name": "Aq Vetina",
+    "continuity": "canon",
+    "summary": "The world where Din Djarin lived as a child before Mandalorians rescued him.",
+    "needsReview": true,
+    "reviewNote": "Check the region."
+  },
+  {
+    "id": "bespin",
+    "name": "Bespin",
+    "continuity": "canon",
+    "region": "Outer Rim",
+    "terrain": "Gas giant",
+    "summary": "A gas giant whose upper atmosphere hosts Cloud City, a floating mining colony that refines valuable gas.",
+    "appearsIn": [
+      "the-empire-strikes-back"
+    ]
+  },
+  {
+    "id": "chalacta",
+    "name": "Chalacta",
+    "continuity": "canon",
+    "summary": "The homeworld of Jedi Master Depa Billaba.",
+    "needsReview": true,
+    "reviewNote": "Check canon status and region."
+  },
+  {
+    "id": "chandrila",
+    "name": "Chandrila",
+    "continuity": "canon",
+    "region": "Core Worlds",
+    "terrain": "Rolling hills and lakes",
+    "summary": "A peaceful Core world, home of Mon Mothma and later an important seat of the New Republic.",
+    "appearsIn": [
+      "andor"
+    ],
+    "needsReview": true,
+    "reviewNote": "Check terrain and its role in the New Republic."
+  },
+  {
+    "id": "corellia",
+    "name": "Corellia",
+    "continuity": "canon",
+    "region": "Core Worlds",
+    "terrain": "Industrial cities and shipyards",
+    "summary": "A shipbuilding powerhouse whose yards turn out freighters and warships for whoever is in charge. Its streets produce a steady supply of pilots and smugglers.",
+    "appearsIn": [
+      "solo"
+    ],
+    "related": [
+      "millennium-falcon"
     ]
   },
   {
@@ -54,45 +102,14 @@
     ]
   },
   {
-    "id": "alderaan",
-    "name": "Alderaan",
-    "continuity": "canon",
-    "region": "Core Worlds",
-    "terrain": "Mountains and grasslands",
-    "summary": "A cultured, demilitarized Core world ruled by the House of Organa and known for its diplomats and its quiet support of the rebellion.",
-    "spoilerSummary": "The Empire destroys Alderaan with the first Death Star to demonstrate the station's power.",
-    "appearsIn": [
-      "revenge-of-the-sith",
-      "obi-wan-kenobi-series",
-      "a-new-hope"
-    ],
-    "related": [
-      "death-star"
-    ]
-  },
-  {
-    "id": "corellia",
-    "name": "Corellia",
-    "continuity": "canon",
-    "region": "Core Worlds",
-    "terrain": "Industrial cities and shipyards",
-    "summary": "A shipbuilding powerhouse whose yards turn out freighters and warships for whoever is in charge. Its streets produce a steady supply of pilots and smugglers.",
-    "appearsIn": [
-      "solo"
-    ],
-    "related": [
-      "millennium-falcon"
-    ]
-  },
-  {
-    "id": "hoth",
-    "name": "Hoth",
+    "id": "crait",
+    "name": "Crait",
     "continuity": "canon",
     "region": "Outer Rim",
-    "terrain": "Ice",
-    "summary": "A frozen, remote world chosen by the Rebel Alliance as a hidden base precisely because nobody would look for it there.",
+    "terrain": "Salt flats",
+    "summary": "A small mineral world with white salt over red soil, sheltering an old rebel outpost.",
     "appearsIn": [
-      "the-empire-strikes-back"
+      "the-last-jedi"
     ]
   },
   {
@@ -106,6 +123,21 @@
       "the-empire-strikes-back",
       "return-of-the-jedi",
       "revenge-of-the-sith"
+    ]
+  },
+  {
+    "id": "dathomir",
+    "name": "Dathomir",
+    "continuity": "canon",
+    "region": "Outer Rim",
+    "terrain": "Red-tinged forests and swamps",
+    "summary": "A remote world steeped in dark-side magic, home to the Nightsisters and the Nightbrothers who serve them.",
+    "appearsIn": [
+      "the-clone-wars",
+      "ahsoka"
+    ],
+    "related": [
+      "nightsisters"
     ]
   },
   {
@@ -124,14 +156,90 @@
     ]
   },
   {
-    "id": "bespin",
-    "name": "Bespin",
+    "id": "exegol",
+    "name": "Exegol",
+    "continuity": "canon",
+    "region": "Unknown Regions",
+    "terrain": "Storm-wracked wasteland",
+    "summary": "A hidden world in the Unknown Regions, reachable only with a special wayfinder, where the Sith Eternal gather.",
+    "spoiler": true,
+    "appearsIn": [
+      "the-rise-of-skywalker"
+    ]
+  },
+  {
+    "id": "geonosis",
+    "name": "Geonosis",
     "continuity": "canon",
     "region": "Outer Rim",
-    "terrain": "Gas giant",
-    "summary": "A gas giant whose upper atmosphere hosts Cloud City, a floating mining colony that refines valuable gas.",
+    "terrain": "Rocky desert",
+    "summary": "A harsh, ringed desert world whose insectoid natives run vast droid foundries. The first battle of the Clone Wars is fought there.",
+    "appearsIn": [
+      "attack-of-the-clones",
+      "the-clone-wars"
+    ]
+  },
+  {
+    "id": "haruun-kal",
+    "name": "Haruun Kal",
+    "continuity": "canon",
+    "terrain": "Jungle",
+    "summary": "A dangerous jungle world, the home planet of Mace Windu.",
+    "needsReview": true,
+    "reviewNote": "Check canon status and region."
+  },
+  {
+    "id": "hoth",
+    "name": "Hoth",
+    "continuity": "canon",
+    "region": "Outer Rim",
+    "terrain": "Ice",
+    "summary": "A frozen, remote world chosen by the Rebel Alliance as a hidden base precisely because nobody would look for it there.",
     "appearsIn": [
       "the-empire-strikes-back"
+    ]
+  },
+  {
+    "id": "ilum",
+    "name": "Ilum",
+    "continuity": "canon",
+    "region": "Unknown Regions",
+    "terrain": "Ice",
+    "summary": "An icy world whose caves held kyber crystals sought by young Jedi to build their lightsabers.",
+    "spoilerSummary": "The First Order later hollows the planet out and turns it into Starkiller Base.",
+    "appearsIn": [
+      "the-clone-wars",
+      "the-force-awakens"
+    ],
+    "related": [
+      "kyber-crystal"
+    ]
+  },
+  {
+    "id": "jakku",
+    "name": "Jakku",
+    "continuity": "canon",
+    "region": "Inner Rim",
+    "terrain": "Desert",
+    "summary": "A desert backwater littered with the wreckage of a huge space battle. Scavengers strip the hulks for parts to trade for food.",
+    "appearsIn": [
+      "the-force-awakens"
+    ],
+    "needsReview": true,
+    "reviewNote": "Check the canon region (Western Reaches of the Inner Rim)."
+  },
+  {
+    "id": "jedha",
+    "name": "Jedha",
+    "continuity": "canon",
+    "region": "Mid Rim",
+    "terrain": "Desert moon",
+    "summary": "A cold desert moon that has drawn Force pilgrims for millennia, and a source of kyber crystals the Empire wants.",
+    "appearsIn": [
+      "rogue-one"
+    ],
+    "related": [
+      "kyber-crystal"
     ]
   },
   {
@@ -153,31 +261,6 @@
     "reviewNote": "Check the canon region of Kamino; some sources place it just outside the galaxy, near the Rishi Maze."
   },
   {
-    "id": "geonosis",
-    "name": "Geonosis",
-    "continuity": "canon",
-    "region": "Outer Rim",
-    "terrain": "Rocky desert",
-    "summary": "A harsh, ringed desert world whose insectoid natives run vast droid foundries. The first battle of the Clone Wars is fought there.",
-    "appearsIn": [
-      "attack-of-the-clones",
-      "the-clone-wars"
-    ]
-  },
-  {
-    "id": "mustafar",
-    "name": "Mustafar",
-    "continuity": "canon",
-    "region": "Outer Rim",
-    "terrain": "Volcanic",
-    "summary": "A small world of lava rivers and mining stations, tied closely to the darkest moments of Anakin Skywalker's life.",
-    "appearsIn": [
-      "revenge-of-the-sith",
-      "obi-wan-kenobi-series",
-      "rogue-one"
-    ]
-  },
-  {
     "id": "kashyyyk",
     "name": "Kashyyyk",
     "continuity": "canon",
@@ -193,18 +276,24 @@
     ]
   },
   {
-    "id": "dathomir",
-    "name": "Dathomir",
+    "id": "krownest",
+    "name": "Krownest",
+    "continuity": "canon",
+    "terrain": "Snowy forests",
+    "summary": "A cold, forested world where Clan Wren has its stronghold.",
+    "needsReview": true,
+    "reviewNote": "Check the region, and whether it is where Sabine was born or only the seat of her clan."
+  },
+  {
+    "id": "lothal",
+    "name": "Lothal",
     "continuity": "canon",
     "region": "Outer Rim",
-    "terrain": "Red-tinged forests and swamps",
-    "summary": "A remote world steeped in dark-side magic, home to the Nightsisters and the Nightbrothers who serve them.",
+    "terrain": "Grassland plains",
+    "summary": "A quiet agricultural world turned into an Imperial factory planet; Ezra Bridger grows up on its streets.",
     "appearsIn": [
-      "the-clone-wars",
+      "rebels",
       "ahsoka"
-    ],
-    "related": [
-      "nightsisters"
     ]
   },
   {
@@ -228,15 +317,49 @@
     "reviewNote": "Check the canon region (Outer Rim)."
   },
   {
-    "id": "lothal",
-    "name": "Lothal",
+    "id": "mirial",
+    "name": "Mirial",
+    "continuity": "canon",
+    "summary": "The homeworld of the Mirialan species, including the Jedi Luminara Unduli and Barriss Offee.",
+    "needsReview": true,
+    "reviewNote": "Check the region."
+  },
+  {
+    "id": "mustafar",
+    "name": "Mustafar",
     "continuity": "canon",
     "region": "Outer Rim",
-    "terrain": "Grassland plains",
-    "summary": "A quiet agricultural world turned into an Imperial factory planet; Ezra Bridger grows up on its streets.",
+    "terrain": "Volcanic",
+    "summary": "A small world of lava rivers and mining stations, tied closely to the darkest moments of Anakin Skywalker's life.",
     "appearsIn": [
-      "rebels",
-      "ahsoka"
+      "revenge-of-the-sith",
+      "obi-wan-kenobi-series",
+      "rogue-one"
+    ]
+  },
+  {
+    "id": "naboo",
+    "name": "Naboo",
+    "continuity": "canon",
+    "region": "Mid Rim",
+    "terrain": "Grasslands, lakes and swamps",
+    "summary": "A green, peaceful world that elects its monarchs. Its surface is shared by human cities such as Theed and the underwater cities of the native Gungans.",
+    "appearsIn": [
+      "the-phantom-menace",
+      "attack-of-the-clones",
+      "revenge-of-the-sith"
+    ]
+  },
+  {
+    "id": "ryloth",
+    "name": "Ryloth",
+    "continuity": "canon",
+    "region": "Outer Rim",
+    "terrain": "Rocky, arid plains",
+    "summary": "The homeworld of the Twi'leks, a harsh world long exploited by slavers, Separatists and the Empire.",
+    "appearsIn": [
+      "the-clone-wars",
+      "rebels"
     ]
   },
   {
@@ -251,42 +374,30 @@
     ]
   },
   {
-    "id": "jedha",
-    "name": "Jedha",
-    "continuity": "canon",
-    "region": "Mid Rim",
-    "terrain": "Desert moon",
-    "summary": "A cold desert moon that has drawn Force pilgrims for millennia, and a source of kyber crystals the Empire wants.",
-    "appearsIn": [
-      "rogue-one"
-    ],
-    "related": [
-      "kyber-crystal"
-    ]
-  },
-  {
-    "id": "yavin-4",
-    "name": "Yavin 4",
+    "id": "serenno",
+    "name": "Serenno",
     "continuity": "canon",
     "region": "Outer Rim",
-    "terrain": "Jungle moon",
-    "summary": "A jungle moon orbiting a gas giant, dotted with ancient temples that the Rebel Alliance repurposes as a base.",
-    "appearsIn": [
-      "a-new-hope"
-    ]
+    "summary": "A wealthy aristocratic world; Count Dooku is its ruler.",
+    "needsReview": true,
+    "reviewNote": "Check region and terrain."
   },
   {
-    "id": "jakku",
-    "name": "Jakku",
+    "id": "shili",
+    "name": "Shili",
     "continuity": "canon",
-    "region": "Inner Rim",
-    "terrain": "Desert",
-    "summary": "A desert backwater littered with the wreckage of a huge space battle. Scavengers strip the hulks for parts to trade for food.",
-    "appearsIn": [
-      "the-force-awakens"
-    ],
+    "region": "Expansion Region",
+    "summary": "The homeworld of the Togruta, Ahsoka Tano's species.",
     "needsReview": true,
-    "reviewNote": "Check the canon region (Western Reaches of the Inner Rim)."
+    "reviewNote": "Check the region."
+  },
+  {
+    "id": "stewjon",
+    "name": "Stewjon",
+    "continuity": "canon",
+    "summary": "The world Obi-Wan Kenobi is said to come from. Little else is known about it.",
+    "needsReview": true,
+    "reviewNote": "Minor detail; check that it is still canon."
   },
   {
     "id": "takodana",
@@ -300,122 +411,36 @@
     ]
   },
   {
-    "id": "ilum",
-    "name": "Ilum",
+    "id": "tatooine",
+    "name": "Tatooine",
     "continuity": "canon",
-    "region": "Unknown Regions",
-    "terrain": "Ice",
-    "summary": "An icy world whose caves held kyber crystals sought by young Jedi to build their lightsabers.",
-    "spoilerSummary": "The First Order later hollows the planet out and turns it into Starkiller Base.",
+    "region": "Outer Rim",
+    "terrain": "Desert",
+    "summary": "A twin-sun desert world far from the galactic center, run in practice by Hutt crime lords. Moisture farmers, scavengers and smugglers scrape by in its scattered settlements.",
     "appearsIn": [
-      "the-clone-wars",
-      "the-force-awakens"
+      "the-phantom-menace",
+      "attack-of-the-clones",
+      "a-new-hope",
+      "return-of-the-jedi",
+      "obi-wan-kenobi-series",
+      "the-book-of-boba-fett",
+      "the-mandalorian"
     ],
     "related": [
-      "kyber-crystal"
+      "hutt-clan",
+      "tusken-raiders",
+      "jawa"
     ]
   },
   {
-    "id": "crait",
-    "name": "Crait",
+    "id": "yavin-4",
+    "name": "Yavin 4",
     "continuity": "canon",
     "region": "Outer Rim",
-    "terrain": "Salt flats",
-    "summary": "A small mineral world with white salt over red soil, sheltering an old rebel outpost.",
+    "terrain": "Jungle moon",
+    "summary": "A jungle moon orbiting a gas giant, dotted with ancient temples that the Rebel Alliance repurposes as a base.",
     "appearsIn": [
-      "the-last-jedi"
+      "a-new-hope"
     ]
-  },
-  {
-    "id": "ahch-to",
-    "name": "Ahch-To",
-    "continuity": "canon",
-    "region": "Unknown Regions",
-    "terrain": "Ocean islands",
-    "summary": "An ocean planet of rocky islands, said to hold the first Jedi temple.",
-    "appearsIn": [
-      "the-force-awakens",
-      "the-last-jedi"
-    ]
-  },
-  {
-    "id": "exegol",
-    "name": "Exegol",
-    "continuity": "canon",
-    "region": "Unknown Regions",
-    "terrain": "Storm-wracked wasteland",
-    "summary": "A hidden world in the Unknown Regions, reachable only with a special wayfinder, where the Sith Eternal gather.",
-    "spoiler": true,
-    "appearsIn": [
-      "the-rise-of-skywalker"
-    ]
-  },
-  {
-    "id": "serenno",
-    "name": "Serenno",
-    "continuity": "canon",
-    "region": "Outer Rim",
-    "summary": "A wealthy aristocratic world; Count Dooku is its ruler.",
-    "needsReview": true,
-    "reviewNote": "Check region and terrain."
-  },
-  {
-    "id": "stewjon",
-    "name": "Stewjon",
-    "continuity": "canon",
-    "summary": "The world Obi-Wan Kenobi is said to come from. Little else is known about it.",
-    "needsReview": true,
-    "reviewNote": "Minor detail; check that it is still canon."
-  },
-  {
-    "id": "shili",
-    "name": "Shili",
-    "continuity": "canon",
-    "region": "Expansion Region",
-    "summary": "The homeworld of the Togruta, Ahsoka Tano's species.",
-    "needsReview": true,
-    "reviewNote": "Check the region."
-  },
-  {
-    "id": "haruun-kal",
-    "name": "Haruun Kal",
-    "continuity": "canon",
-    "terrain": "Jungle",
-    "summary": "A dangerous jungle world, the home planet of Mace Windu.",
-    "needsReview": true,
-    "reviewNote": "Check canon status and region."
-  },
-  {
-    "id": "chalacta",
-    "name": "Chalacta",
-    "continuity": "canon",
-    "summary": "The homeworld of Jedi Master Depa Billaba.",
-    "needsReview": true,
-    "reviewNote": "Check canon status and region."
-  },
-  {
-    "id": "krownest",
-    "name": "Krownest",
-    "continuity": "canon",
-    "terrain": "Snowy forests",
-    "summary": "A cold, forested world where Clan Wren has its stronghold.",
-    "needsReview": true,
-    "reviewNote": "Check the region, and whether it is where Sabine was born or only the seat of her clan."
-  },
-  {
-    "id": "aq-vetina",
-    "name": "Aq Vetina",
-    "continuity": "canon",
-    "summary": "The world where Din Djarin lived as a child before Mandalorians rescued him.",
-    "needsReview": true,
-    "reviewNote": "Check the region."
-  },
-  {
-    "id": "mirial",
-    "name": "Mirial",
-    "continuity": "canon",
-    "summary": "The homeworld of the Mirialan species, including the Jedi Luminara Unduli and Barriss Offee.",
-    "needsReview": true,
-    "reviewNote": "Check the region."
   }
 ]

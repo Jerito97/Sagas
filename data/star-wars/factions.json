@@ -117,7 +117,10 @@
       "hoth"
     ],
     "needsReview": true,
-    "reviewNote": "Check the formal founding year (about 2 BBY) and when it became the New Republic."
+    "reviewNote": "Check the formal founding year (about 2 BBY) and when it became the New Republic.",
+    "leaders": [
+      "mon-mothma"
+    ]
   },
   {
     "id": "the-new-republic",

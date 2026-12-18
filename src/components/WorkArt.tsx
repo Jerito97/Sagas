@@ -1,3 +1,5 @@
+import { artFor } from '../core/art';
+import { useSaga } from '../app/saga-context';
 import type { Work } from '../core/schema';
 
 /** Arte propio y generativo para cada obra: un "holograma" con planeta, estrellas y sigla. */
@@ -15,6 +17,8 @@ function initials(title: string): string {
 }
 
 export function WorkArt({ work, size = 88 }: { work: Work; size?: number }) {
+  const art = artFor(useSaga().data.saga.id, 'works', work.id);
+  if (art) return <img class="work-art art-img" src={art} width={size} height={size} alt="" loading="lazy" />;
   const h = hash(work.id);
   const rnd = (n: number) => ((h >>> n) & 255) / 255;
   // Matiz según la ubicación en el universo: precuelas cálidas, era imperial ámbar/rojo, nueva república azul…

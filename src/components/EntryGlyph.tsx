@@ -1,5 +1,7 @@
 import type { EncyclopediaKind } from '../core/entities';
 import { Icon } from './Icon';
+import { artFor, type ArtFolder } from '../core/art';
+import { useSaga } from '../app/saga-context';
 
 const icons: Record<EncyclopediaKind, string> = { planets: 'planet', factions: 'shield', ships: 'ship', glossary: 'glossary' };
 
@@ -29,6 +31,9 @@ function hash(id: string) {
 
 /** Arte propio: los planetas se dibujan como esferas generativas; el resto usa su ícono en un hexágono. */
 export function EntryGlyph({ kind, id, terrain, size = 44 }: { kind: EncyclopediaKind; id: string; terrain?: string; size?: number }) {
+  const sagaId = useSaga().data.saga.id;
+  const art = kind === 'glossary' ? undefined : artFor(sagaId, kind as ArtFolder, id);
+  if (art) return <img class="entry-glyph art-img" src={art} width={size} height={size} alt="" loading="lazy" />;
   if (kind === 'planets') {
     const h = hue(id, terrain);
     const ring = hash(id) % 4 === 0;
