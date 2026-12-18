@@ -11,6 +11,7 @@ export function SagaPicker() {
   return (
     <main class="page picker">
       <header class="picker-head">
+        <img class="picker-logo" src={`${import.meta.env.BASE_URL}icons/logo-320.webp`} alt="" width={160} height={160} />
         <h1 class="picker-title">{t.appName}</h1>
         <p class="picker-sub">{t.appTagline}</p>
       </header>
