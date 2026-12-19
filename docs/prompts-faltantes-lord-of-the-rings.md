@@ -20,11 +20,6 @@ Copiá cada prompt tal cual en el generador. Guardá cada imagen con el **nombre
 
 ## Personajes → `data/lord-of-the-rings/art/characters/`
 
-### Bard the Bowman — `bard.webp`
-```
-Square 1:1 image. Head-and-shoulders portrait of Bard the Bowman, a grim honest man with dark shoulder-length hair, stubble, tired eyes, a worn dark coat with a quiver strap. The face is perfectly centered horizontally and vertically, looking at the viewer or slightly to the side, and the head fills about half of the image height. Simple, softly blurred background in muted tones with no busy details. Nothing important near the edges or corners (the image will be cropped into a hexagon). Ink and watercolor illustration on warm parchment, in the spirit of classic Middle-earth book illustration, soft painted edges, muted earthy palette with touches of gold. Stylized character design, not a photo and not a portrait of any real actor. No text, no lettering, no logo, no watermark, no border.
-```
-
 ### Bilbo Baggins — `bilbo-baggins.webp`
 ```
 Square 1:1 image. Head-and-shoulders portrait of Bilbo Baggins as an elderly hobbit, white curly hair, kindly mischievous eyes, red waistcoat with brass buttons. The face is perfectly centered horizontally and vertically, looking at the viewer or slightly to the side, and the head fills about half of the image height. Simple, softly blurred background in muted tones with no busy details. Nothing important near the edges or corners (the image will be cropped into a hexagon). Ink and watercolor illustration on warm parchment, in the spirit of classic Middle-earth book illustration, soft painted edges, muted earthy palette with touches of gold. Stylized character design, not a photo and not a portrait of any real actor. No text, no lettering, no logo, no watermark, no border.
@@ -63,6 +58,11 @@ Square 1:1 image. Head-and-shoulders portrait of Elendil, a tall noble king of M
 ### Elrond — `elrond.webp`
 ```
 Square 1:1 image. Head-and-shoulders portrait of Elrond, an Elf lord with long dark hair, a thin silver circlet, wise solemn face, deep red and gold robes. The face is perfectly centered horizontally and vertically, looking at the viewer or slightly to the side, and the head fills about half of the image height. Simple, softly blurred background in muted tones with no busy details. Nothing important near the edges or corners (the image will be cropped into a hexagon). Ink and watercolor illustration on warm parchment, in the spirit of classic Middle-earth book illustration, soft painted edges, muted earthy palette with touches of gold. Stylized character design, not a photo and not a portrait of any real actor. No text, no lettering, no logo, no watermark, no border.
+```
+
+### Faramir — `faramir.webp`
+```
+Square 1:1 image. Head-and-shoulders portrait of Faramir of Gondor, a lean man with light brown hair, gentle serious eyes, a dark green ranger's hood and cloak. The face is perfectly centered horizontally and vertically, looking at the viewer or slightly to the side, and the head fills about half of the image height. Simple, softly blurred background in muted tones with no busy details. Nothing important near the edges or corners (the image will be cropped into a hexagon). Ink and watercolor illustration on warm parchment, in the spirit of classic Middle-earth book illustration, soft painted edges, muted earthy palette with touches of gold. Stylized character design, not a photo and not a portrait of any real actor. No text, no lettering, no logo, no watermark, no border.
 ```
 
 ### Frodo Baggins — `frodo-baggins.webp`
