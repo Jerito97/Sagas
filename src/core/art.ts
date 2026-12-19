@@ -16,3 +16,13 @@ for (const [path, url] of Object.entries(files)) {
 export function artFor(sagaId: string, folder: ArtFolder, id: string, spoilers = false): string | undefined {
   return (spoilers && index.get(`${sagaId}/${folder}/${id}--spoiler`)) || index.get(`${sagaId}/${folder}/${id}`);
 }
+
+/**
+ * Imagen entera para la ficha (`<id>--full.*`), sin el recorte de la miniatura.
+ * Con spoilers activados y una variante `--spoiler`, solo vale `<id>--spoiler--full`.
+ */
+export function fullArtFor(sagaId: string, folder: ArtFolder, id: string, spoilers = false): string | undefined {
+  const key = `${sagaId}/${folder}/${id}`;
+  if (spoilers && index.has(`${key}--spoiler`)) return index.get(`${key}--spoiler--full`);
+  return index.get(`${key}--full`);
+}

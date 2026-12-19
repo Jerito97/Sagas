@@ -2,6 +2,8 @@ import { Link } from 'wouter-preact';
 import { useSaga } from '../app/saga-context';
 import { Badge, Header, Panel } from '../components/ui';
 import { Avatar } from '../components/Avatar';
+import { FullArt } from '../components/FullArt';
+import { fullArtFor } from '../core/art';
 import { Icon } from '../components/Icon';
 import { SpoilerToggle } from '../components/SpoilerToggle';
 import { EventCard } from '../components/EventCard';
@@ -56,11 +58,14 @@ export function CharacterDetail({ id }: { id: string }) {
   const family = [kin.parents, kin.partners, kin.children].some((l) => l.length) || kin.siblings.length > 0;
   const training = kin.masters.length + kin.apprentices.length > 0;
 
+  const full = fullArtFor(saga.id, 'characters', c.id, spoilers);
+
   return (
     <main class="page detail">
       <Header title={c.name} back={`${base}/characters`} />
-      <div class="detail-hero">
-        <Avatar character={c} size={112} />
+      {full && <FullArt src={full} alt={c.name} />}
+      <div class={full ? 'detail-hero no-thumb' : 'detail-hero'}>
+        {!full && <Avatar character={c} size={112} />}
         <div class="detail-head">
           <h2 class="detail-title">{c.name}</h2>
           {c.role && <p class="detail-meta">{c.role}</p>}

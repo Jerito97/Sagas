@@ -4,6 +4,8 @@ import { useSaga } from '../app/saga-context';
 import { Badge, Header, Panel } from '../components/ui';
 import { Icon } from '../components/Icon';
 import { EntryGlyph } from '../components/EntryGlyph';
+import { FullArt } from '../components/FullArt';
+import { fullArtFor } from '../core/art';
 import { SpoilerToggle } from '../components/SpoilerToggle';
 import { backlinks, resolveRef, shown, type EncyclopediaKind } from '../core/entities';
 import { compareInUniverse } from '../core/orders';
@@ -81,11 +83,14 @@ export function EntryDetail({ kind, id }: { kind: EncyclopediaKind; id: string }
   const relatedIds = new Set([...(e.related ?? []), ...leaders, ...owners]);
   const mentioned = backlinks(data, e.id).filter((b) => shown(b.entry, spoilers) && !relatedIds.has(b.entry.id));
 
+  const full = fullArtFor(data.saga.id, kind, e.id, spoilers);
+
   return (
     <main class="page detail">
       <Header title={e.name} back={back} />
-      <div class="detail-hero">
-        <EntryGlyph kind={kind} id={e.id} terrain={'terrain' in e ? e.terrain : undefined} size={104} />
+      {full && <FullArt src={full} alt={e.name} />}
+      <div class={full ? 'detail-hero no-thumb' : 'detail-hero'}>
+        {!full && <EntryGlyph kind={kind} id={e.id} terrain={'terrain' in e ? e.terrain : undefined} size={104} />}
         <div class="detail-head">
           <p class="detail-kicker mono">{enc.singular[kind]}</p>
           <h2 class="detail-title">{e.name}</h2>

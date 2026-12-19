@@ -295,7 +295,7 @@ Si dejás un archivo en `data/<saga>/art/<carpeta>/<id>.svg` (también sirve `.w
 | `planets/`, `ships/`, `factions/`, `glossary/` | ícono en listas y fichas de la enciclopedia |
 | `works/` | póster cuadrado de la obra |
 
-Ej: `data/star-wars/art/characters/yoda.svg`. Una versión `<id>--spoiler.*` solo se muestra con "Spoilers on" (ej: `anakin-skywalker--spoiler.webp` con la imagen de Vader). Usá formato cuadrado (viewBox `0 0 96 96`) y arte propio: nada de fotos, pósters ni logos oficiales.
+Ej: `data/star-wars/art/characters/yoda.svg`. Una versión `<id>--spoiler.*` solo se muestra con "Spoilers on" (ej: `anakin-skywalker--spoiler.webp` con la imagen de Vader). Si además existe `<id>--full.*` (o `<id>--spoiler--full.*`), la ficha muestra esa imagen entera arriba; la de `<id>.*` queda como miniatura recortada en las listas. Usá formato cuadrado (viewBox `0 0 96 96`) y arte propio: nada de fotos, pósters ni logos oficiales.
 
 Los prompts para generarlas están en `docs/prompts-imagenes.md` (Star Wars) y `docs/prompts-imagenes-lotr.md`. `npm run prompts:faltantes` escribe `docs/prompts-faltantes-<saga>.md` con solo los que todavía no tienen imagen.
 
