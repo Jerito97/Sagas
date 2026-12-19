@@ -8,6 +8,7 @@
     "build": "npm run validate && tsc --noEmit && vite build",
     "preview": "vite preview",
     "validate": "tsx scripts/validate.ts",
+    "prompts:faltantes": "tsx scripts/missing-prompts.ts",
     "test": "vitest run"
   },
   "dependencies": {

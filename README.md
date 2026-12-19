@@ -297,6 +297,8 @@ Si dejás un archivo en `data/<saga>/art/<carpeta>/<id>.svg` (también sirve `.w
 
 Ej: `data/star-wars/art/characters/yoda.svg`. Una versión `<id>--spoiler.*` solo se muestra con "Spoilers on" (ej: `anakin-skywalker--spoiler.webp` con la imagen de Vader). Usá formato cuadrado (viewBox `0 0 96 96`) y arte propio: nada de fotos, pósters ni logos oficiales.
 
+Los prompts para generarlas están en `docs/prompts-imagenes.md` (Star Wars) y `docs/prompts-imagenes-lotr.md`. `npm run prompts:faltantes` escribe `docs/prompts-faltantes-<saga>.md` con solo los que todavía no tienen imagen.
+
 ## Buscador
 
 No necesita datos propios: indexa obras, personajes, sucesos, eras, árboles, planetas, facciones, naves y glosario. Tolera errores de tipeo y acentos. Sin spoilers no indexa `spoilerAliases`, `spoilerSummary` ni sucesos o entradas con `spoiler: true`.
