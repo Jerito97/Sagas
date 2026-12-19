@@ -6,6 +6,7 @@ export const t = {
   appTagline: 'My favorite sagas, in order',
   soon: 'Coming soon',
   back: 'Back',
+  allSagas: 'All sagas',
   tabs: { home: 'Home', works: 'Works', characters: 'Characters', timeline: 'Timeline', trees: 'Trees', search: 'Search', quiz: 'Quiz', start: 'Start', progress: 'Progress' },
   labels: { type: 'Type', continuity: 'Continuity', era: 'Era', creators: 'Created by', sections: 'Sections' },
   home: {

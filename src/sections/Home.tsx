@@ -20,6 +20,10 @@ export function Home() {
 
   return (
     <main class="page home">
+      <Link href="/" class="saga-switch">
+        <Icon name="sagas" size={16} />
+        {t.allSagas}
+      </Link>
       {Hero ? <Hero name={saga.name} tagline={saga.tagline} /> : <h1>{saga.name}</h1>}
 
       <Panel class="start-panel">

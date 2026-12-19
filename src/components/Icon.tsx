@@ -5,6 +5,7 @@ const paths: Record<string, string> = {
   start: 'M5 19 19 5M9 5h10v10M5 12v7h7',
   progress: 'M12 3a9 9 0 1 0 9 9M12 3v9l6.5-6.2',
   back: 'M15 5l-7 7 7 7',
+  sagas: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z',
   chevron: 'M9 5l7 7-7 7',
   check: 'M5 12.5l4.5 4.5L19 7.5',
   calendar: 'M4 6h16v14H4zM4 10h16M8 3v5M16 3v5M8 14h2M12 14h2M16 14h0M8 17h2M12 17h2',
