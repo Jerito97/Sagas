@@ -4,7 +4,7 @@ import { useSaga } from '../app/saga-context';
 import { Header, Panel } from '../components/ui';
 import { SpoilerToggle } from '../components/SpoilerToggle';
 import { Icon } from '../components/Icon';
-import { hiddenCount, visible } from '../core/relations';
+import { hiddenCount, visible, visibleMembers } from '../core/relations';
 import { layoutTree, NODE_H, NODE_W } from '../core/tree-layout';
 import { t } from '../i18n/en';
 import { vocab } from '../i18n/vocab';
@@ -36,7 +36,7 @@ export function TreeView({ id, focus }: { id: string; focus?: string }) {
   const spoilers = !!progress.spoilers;
   const tree = trees.find((x) => x.id === id);
 
-  const layout = useMemo(() => (tree ? layoutTree(tree, visible(relations, spoilers)) : null), [tree, relations, spoilers]);
+  const layout = useMemo(() => (tree ? layoutTree({ ...tree, members: visibleMembers(tree, relations, spoilers, focus) }, visible(relations, spoilers)) : null), [tree, relations, spoilers, focus]);
 
   // Centrar el personaje pedido (o el árbol) al abrir.
   useEffect(() => {

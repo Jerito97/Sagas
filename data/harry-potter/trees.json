@@ -1,0 +1,90 @@
+[
+  {
+    "id": "potter-weasley-tree",
+    "name": "Potter & Weasley",
+    "kind": "family",
+    "description": "Harry's parents, the Dursleys who raised him, and the family that adopted him in every way but on paper.",
+    "members": [
+      "james-potter",
+      "lily-potter",
+      "petunia-dursley",
+      "vernon-dursley",
+      "dudley-dursley",
+      "harry-potter",
+      "arthur-weasley",
+      "molly-weasley",
+      "bill-weasley",
+      "charlie-weasley",
+      "percy-weasley",
+      "fred-weasley",
+      "george-weasley",
+      "ron-weasley",
+      "ginny-weasley",
+      "hermione-granger",
+      "fleur-delacour",
+      "albus-severus-potter"
+    ]
+  },
+  {
+    "id": "house-of-black-tree",
+    "name": "Black & Malfoy",
+    "kind": "family",
+    "description": "The ancient House of Black, whose tapestry has more burn marks than names.",
+    "members": [
+      "walburga-black",
+      "sirius-black",
+      "regulus-black",
+      "cygnus-black",
+      "bellatrix-lestrange",
+      "narcissa-malfoy",
+      "andromeda-tonks",
+      "lucius-malfoy",
+      "draco-malfoy",
+      "nymphadora-tonks",
+      "remus-lupin",
+      "scorpius-malfoy"
+    ]
+  },
+  {
+    "id": "dumbledore-tree",
+    "name": "Dumbledore",
+    "kind": "family",
+    "description": "The headmaster's family and the secrets it kept.",
+    "members": [
+      "kendra-dumbledore",
+      "albus-dumbledore",
+      "aberforth-dumbledore",
+      "ariana-dumbledore",
+      "gellert-grindelwald",
+      "credence-barebone"
+    ]
+  },
+  {
+    "id": "teachers-and-students",
+    "name": "Teachers and students",
+    "kind": "lineage",
+    "description": "Who taught whom, for better and for worse.",
+    "members": [
+      "albus-dumbledore",
+      "horace-slughorn",
+      "newt-scamander",
+      "leta-lestrange",
+      "rubeus-hagrid",
+      "minerva-mcgonagall",
+      "lily-potter",
+      "severus-snape",
+      "lord-voldemort",
+      "bellatrix-lestrange",
+      "remus-lupin",
+      "alastor-moody",
+      "nymphadora-tonks",
+      "harry-potter",
+      "draco-malfoy",
+      "hermione-granger",
+      "pomona-sprout",
+      "neville-longbottom",
+      "luna-lovegood",
+      "ginny-weasley"
+    ]
+  }
+]

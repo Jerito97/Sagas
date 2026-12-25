@@ -1,0 +1,546 @@
+[
+  {
+    "id": "hogwarts-castle",
+    "name": "Hogwarts Castle",
+    "continuity": "canon",
+    "region": "Hogwarts & grounds",
+    "terrain": "Castle in the Scottish Highlands",
+    "summary": "The school of witchcraft and wizardry: a hundred and forty-two staircases that move when they please, talking portraits and at least as many secrets.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series",
+      "cursed-child",
+      "hogwarts-legacy",
+      "hogwarts-mystery",
+      "crimes-of-grindelwald",
+      "secrets-of-dumbledore"
+    ],
+    "related": [
+      "the-great-hall",
+      "the-forbidden-forest"
+    ],
+    "spoilerSummary": "It is the stage of the final battle of the war, on May 2, 1998."
+  },
+  {
+    "id": "the-great-hall",
+    "name": "The Great Hall",
+    "continuity": "canon",
+    "region": "Hogwarts & grounds",
+    "terrain": "Hall with an enchanted ceiling",
+    "summary": "Four long tables, thousands of floating candles and a ceiling that shows the sky outside.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series"
+    ],
+    "related": [
+      "the-sorting-hat"
+    ]
+  },
+  {
+    "id": "the-forbidden-forest",
+    "name": "The Forbidden Forest",
+    "continuity": "canon",
+    "region": "Hogwarts & grounds",
+    "terrain": "Ancient dark forest",
+    "summary": "The woods at the edge of the grounds, home to unicorns, centaurs and things with too many legs. Forbidden for good reasons.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "related": [
+      "centaur",
+      "acromantula"
+    ]
+  },
+  {
+    "id": "hagrids-hut",
+    "name": "Hagrid's Hut",
+    "continuity": "canon",
+    "region": "Hogwarts & grounds",
+    "terrain": "Wooden cabin by the forest",
+    "summary": "A one-room cabin with a huge bed, a huge dog and rock cakes that are best not bitten.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series"
+    ]
+  },
+  {
+    "id": "the-chamber",
+    "name": "The Chamber of Secrets",
+    "continuity": "canon",
+    "region": "Hogwarts & grounds",
+    "terrain": "Hidden chamber under the castle",
+    "summary": "According to legend, a room built by Salazar Slytherin that only his heir can open, with a monster inside.",
+    "appearsIn": [
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "deathly-hallows-book",
+      "deathly-hallows-part-2"
+    ],
+    "related": [
+      "parseltongue"
+    ],
+    "spoilerSummary": "The entrance is in Moaning Myrtle's bathroom and the monster is a basilisk."
+  },
+  {
+    "id": "the-room-of-requirement",
+    "name": "The Room of Requirement",
+    "continuity": "canon",
+    "region": "Hogwarts & grounds",
+    "terrain": "A room that comes and goes",
+    "summary": "It appears only to those who really need it, furnished with exactly what they are looking for.",
+    "appearsIn": [
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "goblet-of-fire-book"
+    ],
+    "related": [
+      "dumbledores-army"
+    ]
+  },
+  {
+    "id": "the-black-lake",
+    "name": "The Black Lake",
+    "continuity": "canon",
+    "region": "Hogwarts & grounds",
+    "terrain": "Deep loch",
+    "summary": "The lake below the castle, crossed in boats by first-years and inhabited by merpeople, grindylows and a giant squid.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix-book",
+      "half-blood-prince-book",
+      "deathly-hallows-book"
+    ],
+    "related": [
+      "merpeople"
+    ]
+  },
+  {
+    "id": "hogsmeade",
+    "name": "Hogsmeade",
+    "continuity": "canon",
+    "region": "Rest of Britain",
+    "terrain": "Village of witches and wizards",
+    "summary": "The only all-magical village in Britain, with a sweet shop, a joke shop and very good butterbeer.",
+    "appearsIn": [
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "related": [
+      "the-shrieking-shack",
+      "butterbeer"
+    ]
+  },
+  {
+    "id": "the-shrieking-shack",
+    "name": "The Shrieking Shack",
+    "continuity": "canon",
+    "region": "Rest of Britain",
+    "terrain": "Boarded-up house",
+    "summary": "Said to be the most haunted building in Britain, on a hill outside Hogsmeade.",
+    "appearsIn": [
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "spoilerSummary": "There were never any ghosts: it was built for Lupin to transform in safety. Snape dies there."
+  },
+  {
+    "id": "the-burrow",
+    "name": "The Burrow",
+    "continuity": "canon",
+    "region": "Rest of Britain",
+    "terrain": "Crooked country house",
+    "summary": "The Weasley home, which looks as if it is held up by magic, and is. Noisy, crowded and Harry's favourite place in the world.",
+    "appearsIn": [
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix-book",
+      "half-blood-prince-book",
+      "deathly-hallows-book",
+      "half-blood-prince",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2"
+    ]
+  },
+  {
+    "id": "privet-drive",
+    "name": "4 Privet Drive",
+    "continuity": "canon",
+    "region": "Rest of Britain",
+    "terrain": "Suburban street",
+    "summary": "The perfectly normal home of the Dursleys in Little Whinging, Surrey. The cupboard under the stairs belongs to Harry.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "goblet-of-fire-book",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-book",
+      "harry-potter-series"
+    ]
+  },
+  {
+    "id": "godrics-hollow",
+    "name": "Godric's Hollow",
+    "continuity": "canon",
+    "region": "Rest of Britain",
+    "terrain": "West Country village",
+    "summary": "The village where the Potters were hiding on the night of October 31, 1981, and where many old magical families have lived.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "spoilerSummary": "The Dumbledores also lived there, and it is where Albus met Grindelwald."
+  },
+  {
+    "id": "malfoy-manor",
+    "name": "Malfoy Manor",
+    "continuity": "canon",
+    "region": "Rest of Britain",
+    "terrain": "Mansion in Wiltshire",
+    "summary": "The grand, chilly ancestral home of the Malfoys, with albino peacocks on the lawn.",
+    "appearsIn": [
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "half-blood-prince-book"
+    ],
+    "spoilerSummary": "Voldemort turns it into his headquarters. Dobby rescues the prisoners from its cellar."
+  },
+  {
+    "id": "spinners-end",
+    "name": "Spinner's End",
+    "continuity": "canon",
+    "region": "Rest of Britain",
+    "terrain": "Mill town street",
+    "summary": "A run-down street near a dirty river, where Snape grew up.",
+    "appearsIn": [
+      "half-blood-prince",
+      "half-blood-prince-book"
+    ]
+  },
+  {
+    "id": "little-hangleton",
+    "name": "Little Hangleton",
+    "continuity": "canon",
+    "region": "Rest of Britain",
+    "terrain": "Village with a manor and a graveyard",
+    "summary": "A village overlooked by the abandoned Riddle House, where a rich family died in one night without a scratch on them.",
+    "appearsIn": [
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "half-blood-prince-book"
+    ],
+    "spoilerSummary": "Its graveyard is where Voldemort regains his body."
+  },
+  {
+    "id": "shell-cottage",
+    "name": "Shell Cottage",
+    "continuity": "canon",
+    "region": "Rest of Britain",
+    "terrain": "House on the cliffs",
+    "summary": "Bill's white cottage by the sea, with walls covered in shells.",
+    "appearsIn": [
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ]
+  },
+  {
+    "id": "azkaban",
+    "name": "Azkaban",
+    "continuity": "canon",
+    "region": "Rest of Britain",
+    "terrain": "Fortress on a North Sea island",
+    "summary": "The wizard prison, in the middle of the sea. Its guards do not need walls.",
+    "appearsIn": [
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "chamber-of-secrets-book",
+      "goblet-of-fire-book",
+      "half-blood-prince-book",
+      "deathly-hallows-book"
+    ],
+    "related": [
+      "dementor"
+    ]
+  },
+  {
+    "id": "diagon-alley",
+    "name": "Diagon Alley",
+    "continuity": "canon",
+    "region": "London",
+    "terrain": "Hidden shopping street",
+    "summary": "Wands, robes, owls, cauldrons and ice cream: the wizarding high street, behind a brick wall in a London pub.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series"
+    ],
+    "related": [
+      "gringotts",
+      "the-leaky-cauldron"
+    ]
+  },
+  {
+    "id": "gringotts",
+    "name": "Gringotts",
+    "continuity": "canon",
+    "region": "London",
+    "terrain": "Bank with endless vaults",
+    "summary": "The wizarding bank, run by goblins, with vaults hundreds of miles deep and rumours of dragons.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets-book",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series"
+    ],
+    "related": [
+      "goblin",
+      "diagon-alley"
+    ],
+    "spoilerSummary": "The trio break in to steal Hufflepuff's cup and escape on the back of a dragon."
+  },
+  {
+    "id": "knockturn-alley",
+    "name": "Knockturn Alley",
+    "continuity": "canon",
+    "region": "London",
+    "terrain": "Shady side street",
+    "summary": "The street next to Diagon Alley that sells what Diagon Alley would not.",
+    "appearsIn": [
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "half-blood-prince",
+      "half-blood-prince-book"
+    ],
+    "related": [
+      "diagon-alley"
+    ]
+  },
+  {
+    "id": "the-leaky-cauldron",
+    "name": "The Leaky Cauldron",
+    "continuity": "canon",
+    "region": "London",
+    "terrain": "Pub",
+    "summary": "A dark little pub that Muggles do not notice, with the entrance to Diagon Alley in its back yard.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book"
+    ],
+    "related": [
+      "diagon-alley"
+    ]
+  },
+  {
+    "id": "platform-nine-and-three-quarters",
+    "name": "Platform Nine and Three-Quarters",
+    "continuity": "canon",
+    "region": "London",
+    "terrain": "Hidden railway platform",
+    "summary": "To catch the train, walk straight at the barrier between platforms nine and ten at King's Cross. Best done at a run.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix-book",
+      "half-blood-prince-book",
+      "order-of-the-phoenix",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series",
+      "cursed-child"
+    ],
+    "related": [
+      "hogwarts-express"
+    ]
+  },
+  {
+    "id": "grimmauld-place",
+    "name": "12 Grimmauld Place",
+    "continuity": "canon",
+    "region": "London",
+    "terrain": "Hidden town house",
+    "summary": "The gloomy ancestral home of the Black family, invisible between numbers 11 and 13.",
+    "appearsIn": [
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-book",
+      "half-blood-prince-book"
+    ],
+    "related": [
+      "the-order"
+    ],
+    "spoilerSummary": "It serves as headquarters of the Order, and Harry inherits it from Sirius."
+  },
+  {
+    "id": "ministry-headquarters",
+    "name": "Ministry of Magic headquarters",
+    "continuity": "canon",
+    "region": "London",
+    "terrain": "Underground offices",
+    "summary": "Ten levels under London, with a golden fountain, lifts that announce the floors and a department nobody talks about.",
+    "appearsIn": [
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-book",
+      "goblet-of-fire-book"
+    ],
+    "related": [
+      "ministry-of-magic"
+    ]
+  },
+  {
+    "id": "st-mungos",
+    "name": "St Mungo's Hospital",
+    "continuity": "canon",
+    "region": "London",
+    "terrain": "Magical hospital",
+    "summary": "The hospital for magical maladies and injuries, disguised as a closed department store.",
+    "appearsIn": [
+      "order-of-the-phoenix-book",
+      "half-blood-prince-book",
+      "deathly-hallows-book"
+    ]
+  },
+  {
+    "id": "nurmengard",
+    "name": "Nurmengard",
+    "continuity": "canon",
+    "region": "Abroad",
+    "terrain": "Mountain fortress",
+    "summary": "The fortress Grindelwald built to hold his enemies, somewhere in the Alps.",
+    "appearsIn": [
+      "crimes-of-grindelwald",
+      "secrets-of-dumbledore",
+      "deathly-hallows-book"
+    ],
+    "spoilerSummary": "It ended up as his own prison, and Voldemort kills him there."
+  },
+  {
+    "id": "ilvermorny",
+    "name": "Ilvermorny",
+    "continuity": "canon",
+    "region": "Abroad",
+    "terrain": "School on Mount Greylock",
+    "summary": "The North American school of magic, in Massachusetts, with houses named after magical creatures.",
+    "related": [
+      "macusa"
+    ]
+  },
+  {
+    "id": "paris",
+    "name": "Magical Paris",
+    "continuity": "canon",
+    "region": "Abroad",
+    "terrain": "City",
+    "summary": "The French wizarding quarter, hidden behind a statue, with its own Ministry under the Place de Furstemberg.",
+    "appearsIn": [
+      "crimes-of-grindelwald"
+    ]
+  }
+]

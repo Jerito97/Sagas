@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import relations from '../data/star-wars/relations.json';
 import trees from '../data/star-wars/trees.json';
-import { kinOf, visible, hiddenCount } from '../src/core/relations';
+import { kinOf, visible, hiddenCount, visibleMembers } from '../src/core/relations';
 import { layoutTree, NODE_W } from '../src/core/tree-layout';
 import type { Relation, Tree } from '../src/core/schema';
 
@@ -55,5 +55,15 @@ describe('línea de tiempo y spoilers', () => {
       if (ev.spoiler || !ev.characters?.includes('anakin-skywalker')) continue;
       expect(ev.works?.some((w) => vaderWorks.includes(w)) ?? false, ev.id).toBe(false);
     }
+  });
+});
+
+describe('integrantes que delatan un spoiler', () => {
+  const tree = { kind: 'family' as const, members: ['a', 'b', 'c'] };
+  const rels = [{ from: 'a', to: 'b', type: 'parent' as const }, { from: 'a', to: 'c', type: 'parent' as const, spoiler: true }];
+  it('se ocultan con spoilers apagados, salvo el personaje desde el que se entró', () => {
+    expect(visibleMembers(tree, rels, false)).toEqual(['a', 'b']);
+    expect(visibleMembers(tree, rels, false, 'c')).toEqual(['a', 'b', 'c']);
+    expect(visibleMembers(tree, rels, true)).toEqual(['a', 'b', 'c']);
   });
 });

@@ -1,0 +1,1094 @@
+[
+  {
+    "id": "patronus",
+    "name": "Patronus Charm",
+    "continuity": "canon",
+    "category": "force",
+    "summary": "A silver guardian made of happiness, the only defence against Dementors. Each person's takes the shape of a different animal.",
+    "appearsIn": [
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "related": [
+      "dementor"
+    ]
+  },
+  {
+    "id": "unforgivable-curses",
+    "name": "Unforgivable Curses",
+    "continuity": "canon",
+    "category": "force",
+    "summary": "The Cruciatus, Imperius and Killing Curses: pain, control and death. Using any of them on a person means life in Azkaban.",
+    "appearsIn": [
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "related": [
+      "azkaban"
+    ]
+  },
+  {
+    "id": "horcrux",
+    "name": "Horcrux",
+    "continuity": "canon",
+    "category": "force",
+    "summary": "An object in which a wizard hides a piece of their soul to avoid death. Making one requires murder.",
+    "appearsIn": [
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "spoiler": true,
+    "related": [
+      "lord-voldemort"
+    ]
+  },
+  {
+    "id": "animagus",
+    "name": "Animagus",
+    "continuity": "canon",
+    "category": "force",
+    "summary": "A witch or wizard who can turn into one particular animal at will. It takes years to learn, and registration is compulsory, in theory.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "related": [
+      "minerva-mcgonagall"
+    ]
+  },
+  {
+    "id": "metamorphmagus",
+    "name": "Metamorphmagus",
+    "continuity": "canon",
+    "category": "force",
+    "summary": "Someone born with the ability to change their appearance at will, without wand or potion.",
+    "appearsIn": [
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "related": [
+      "nymphadora-tonks"
+    ]
+  },
+  {
+    "id": "parseltongue",
+    "name": "Parseltongue",
+    "continuity": "canon",
+    "category": "force",
+    "summary": "The language of snakes. The few who speak it are looked at with suspicion.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ]
+  },
+  {
+    "id": "legilimency",
+    "name": "Legilimency & Occlumency",
+    "continuity": "canon",
+    "category": "force",
+    "summary": "The magic of entering another mind, and the art of keeping yours closed.",
+    "appearsIn": [
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "fantastic-beasts",
+      "crimes-of-grindelwald",
+      "secrets-of-dumbledore"
+    ],
+    "related": [
+      "severus-snape",
+      "queenie-goldstein"
+    ]
+  },
+  {
+    "id": "polyjuice-potion",
+    "name": "Polyjuice Potion",
+    "continuity": "canon",
+    "category": "force",
+    "summary": "A month of brewing for one hour in someone else's body. Never add cat hair.",
+    "appearsIn": [
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ]
+  },
+  {
+    "id": "felix-felicis",
+    "name": "Felix Felicis",
+    "continuity": "canon",
+    "category": "force",
+    "summary": "Liquid luck: a golden potion that makes everything you try go well for a few hours.",
+    "appearsIn": [
+      "half-blood-prince",
+      "half-blood-prince-book"
+    ],
+    "related": [
+      "horace-slughorn"
+    ]
+  },
+  {
+    "id": "the-prophecy",
+    "name": "The Prophecy",
+    "continuity": "canon",
+    "category": "force",
+    "summary": "The prediction that linked Harry and Voldemort before Harry was born.",
+    "appearsIn": [
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book"
+    ],
+    "spoiler": true,
+    "related": [
+      "sybill-trelawney",
+      "harry-potter",
+      "lord-voldemort"
+    ]
+  },
+  {
+    "id": "apparition",
+    "name": "Apparition",
+    "continuity": "canon",
+    "category": "force",
+    "summary": "Disappearing from one place and appearing in another. You need a licence, and it is best not to leave any part of you behind.",
+    "appearsIn": [
+      "goblet-of-fire-book",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ]
+  },
+  {
+    "id": "wand",
+    "name": "Wand",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "Wood, a magical core and a will of its own. The wand chooses the wizard.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series"
+    ],
+    "related": [
+      "garrick-ollivander"
+    ]
+  },
+  {
+    "id": "the-stone",
+    "name": "The Philosopher's Stone",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "A legendary substance that turns metal into gold and produces the Elixir of Life.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "harry-potter-series"
+    ],
+    "related": [
+      "nicolas-flamel"
+    ]
+  },
+  {
+    "id": "the-hallows",
+    "name": "The Deathly Hallows",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "Three objects from an old children's tale: a wand, a stone and a cloak. Whoever unites them would be master of Death.",
+    "appearsIn": [
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "tales-of-beedle-the-bard"
+    ],
+    "related": [
+      "the-elder-wand",
+      "the-invisibility-cloak"
+    ],
+    "spoilerSummary": "They are real. The cloak was Harry's all along, the stone was hidden in the Snitch and the wand belonged to Dumbledore."
+  },
+  {
+    "id": "the-elder-wand",
+    "name": "The Elder Wand",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "The most powerful wand ever made, according to legend, with a bloody history: it passes to whoever defeats its owner.",
+    "appearsIn": [
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "tales-of-beedle-the-bard",
+      "crimes-of-grindelwald",
+      "secrets-of-dumbledore"
+    ],
+    "related": [
+      "the-hallows"
+    ],
+    "spoilerSummary": "Dumbledore won it from Grindelwald. Its last master is Harry."
+  },
+  {
+    "id": "the-invisibility-cloak",
+    "name": "The Invisibility Cloak",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "A silvery, water-light cloak that hides whoever wears it. Harry inherited it from his father.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series"
+    ]
+  },
+  {
+    "id": "the-marauders-map",
+    "name": "The Marauder's Map",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "A map of Hogwarts that shows every secret passage and where everyone is at each moment. You must solemnly swear that you are up to no good.",
+    "appearsIn": [
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "related": [
+      "marauders"
+    ]
+  },
+  {
+    "id": "the-sorting-hat",
+    "name": "The Sorting Hat",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "The patched old hat that sings, reads minds and decides the house of every new student.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix-book",
+      "deathly-hallows-book",
+      "deathly-hallows-part-2",
+      "harry-potter-series",
+      "cursed-child"
+    ],
+    "related": [
+      "hogwarts-founders"
+    ]
+  },
+  {
+    "id": "the-sword-of-gryffindor",
+    "name": "The Sword of Gryffindor",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "A goblin-made silver sword with rubies that appears to a true Gryffindor in need.",
+    "appearsIn": [
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "related": [
+      "gryffindor",
+      "goblin"
+    ]
+  },
+  {
+    "id": "the-mirror-of-erised",
+    "name": "The Mirror of Erised",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "It shows not your face but the deepest desire of your heart. People have wasted away in front of it.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "harry-potter-series",
+      "crimes-of-grindelwald"
+    ]
+  },
+  {
+    "id": "pensieve",
+    "name": "Pensieve",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "A stone basin to store memories and step back into them.",
+    "appearsIn": [
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ]
+  },
+  {
+    "id": "time-turner",
+    "name": "Time-Turner",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "A small hourglass on a chain that lets its user go back a few hours. Terrible things happen to wizards who meddle with time.",
+    "appearsIn": [
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "order-of-the-phoenix-book",
+      "cursed-child"
+    ]
+  },
+  {
+    "id": "the-goblet",
+    "name": "The Goblet of Fire",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "The wooden cup full of blue flames that chooses the champions of the Triwizard Tournament. Its choice is a binding contract.",
+    "appearsIn": [
+      "goblet-of-fire",
+      "goblet-of-fire-book"
+    ],
+    "related": [
+      "triwizard-tournament"
+    ]
+  },
+  {
+    "id": "portkey",
+    "name": "Portkey",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "An ordinary-looking object, such as an old boot, that transports whoever touches it at a set time.",
+    "appearsIn": [
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ]
+  },
+  {
+    "id": "floo-network",
+    "name": "Floo Network",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "Travel by fireplace: throw in the powder, step into the green flames and speak very clearly.",
+    "appearsIn": [
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ]
+  },
+  {
+    "id": "howler",
+    "name": "Howler",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "A red letter that shouts its message at full volume, in public, and then burns.",
+    "appearsIn": [
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix-book"
+    ],
+    "related": [
+      "molly-weasley"
+    ]
+  },
+  {
+    "id": "the-dark-mark",
+    "name": "The Dark Mark",
+    "continuity": "canon",
+    "category": "technology",
+    "summary": "A skull with a serpent for a tongue. In the sky it announces a death; on the arm, a loyalty.",
+    "appearsIn": [
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "related": [
+      "death-eaters"
+    ]
+  },
+  {
+    "id": "quidditch",
+    "name": "Quidditch",
+    "continuity": "canon",
+    "category": "culture",
+    "summary": "The great wizarding sport: seven players a side, four balls, flying brooms and frequent visits to the hospital wing.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "quidditch-through-the-ages",
+      "quidditch-champions"
+    ],
+    "related": [
+      "golden-snitch"
+    ]
+  },
+  {
+    "id": "golden-snitch",
+    "name": "Golden Snitch",
+    "continuity": "canon",
+    "category": "culture",
+    "summary": "The tiny winged ball worth 150 points. Catching it ends the match.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "quidditch-through-the-ages",
+      "quidditch-champions"
+    ],
+    "related": [
+      "quidditch"
+    ]
+  },
+  {
+    "id": "triwizard-tournament",
+    "name": "Triwizard Tournament",
+    "continuity": "canon",
+    "category": "culture",
+    "summary": "A contest between Hogwarts, Beauxbatons and Durmstrang, suspended for centuries because too many champions died.",
+    "appearsIn": [
+      "goblet-of-fire",
+      "goblet-of-fire-book"
+    ],
+    "related": [
+      "the-goblet"
+    ]
+  },
+  {
+    "id": "sorting-ceremony",
+    "name": "The Sorting",
+    "continuity": "canon",
+    "category": "culture",
+    "summary": "The first night at Hogwarts, when every new student puts on an old hat in front of the whole school.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets-book",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix-book",
+      "harry-potter-series"
+    ],
+    "related": [
+      "the-sorting-hat"
+    ]
+  },
+  {
+    "id": "owl-post",
+    "name": "Owl post",
+    "continuity": "canon",
+    "category": "culture",
+    "summary": "The wizarding mail: letters, packages and the occasional broom, delivered by owl at breakfast.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series"
+    ],
+    "related": [
+      "hedwig"
+    ]
+  },
+  {
+    "id": "butterbeer",
+    "name": "Butterbeer",
+    "continuity": "canon",
+    "category": "culture",
+    "summary": "A warm, foamy, buttery drink, best on a cold day in Hogsmeade.",
+    "appearsIn": [
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "related": [
+      "hogsmeade"
+    ]
+  },
+  {
+    "id": "muggle",
+    "name": "Muggle",
+    "continuity": "canon",
+    "category": "culture",
+    "summary": "A person without magic. In the United States, a No-Maj.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series",
+      "fantastic-beasts",
+      "crimes-of-grindelwald",
+      "secrets-of-dumbledore"
+    ]
+  },
+  {
+    "id": "muggle-born",
+    "name": "Muggle-born",
+    "continuity": "canon",
+    "category": "culture",
+    "summary": "A witch or wizard with non-magical parents. Some old families have an ugly word for them.",
+    "appearsIn": [
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "related": [
+      "hermione-granger"
+    ]
+  },
+  {
+    "id": "squib",
+    "name": "Squib",
+    "continuity": "canon",
+    "category": "culture",
+    "summary": "A person without magic born into a magical family.",
+    "appearsIn": [
+      "chamber-of-secrets-book",
+      "order-of-the-phoenix-book",
+      "deathly-hallows-book",
+      "order-of-the-phoenix"
+    ],
+    "related": [
+      "argus-filch"
+    ]
+  },
+  {
+    "id": "pure-blood",
+    "name": "Pure-blood",
+    "continuity": "canon",
+    "category": "culture",
+    "summary": "A family that claims to have only magical ancestors. Almost all of them are bending the truth.",
+    "appearsIn": [
+      "philosophers-stone-book",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix-book",
+      "half-blood-prince-book",
+      "deathly-hallows-book",
+      "chamber-of-secrets",
+      "order-of-the-phoenix",
+      "half-blood-prince",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2"
+    ],
+    "related": [
+      "malfoy-manor"
+    ]
+  },
+  {
+    "id": "owls-and-newts",
+    "name": "O.W.L.s and N.E.W.T.s",
+    "continuity": "canon",
+    "category": "culture",
+    "summary": "The two great exams of a magical education, in the fifth and seventh years.",
+    "appearsIn": [
+      "order-of-the-phoenix-book",
+      "half-blood-prince-book",
+      "deathly-hallows-book",
+      "order-of-the-phoenix"
+    ]
+  },
+  {
+    "id": "the-daily-prophet",
+    "name": "The Daily Prophet",
+    "continuity": "canon",
+    "category": "culture",
+    "summary": "The main wizarding newspaper, with moving photographs and a flexible relationship with the truth.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "related": [
+      "rita-skeeter"
+    ]
+  },
+  {
+    "id": "statute-of-secrecy",
+    "name": "Statute of Secrecy",
+    "continuity": "canon",
+    "category": "politics",
+    "summary": "The international law that hides magic from Muggles, signed in 1689 and in force since 1692.",
+    "appearsIn": [
+      "order-of-the-phoenix-book",
+      "deathly-hallows-book",
+      "fantastic-beasts",
+      "crimes-of-grindelwald",
+      "secrets-of-dumbledore",
+      "hogwarts-legacy"
+    ],
+    "related": [
+      "ministry-of-magic"
+    ]
+  },
+  {
+    "id": "house-elf",
+    "name": "House-elf",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "Small, powerful and bound to serve one family. They are free only if their master gives them clothes.",
+    "appearsIn": [
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix-book",
+      "half-blood-prince-book",
+      "order-of-the-phoenix",
+      "deathly-hallows-part-1",
+      "deathly-hallows-book"
+    ],
+    "related": [
+      "dobby",
+      "kreacher",
+      "spew"
+    ]
+  },
+  {
+    "id": "goblin",
+    "name": "Goblin",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "Brilliant metalworkers and bankers with long fingers and longer memories, who do not agree with wizards about who owns what.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "hogwarts-legacy"
+    ],
+    "related": [
+      "gringotts"
+    ]
+  },
+  {
+    "id": "dementor",
+    "name": "Dementor",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "A hooded creature that feeds on happiness and leaves only the worst memories. Its kiss takes the soul.",
+    "appearsIn": [
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "related": [
+      "azkaban",
+      "patronus"
+    ]
+  },
+  {
+    "id": "centaur",
+    "name": "Centaur",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "Proud, solitary readers of the stars who live in the Forbidden Forest and take orders from no one.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince-book",
+      "deathly-hallows-book"
+    ],
+    "related": [
+      "the-forbidden-forest"
+    ]
+  },
+  {
+    "id": "hippogriff",
+    "name": "Hippogriff",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "Half eagle, half horse and extremely easy to offend.",
+    "appearsIn": [
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book"
+    ],
+    "related": [
+      "buckbeak"
+    ]
+  },
+  {
+    "id": "phoenix",
+    "name": "Phoenix",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "A bird that bursts into flames and is reborn from its ashes. Its tears heal and its song gives courage.",
+    "appearsIn": [
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "goblet-of-fire-book",
+      "half-blood-prince-book",
+      "crimes-of-grindelwald",
+      "secrets-of-dumbledore"
+    ],
+    "related": [
+      "fawkes"
+    ]
+  },
+  {
+    "id": "thestral",
+    "name": "Thestral",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "A skeletal winged horse, visible only to those who have seen death.",
+    "appearsIn": [
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince-book",
+      "deathly-hallows-book"
+    ],
+    "related": [
+      "luna-lovegood"
+    ]
+  },
+  {
+    "id": "basilisk",
+    "name": "Basilisk",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "The king of serpents: huge, venomous and able to kill with a look.",
+    "appearsIn": [
+      "chamber-of-secrets",
+      "chamber-of-secrets-book"
+    ],
+    "spoiler": true,
+    "related": [
+      "the-chamber"
+    ]
+  },
+  {
+    "id": "werewolf",
+    "name": "Werewolf",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "A person who becomes a wolf at every full moon and is feared the rest of the month.",
+    "appearsIn": [
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "order-of-the-phoenix-book",
+      "half-blood-prince-book",
+      "deathly-hallows-book",
+      "half-blood-prince",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2"
+    ]
+  },
+  {
+    "id": "boggart",
+    "name": "Boggart",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "A shape-shifter that becomes whatever you fear most. The cure is laughter: Riddikulus!",
+    "appearsIn": [
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix-book"
+    ],
+    "related": [
+      "remus-lupin"
+    ]
+  },
+  {
+    "id": "dragon",
+    "name": "Dragon",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "Hungarian Horntails, Swedish Short-Snouts, Norwegian Ridgebacks… Illegal to breed, which does not stop Hagrid.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "related": [
+      "charlie-weasley"
+    ]
+  },
+  {
+    "id": "giant",
+    "name": "Giant",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "Twenty feet tall and nearly extinct, driven to the mountains by wizards and by their own quarrels.",
+    "appearsIn": [
+      "order-of-the-phoenix-book",
+      "order-of-the-phoenix",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "related": [
+      "rubeus-hagrid"
+    ]
+  },
+  {
+    "id": "acromantula",
+    "name": "Acromantula",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "A giant spider capable of human speech and very fond of fresh meat.",
+    "appearsIn": [
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "half-blood-prince-book",
+      "deathly-hallows-book"
+    ],
+    "related": [
+      "the-forbidden-forest"
+    ]
+  },
+  {
+    "id": "merpeople",
+    "name": "Merpeople",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "The inhabitants of the lake, whose song is lovely underwater and unbearable above it.",
+    "appearsIn": [
+      "goblet-of-fire",
+      "goblet-of-fire-book"
+    ],
+    "related": [
+      "the-black-lake"
+    ]
+  },
+  {
+    "id": "veela",
+    "name": "Veela",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "Beings of hypnotic beauty who dance, dazzle and turn into something with a beak when angry.",
+    "appearsIn": [
+      "goblet-of-fire-book"
+    ],
+    "related": [
+      "fleur-delacour"
+    ]
+  },
+  {
+    "id": "niffler",
+    "name": "Niffler",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "A small, furry treasure hunter with a bottomless pouch and no respect for jewellery shops.",
+    "appearsIn": [
+      "goblet-of-fire-book",
+      "fantastic-beasts",
+      "crimes-of-grindelwald",
+      "secrets-of-dumbledore"
+    ],
+    "related": [
+      "newt-scamander"
+    ]
+  },
+  {
+    "id": "obscurus",
+    "name": "Obscurus",
+    "continuity": "canon",
+    "category": "species",
+    "summary": "A dark, destructive force born in a child forced to suppress their magic.",
+    "appearsIn": [
+      "fantastic-beasts",
+      "crimes-of-grindelwald",
+      "secrets-of-dumbledore"
+    ]
+  }
+]

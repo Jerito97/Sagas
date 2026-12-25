@@ -5,7 +5,7 @@ import { emblems, lore, planets, ships } from './objects.mjs';
 const { at, box, dark, glow, many, orb } = m;
 const [LS, SS, SE] = [lore['lord-of-the-rings'], lore['star-wars'], emblems['star-wars']];
 
-const cover = (c, motif, trim = '#d9b14a', z = 0.6) =>
+export const cover = (c, motif, trim = '#d9b14a', z = 0.6) =>
   `<rect x="-20" y="-20" width="440" height="440" fill="${c}" filter="url(#wc)"/>` + p('M0 0 H34 V400 H0Z', shade(c, -0.5), 'opacity=".55"') + line('M38 0 V400', 3, shade(c, -0.6), 'opacity=".7"') +
   `<rect x="62" y="28" width="312" height="344" fill="none" stroke="${trim}" stroke-width="6" filter="url(#ink)"/><rect x="74" y="40" width="288" height="320" fill="none" stroke="${trim}" stroke-width="2" filter="url(#ink)"/>` +
   [[74, 40], [362, 40], [74, 360], [362, 360]].map(([x, y]) => m.star(x, y, 17, trim)).join('') + circ(218, 200, 112, '#fff4d0', 'opacity=".3" filter="url(#glow)"') + at(motif, 218, 200, z);

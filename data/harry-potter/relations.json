@@ -1,0 +1,386 @@
+[
+  {
+    "from": "james-potter",
+    "to": "lily-potter",
+    "type": "partner"
+  },
+  {
+    "from": "james-potter",
+    "to": "harry-potter",
+    "type": "parent"
+  },
+  {
+    "from": "lily-potter",
+    "to": "harry-potter",
+    "type": "parent"
+  },
+  {
+    "from": "petunia-dursley",
+    "to": "vernon-dursley",
+    "type": "partner"
+  },
+  {
+    "from": "petunia-dursley",
+    "to": "dudley-dursley",
+    "type": "parent"
+  },
+  {
+    "from": "vernon-dursley",
+    "to": "dudley-dursley",
+    "type": "parent"
+  },
+  {
+    "from": "petunia-dursley",
+    "to": "harry-potter",
+    "type": "parent",
+    "adoptive": true,
+    "note": "aunt and guardian"
+  },
+  {
+    "from": "vernon-dursley",
+    "to": "harry-potter",
+    "type": "parent",
+    "adoptive": true,
+    "note": "uncle and guardian"
+  },
+  {
+    "from": "arthur-weasley",
+    "to": "molly-weasley",
+    "type": "partner"
+  },
+  {
+    "from": "arthur-weasley",
+    "to": "bill-weasley",
+    "type": "parent"
+  },
+  {
+    "from": "molly-weasley",
+    "to": "bill-weasley",
+    "type": "parent"
+  },
+  {
+    "from": "arthur-weasley",
+    "to": "charlie-weasley",
+    "type": "parent"
+  },
+  {
+    "from": "molly-weasley",
+    "to": "charlie-weasley",
+    "type": "parent"
+  },
+  {
+    "from": "arthur-weasley",
+    "to": "percy-weasley",
+    "type": "parent"
+  },
+  {
+    "from": "molly-weasley",
+    "to": "percy-weasley",
+    "type": "parent"
+  },
+  {
+    "from": "arthur-weasley",
+    "to": "fred-weasley",
+    "type": "parent"
+  },
+  {
+    "from": "molly-weasley",
+    "to": "fred-weasley",
+    "type": "parent"
+  },
+  {
+    "from": "arthur-weasley",
+    "to": "george-weasley",
+    "type": "parent"
+  },
+  {
+    "from": "molly-weasley",
+    "to": "george-weasley",
+    "type": "parent"
+  },
+  {
+    "from": "arthur-weasley",
+    "to": "ron-weasley",
+    "type": "parent"
+  },
+  {
+    "from": "molly-weasley",
+    "to": "ron-weasley",
+    "type": "parent"
+  },
+  {
+    "from": "arthur-weasley",
+    "to": "ginny-weasley",
+    "type": "parent"
+  },
+  {
+    "from": "molly-weasley",
+    "to": "ginny-weasley",
+    "type": "parent"
+  },
+  {
+    "from": "harry-potter",
+    "to": "ginny-weasley",
+    "type": "partner",
+    "spoiler": true
+  },
+  {
+    "from": "harry-potter",
+    "to": "albus-severus-potter",
+    "type": "parent",
+    "spoiler": true
+  },
+  {
+    "from": "ginny-weasley",
+    "to": "albus-severus-potter",
+    "type": "parent",
+    "spoiler": true
+  },
+  {
+    "from": "ron-weasley",
+    "to": "hermione-granger",
+    "type": "partner",
+    "spoiler": true
+  },
+  {
+    "from": "bill-weasley",
+    "to": "fleur-delacour",
+    "type": "partner",
+    "spoiler": true
+  },
+  {
+    "from": "lucius-malfoy",
+    "to": "narcissa-malfoy",
+    "type": "partner"
+  },
+  {
+    "from": "lucius-malfoy",
+    "to": "draco-malfoy",
+    "type": "parent"
+  },
+  {
+    "from": "narcissa-malfoy",
+    "to": "draco-malfoy",
+    "type": "parent"
+  },
+  {
+    "from": "draco-malfoy",
+    "to": "scorpius-malfoy",
+    "type": "parent",
+    "spoiler": true
+  },
+  {
+    "from": "cygnus-black",
+    "to": "bellatrix-lestrange",
+    "type": "parent"
+  },
+  {
+    "from": "cygnus-black",
+    "to": "narcissa-malfoy",
+    "type": "parent"
+  },
+  {
+    "from": "cygnus-black",
+    "to": "andromeda-tonks",
+    "type": "parent"
+  },
+  {
+    "from": "walburga-black",
+    "to": "sirius-black",
+    "type": "parent"
+  },
+  {
+    "from": "walburga-black",
+    "to": "regulus-black",
+    "type": "parent"
+  },
+  {
+    "from": "andromeda-tonks",
+    "to": "nymphadora-tonks",
+    "type": "parent"
+  },
+  {
+    "from": "nymphadora-tonks",
+    "to": "remus-lupin",
+    "type": "partner",
+    "spoiler": true
+  },
+  {
+    "from": "kendra-dumbledore",
+    "to": "albus-dumbledore",
+    "type": "parent"
+  },
+  {
+    "from": "kendra-dumbledore",
+    "to": "aberforth-dumbledore",
+    "type": "parent",
+    "spoiler": true
+  },
+  {
+    "from": "kendra-dumbledore",
+    "to": "ariana-dumbledore",
+    "type": "parent"
+  },
+  {
+    "from": "aberforth-dumbledore",
+    "to": "credence-barebone",
+    "type": "parent",
+    "spoiler": true
+  },
+  {
+    "from": "albus-dumbledore",
+    "to": "gellert-grindelwald",
+    "type": "partner",
+    "spoiler": true,
+    "note": "in their youth"
+  },
+  {
+    "from": "merope-gaunt",
+    "to": "lord-voldemort",
+    "type": "parent",
+    "spoiler": true
+  },
+  {
+    "from": "lord-voldemort",
+    "to": "bellatrix-lestrange",
+    "type": "partner",
+    "spoiler": true,
+    "note": "in Cursed Child"
+  },
+  {
+    "from": "lord-voldemort",
+    "to": "delphini",
+    "type": "parent",
+    "spoiler": true
+  },
+  {
+    "from": "bellatrix-lestrange",
+    "to": "delphini",
+    "type": "parent",
+    "spoiler": true
+  },
+  {
+    "from": "queenie-goldstein",
+    "to": "jacob-kowalski",
+    "type": "partner",
+    "spoiler": true
+  },
+  {
+    "from": "theseus-scamander",
+    "to": "leta-lestrange",
+    "type": "partner",
+    "note": "engaged"
+  },
+  {
+    "from": "newt-scamander",
+    "to": "tina-goldstein",
+    "type": "partner",
+    "spoiler": true
+  },
+  {
+    "from": "albus-dumbledore",
+    "to": "harry-potter",
+    "type": "master"
+  },
+  {
+    "from": "albus-dumbledore",
+    "to": "newt-scamander",
+    "type": "master"
+  },
+  {
+    "from": "albus-dumbledore",
+    "to": "rubeus-hagrid",
+    "type": "master"
+  },
+  {
+    "from": "albus-dumbledore",
+    "to": "minerva-mcgonagall",
+    "type": "master"
+  },
+  {
+    "from": "albus-dumbledore",
+    "to": "leta-lestrange",
+    "type": "master"
+  },
+  {
+    "from": "albus-dumbledore",
+    "to": "lord-voldemort",
+    "type": "master",
+    "note": "his teacher at Hogwarts",
+    "spoiler": true
+  },
+  {
+    "from": "horace-slughorn",
+    "to": "lord-voldemort",
+    "type": "master",
+    "note": "his Head of House",
+    "spoiler": true
+  },
+  {
+    "from": "horace-slughorn",
+    "to": "lily-potter",
+    "type": "master"
+  },
+  {
+    "from": "horace-slughorn",
+    "to": "severus-snape",
+    "type": "master"
+  },
+  {
+    "from": "remus-lupin",
+    "to": "harry-potter",
+    "type": "master",
+    "note": "the Patronus Charm"
+  },
+  {
+    "from": "severus-snape",
+    "to": "draco-malfoy",
+    "type": "master"
+  },
+  {
+    "from": "severus-snape",
+    "to": "harry-potter",
+    "type": "master",
+    "note": "Potions and Occlumency"
+  },
+  {
+    "from": "alastor-moody",
+    "to": "nymphadora-tonks",
+    "type": "master",
+    "note": "Auror training"
+  },
+  {
+    "from": "lord-voldemort",
+    "to": "bellatrix-lestrange",
+    "type": "master",
+    "note": "the Dark Arts"
+  },
+  {
+    "from": "minerva-mcgonagall",
+    "to": "hermione-granger",
+    "type": "master"
+  },
+  {
+    "from": "pomona-sprout",
+    "to": "neville-longbottom",
+    "type": "master"
+  },
+  {
+    "from": "harry-potter",
+    "to": "neville-longbottom",
+    "type": "master",
+    "note": "in the D.A."
+  },
+  {
+    "from": "harry-potter",
+    "to": "luna-lovegood",
+    "type": "master",
+    "note": "in the D.A."
+  },
+  {
+    "from": "harry-potter",
+    "to": "ginny-weasley",
+    "type": "master",
+    "note": "in the D.A."
+  }
+]

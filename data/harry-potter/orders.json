@@ -1,0 +1,105 @@
+[
+  {
+    "id": "essentials",
+    "name": "The eight films",
+    "description": "Harry's story from start to finish",
+    "icon": "star",
+    "kind": "curated",
+    "items": [
+      "philosophers-stone",
+      "chamber-of-secrets",
+      "prisoner-of-azkaban",
+      "goblet-of-fire",
+      "order-of-the-phoenix",
+      "half-blood-prince",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2"
+    ]
+  },
+  {
+    "id": "reading",
+    "name": "Reading order",
+    "description": "The seven novels, then Beedle's tales",
+    "icon": "book",
+    "kind": "curated",
+    "items": [
+      "philosophers-stone-book",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix-book",
+      "half-blood-prince-book",
+      "deathly-hallows-book",
+      "tales-of-beedle-the-bard"
+    ]
+  },
+  {
+    "id": "book-then-film",
+    "name": "Book, then film",
+    "description": "Read each one, then watch it",
+    "icon": "book",
+    "kind": "curated",
+    "items": [
+      "philosophers-stone-book",
+      "philosophers-stone",
+      "chamber-of-secrets-book",
+      "chamber-of-secrets",
+      "prisoner-of-azkaban-book",
+      "prisoner-of-azkaban",
+      "goblet-of-fire-book",
+      "goblet-of-fire",
+      "order-of-the-phoenix-book",
+      "order-of-the-phoenix",
+      "half-blood-prince-book",
+      "half-blood-prince",
+      "deathly-hallows-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2"
+    ]
+  },
+  {
+    "id": "story",
+    "name": "Films in story order",
+    "description": "Fantastic Beasts first, then Harry",
+    "icon": "calendar",
+    "kind": "computed",
+    "sortBy": "inUniverse",
+    "filter": {
+      "continuity": [
+        "canon"
+      ],
+      "types": [
+        "film"
+      ]
+    }
+  },
+  {
+    "id": "release",
+    "name": "Release order",
+    "description": "Films, series and stage as they came out",
+    "icon": "clapper",
+    "kind": "computed",
+    "sortBy": "release",
+    "filter": {
+      "continuity": [
+        "canon"
+      ],
+      "types": [
+        "film",
+        "series",
+        "special"
+      ]
+    }
+  },
+  {
+    "id": "completist",
+    "name": "Completist",
+    "description": "Everything, games and extras included",
+    "icon": "trophy",
+    "kind": "computed",
+    "sortBy": "inUniverse",
+    "filter": {
+      "includeFringe": true
+    }
+  }
+]

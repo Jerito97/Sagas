@@ -1,0 +1,170 @@
+[
+  {
+    "id": "hogwarts-express",
+    "name": "Hogwarts Express",
+    "continuity": "canon",
+    "kind": "transport",
+    "model": "Scarlet steam engine",
+    "summary": "The train that takes students to school every September 1 at eleven o'clock sharp.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series",
+      "cursed-child"
+    ],
+    "related": [
+      "platform-nine-and-three-quarters"
+    ]
+  },
+  {
+    "id": "knight-bus",
+    "name": "The Knight Bus",
+    "continuity": "canon",
+    "kind": "transport",
+    "model": "Triple-decker bus",
+    "summary": "Emergency transport for the stranded witch or wizard: purple, very fast and full of sliding beds. Just stick out your wand hand.",
+    "appearsIn": [
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "order-of-the-phoenix-book",
+      "half-blood-prince-book"
+    ]
+  },
+  {
+    "id": "flying-ford-anglia",
+    "name": "The flying Ford Anglia",
+    "continuity": "canon",
+    "kind": "transport",
+    "model": "Ford Anglia 105E",
+    "summary": "Arthur Weasley's enchanted car, which can fly, turn invisible and, eventually, make its own decisions.",
+    "appearsIn": [
+      "chamber-of-secrets",
+      "chamber-of-secrets-book"
+    ],
+    "owners": [
+      "arthur-weasley"
+    ]
+  },
+  {
+    "id": "hagrids-motorbike",
+    "name": "Hagrid's flying motorbike",
+    "continuity": "canon",
+    "kind": "transport",
+    "model": "Enormous motorcycle",
+    "summary": "The bike that brought baby Harry to Privet Drive. Hagrid borrowed it from young Sirius Black.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-book"
+    ],
+    "owners": [
+      "rubeus-hagrid",
+      "sirius-black"
+    ]
+  },
+  {
+    "id": "nimbus-2000",
+    "name": "Nimbus Two Thousand",
+    "continuity": "canon",
+    "kind": "starfighter",
+    "model": "Racing broom, 1991",
+    "summary": "Harry's first broom and the best of its year, sent by owl in the middle of breakfast.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "harry-potter-series"
+    ],
+    "owners": [
+      "harry-potter"
+    ],
+    "spoilerSummary": "It is smashed by the Whomping Willow in Harry's third year."
+  },
+  {
+    "id": "nimbus-2001",
+    "name": "Nimbus Two Thousand and One",
+    "continuity": "canon",
+    "kind": "starfighter",
+    "model": "Racing broom, 1992",
+    "summary": "Faster than its predecessor. Lucius Malfoy bought one for every player on the Slytherin team.",
+    "appearsIn": [
+      "chamber-of-secrets",
+      "chamber-of-secrets-book"
+    ],
+    "owners": [
+      "draco-malfoy"
+    ]
+  },
+  {
+    "id": "firebolt",
+    "name": "Firebolt",
+    "continuity": "canon",
+    "kind": "starfighter",
+    "model": "Professional racing broom, 1993",
+    "summary": "From zero to a hundred and fifty miles an hour in ten seconds. The broom of the World Cup teams, and an anonymous Christmas present.",
+    "appearsIn": [
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "owners": [
+      "harry-potter"
+    ],
+    "spoilerSummary": "The present came from Sirius. Harry loses it during the escape from Privet Drive."
+  },
+  {
+    "id": "beauxbatons-carriage",
+    "name": "The Beauxbatons carriage",
+    "continuity": "canon",
+    "kind": "transport",
+    "model": "Flying carriage",
+    "summary": "A powder-blue carriage the size of a house, pulled by a dozen winged golden horses who drink only whisky.",
+    "appearsIn": [
+      "goblet-of-fire",
+      "goblet-of-fire-book"
+    ],
+    "factions": [
+      "beauxbatons"
+    ]
+  },
+  {
+    "id": "durmstrang-ship",
+    "name": "The Durmstrang ship",
+    "continuity": "canon",
+    "kind": "transport",
+    "model": "Submersible sailing ship",
+    "summary": "A skeletal ship that rises from the bottom of the lake as if it had been wrecked there.",
+    "appearsIn": [
+      "goblet-of-fire",
+      "goblet-of-fire-book"
+    ],
+    "factions": [
+      "durmstrang"
+    ]
+  }
+]

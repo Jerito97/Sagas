@@ -1,0 +1,417 @@
+[
+  {
+    "id": "gryffindor",
+    "name": "Gryffindor",
+    "continuity": "canon",
+    "kind": "clan",
+    "summary": "The house of the brave, daring and chivalrous. Scarlet and gold, a lion, and a tower behind the portrait of the Fat Lady.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series"
+    ],
+    "founded": 990,
+    "leaders": [
+      "minerva-mcgonagall"
+    ],
+    "related": [
+      "the-sword-of-gryffindor",
+      "hogwarts-castle"
+    ]
+  },
+  {
+    "id": "slytherin",
+    "name": "Slytherin",
+    "continuity": "canon",
+    "kind": "clan",
+    "summary": "The house of the ambitious, cunning and resourceful. Green and silver, a serpent, and a common room under the lake.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series"
+    ],
+    "founded": 990,
+    "leaders": [
+      "severus-snape",
+      "horace-slughorn"
+    ],
+    "related": [
+      "hogwarts-castle"
+    ]
+  },
+  {
+    "id": "ravenclaw",
+    "name": "Ravenclaw",
+    "continuity": "canon",
+    "kind": "clan",
+    "summary": "The house of wit, learning and curiosity. Blue and bronze, an eagle, and a door that opens only if you answer its riddle.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series"
+    ],
+    "founded": 990,
+    "leaders": [
+      "filius-flitwick"
+    ],
+    "related": [
+      "hogwarts-castle"
+    ]
+  },
+  {
+    "id": "hufflepuff",
+    "name": "Hufflepuff",
+    "continuity": "canon",
+    "kind": "clan",
+    "summary": "The house of the hard-working, patient and loyal. Yellow and black, a badger, and a cosy common room beside the kitchens.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series"
+    ],
+    "founded": 990,
+    "leaders": [
+      "pomona-sprout"
+    ],
+    "related": [
+      "hogwarts-castle"
+    ]
+  },
+  {
+    "id": "the-order",
+    "name": "The Order of the Phoenix",
+    "continuity": "canon",
+    "kind": "order",
+    "summary": "The secret society founded by Dumbledore to fight Voldemort during the first war, and called together again when he returns.",
+    "appearsIn": [
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "leaders": [
+      "albus-dumbledore"
+    ],
+    "related": [
+      "fawkes",
+      "grimmauld-place"
+    ],
+    "spoilerSummary": "Snape spies for it inside Voldemort's circle. Its members fight in the Battle of Hogwarts."
+  },
+  {
+    "id": "dumbledores-army",
+    "name": "Dumbledore's Army",
+    "continuity": "canon",
+    "kind": "order",
+    "summary": "A secret study group of students who teach themselves to defend against the Dark Arts when their teacher refuses to.",
+    "appearsIn": [
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "founded": 1995,
+    "leaders": [
+      "harry-potter",
+      "hermione-granger"
+    ],
+    "related": [
+      "the-room-of-requirement"
+    ],
+    "spoilerSummary": "Neville, Ginny and Luna revive it to resist inside Hogwarts during the war."
+  },
+  {
+    "id": "marauders",
+    "name": "The Marauders",
+    "continuity": "canon",
+    "kind": "other",
+    "summary": "Four Gryffindor friends of the 1970s, better known as Moony, Wormtail, Padfoot and Prongs, experts in breaking school rules.",
+    "appearsIn": [
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book"
+    ],
+    "related": [
+      "the-marauders-map"
+    ],
+    "spoilerSummary": "Three of them became Animagi to keep Lupin company on full moons. One of them betrayed the others."
+  },
+  {
+    "id": "inquisitorial-squad",
+    "name": "The Inquisitorial Squad",
+    "continuity": "canon",
+    "kind": "military",
+    "summary": "Students chosen by Umbridge to watch the others and take points from whoever they like.",
+    "appearsIn": [
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book"
+    ],
+    "founded": 1996,
+    "dissolved": 1996,
+    "leaders": [
+      "dolores-umbridge"
+    ]
+  },
+  {
+    "id": "death-eaters",
+    "name": "Death Eaters",
+    "continuity": "canon",
+    "kind": "military",
+    "summary": "Voldemort's inner circle: masked, hooded and marked with a skull and serpent on the left forearm.",
+    "appearsIn": [
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "leaders": [
+      "lord-voldemort"
+    ],
+    "related": [
+      "the-dark-mark"
+    ]
+  },
+  {
+    "id": "ministry-of-magic",
+    "name": "The Ministry of Magic",
+    "continuity": "canon",
+    "kind": "government",
+    "summary": "The government of the wizarding community in Britain, hidden under the streets of London and full of memos, departments and secrets.",
+    "appearsIn": [
+      "philosophers-stone-book",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix-book",
+      "half-blood-prince-book",
+      "deathly-hallows-book",
+      "chamber-of-secrets",
+      "prisoner-of-azkaban",
+      "goblet-of-fire",
+      "order-of-the-phoenix",
+      "half-blood-prince",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "crimes-of-grindelwald",
+      "secrets-of-dumbledore"
+    ],
+    "founded": 1707,
+    "leaders": [
+      "cornelius-fudge",
+      "kingsley-shacklebolt"
+    ],
+    "related": [
+      "ministry-headquarters",
+      "statute-of-secrecy"
+    ],
+    "spoilerSummary": "It falls to Voldemort in August 1997 and is rebuilt by Kingsley after the war.",
+    "needsReview": true,
+    "reviewNote": "1707 is the date given for the first Minister; some timelines round the founding to 1700."
+  },
+  {
+    "id": "aurors",
+    "name": "Aurors",
+    "continuity": "canon",
+    "kind": "military",
+    "summary": "Highly trained hunters of dark wizards. Very few people pass the entry requirements.",
+    "appearsIn": [
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "fantastic-beasts",
+      "crimes-of-grindelwald",
+      "secrets-of-dumbledore"
+    ],
+    "related": [
+      "ministry-of-magic"
+    ]
+  },
+  {
+    "id": "wizengamot",
+    "name": "The Wizengamot",
+    "continuity": "canon",
+    "kind": "government",
+    "summary": "The high court of wizarding Britain, older than the Ministry itself, dressed in plum-coloured robes.",
+    "appearsIn": [
+      "goblet-of-fire-book",
+      "order-of-the-phoenix-book",
+      "order-of-the-phoenix"
+    ],
+    "related": [
+      "ministry-of-magic"
+    ]
+  },
+  {
+    "id": "macusa",
+    "name": "MACUSA",
+    "continuity": "canon",
+    "kind": "government",
+    "summary": "The Magical Congress of the United States of America, much stricter than the Ministry about contact with Muggles.",
+    "appearsIn": [
+      "fantastic-beasts",
+      "crimes-of-grindelwald"
+    ],
+    "founded": 1693,
+    "related": [
+      "ilvermorny"
+    ]
+  },
+  {
+    "id": "grindelwalds-followers",
+    "name": "Grindelwald's followers",
+    "continuity": "canon",
+    "kind": "military",
+    "summary": "The movement that wanted wizards to come out of hiding and rule over Muggles, under the motto \"For the Greater Good\".",
+    "appearsIn": [
+      "crimes-of-grindelwald",
+      "secrets-of-dumbledore"
+    ],
+    "leaders": [
+      "gellert-grindelwald"
+    ],
+    "related": [
+      "nurmengard",
+      "the-hallows"
+    ]
+  },
+  {
+    "id": "beauxbatons",
+    "name": "Beauxbatons Academy of Magic",
+    "continuity": "canon",
+    "kind": "other",
+    "summary": "The elegant French school of magic, which travels in a flying carriage and finds Hogwarts terribly cold.",
+    "appearsIn": [
+      "goblet-of-fire",
+      "goblet-of-fire-book"
+    ],
+    "related": [
+      "beauxbatons-carriage",
+      "triwizard-tournament"
+    ]
+  },
+  {
+    "id": "durmstrang",
+    "name": "Durmstrang Institute",
+    "continuity": "canon",
+    "kind": "other",
+    "summary": "A northern European school whose location is a secret, known for its furs, its ship and for teaching the Dark Arts instead of just the defence.",
+    "appearsIn": [
+      "goblet-of-fire",
+      "goblet-of-fire-book"
+    ],
+    "related": [
+      "durmstrang-ship",
+      "triwizard-tournament"
+    ]
+  },
+  {
+    "id": "spew",
+    "name": "S.P.E.W.",
+    "continuity": "canon",
+    "kind": "other",
+    "summary": "The Society for the Promotion of Elfish Welfare, founded by Hermione. Most elves, and most of its members, would rather not.",
+    "appearsIn": [
+      "goblet-of-fire-book",
+      "order-of-the-phoenix-book"
+    ],
+    "founded": 1994,
+    "leaders": [
+      "hermione-granger"
+    ],
+    "related": [
+      "house-elf"
+    ]
+  },
+  {
+    "id": "hogwarts-founders",
+    "name": "The Hogwarts founders",
+    "continuity": "canon",
+    "kind": "other",
+    "summary": "Godric Gryffindor, Helga Hufflepuff, Rowena Ravenclaw and Salazar Slytherin: the four greatest witches and wizards of their time, who could not agree on whom to teach.",
+    "appearsIn": [
+      "philosophers-stone-book",
+      "chamber-of-secrets-book",
+      "goblet-of-fire-book",
+      "deathly-hallows-book"
+    ],
+    "founded": 990,
+    "related": [
+      "the-sorting-hat",
+      "the-chamber"
+    ],
+    "needsReview": true,
+    "reviewNote": "The books only say \"over a thousand years ago\"; 990 is the traditional approximation."
+  }
+]

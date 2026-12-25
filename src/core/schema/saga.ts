@@ -28,6 +28,7 @@ export const SagaEntry = z
         kinds: z.record(z.string(), z.string()).optional(),
         kindSub: z.record(z.string(), z.string()).optional(),
         singular: z.record(z.string(), z.string()).optional(),
+        shipKinds: z.record(z.string(), z.string()).optional(),
         factionKinds: z.record(z.string(), z.string()).optional(),
         categories: z.record(z.string(), z.string()).optional(),
       })

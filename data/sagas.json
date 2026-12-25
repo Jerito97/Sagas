@@ -18,14 +18,61 @@
   {
     "id": "harry-potter",
     "name": "Harry Potter",
-    "enabled": false,
+    "enabled": true,
     "calendar": "gregorian",
     "workTypes": [
       "film",
       "book",
+      "series",
       "special",
       "game"
-    ]
+    ],
+    "tagline": "Read · Watch · Believe",
+    "cover": "philosophers-stone",
+    "labels": {
+      "forceUsers": "Students",
+      "homeworld": "Home",
+      "encyclopediaSub": "Places, houses, brooms, spells and creatures",
+      "searchPlaceholder": "Works, characters, spells…",
+      "searchHint": "Search across everything: works, characters, events, places, houses, spells and creatures.",
+      "placeGlyph": "map",
+      "kinds": {
+        "planets": "Places",
+        "factions": "Houses & groups",
+        "ships": "Brooms & transport",
+        "glossary": "Spells & lore"
+      },
+      "kindSub": {
+        "planets": "The castle, the alleys and the houses",
+        "factions": "Hogwarts houses, orders and the Ministry",
+        "ships": "Trains, buses, cars and racing brooms",
+        "glossary": "Magic, artifacts, customs and creatures"
+      },
+      "singular": {
+        "planets": "Place",
+        "factions": "House or group",
+        "ships": "Transport",
+        "glossary": "Magic & lore"
+      },
+      "factionKinds": {
+        "government": "Government",
+        "military": "Fighters & enforcers",
+        "order": "Secret societies",
+        "clan": "Hogwarts houses",
+        "other": "Schools & friends"
+      },
+      "shipKinds": {
+        "starfighter": "Brooms",
+        "transport": "Vehicles"
+      },
+      "categories": {
+        "force": "Magic",
+        "technology": "Artifacts",
+        "culture": "Wizarding life",
+        "politics": "Law",
+        "species": "Creatures & beings"
+      }
+    }
   },
   {
     "id": "lord-of-the-rings",

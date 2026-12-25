@@ -5,6 +5,7 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 const sources: Record<string, { file: string; title: string }> = {
   'star-wars': { file: 'docs/prompts-imagenes.md', title: 'Star Wars' },
   'lord-of-the-rings': { file: 'docs/prompts-imagenes-lotr.md', title: 'El Señor de los Anillos' },
+  'harry-potter': { file: 'docs/prompts-imagenes-hp.md', title: 'Harry Potter' },
 }
 
 for (const [saga, { file, title }] of Object.entries(sources)) {

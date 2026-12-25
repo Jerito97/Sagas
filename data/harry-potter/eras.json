@@ -1,0 +1,66 @@
+[
+  {
+    "id": "age-of-the-founders",
+    "name": "Age of the Founders",
+    "continuity": "canon",
+    "start": 900,
+    "end": 1688,
+    "description": "Four great witches and wizards found Hogwarts, and magic and Muggle society still live side by side."
+  },
+  {
+    "id": "statute-era",
+    "name": "A World in Hiding",
+    "continuity": "canon",
+    "start": 1689,
+    "end": 1925,
+    "description": "The Statute of Secrecy separates the wizarding world from the Muggles, and the Ministry of Magic takes shape."
+  },
+  {
+    "id": "grindelwald-era",
+    "name": "The Rise of Grindelwald",
+    "continuity": "canon",
+    "start": 1926,
+    "end": 1945,
+    "description": "Gellert Grindelwald spreads his war across Europe while a boy named Tom Riddle grows up in London."
+  },
+  {
+    "id": "first-war",
+    "name": "The First Wizarding War",
+    "continuity": "canon",
+    "start": 1946,
+    "end": 1981,
+    "description": "Lord Voldemort gathers his Death Eaters and Britain lives in fear, until one night in Godric's Hollow."
+  },
+  {
+    "id": "years-of-peace",
+    "name": "The Years of Peace",
+    "continuity": "canon",
+    "start": 1982,
+    "end": 1990,
+    "description": "The wizarding world celebrates and forgets, while Harry grows up without knowing who he is."
+  },
+  {
+    "id": "school-years",
+    "name": "Harry at Hogwarts",
+    "continuity": "canon",
+    "start": 1991,
+    "end": 1994,
+    "description": "Harry discovers magic, friendship and the first signs that the story is not over."
+  },
+  {
+    "id": "second-war",
+    "name": "The Second Wizarding War",
+    "continuity": "canon",
+    "start": 1995,
+    "end": 1998,
+    "description": "Voldemort's followers return and the war reaches the school itself."
+  },
+  {
+    "id": "after-the-war",
+    "name": "After the War",
+    "continuity": "canon",
+    "start": 1999,
+    "end": 2020,
+    "description": "A new generation boards the Hogwarts Express."
+  }
+]

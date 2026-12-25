@@ -1,6 +1,6 @@
 # Sagas
 
-Guía personal (PWA, instalable en iPhone) de mis sagas favoritas. Arranca con **Star Wars**; Harry Potter y El Señor de los Anillos se suman reusando todo.
+Guía personal (PWA, instalable en iPhone) de mis sagas favoritas. Incluye **Star Wars**, **El Señor de los Anillos** y **Harry Potter**, sobre la misma base.
 
 - Sin cuentas ni backend: el progreso se guarda en el dispositivo (localStorage) y se puede exportar/importar desde **Progress**.
 - Funciona offline una vez abierta.
@@ -137,7 +137,7 @@ Hay dos tipos:
   "calendar": "bby-aby", "workTypes": ["film", "series", "animated", "book", "comic", "game"] }
 ```
 
-`cover` (opcional) es el id de la obra cuya ilustración se usa de portada en el selector de sagas. `calendar` define cómo se muestran los años: `bby-aby` (Star Wars), `gregorian` (Harry Potter) y `ages` (Edades de la Tierra Media, a definir). `workTypes` define qué tipos se aceptan y el orden de los filtros.
+`cover` (opcional) es el id de la obra cuya ilustración se usa de portada en el selector de sagas. `calendar` define cómo se muestran los años: `bby-aby` (Star Wars), `gregorian` (Harry Potter) y `ages` (Edades de la Tierra Media). `workTypes` define qué tipos se aceptan y el orden de los filtros.
 
 ## `characters.json`: personajes
 
@@ -277,6 +277,7 @@ Por defecto la app usa los nombres de Star Wars ("Planets", "Force users"…). C
   "placeGlyph": "map",                       // lugares con ícono de mapa en vez de planeta
   "kinds": { "planets": "Places", "factions": "Peoples & realms", "glossary": "Lore & artifacts" },
   "singular": { "planets": "Place" },
+  "shipKinds": { "starfighter": "Brooms" },  // Harry Potter
   "factionKinds": { "government": "Realms" },
   "categories": { "force": "Powers", "technology": "Artifacts" }
 }
@@ -300,13 +301,13 @@ Si dejás un archivo en `data/<saga>/art/<carpeta>/<id>.svg` (también sirve `.w
 
 Ej: `data/star-wars/art/characters/yoda.svg`. Una versión `<id>--spoiler.*` solo se muestra con "Spoilers on" (ej: `anakin-skywalker--spoiler.webp` con la imagen de Vader). Si además existe `<id>--full.*` (o `<id>--spoiler--full.*`), la ficha muestra esa imagen entera arriba; la de `<id>.*` queda como miniatura recortada en las listas. Usá formato cuadrado (viewBox `0 0 96 96`) y arte propio: nada de fotos, pósters ni logos oficiales.
 
-Los prompts para generarlas están en `docs/prompts-imagenes.md` (Star Wars) y `docs/prompts-imagenes-lotr.md`. `npm run prompts:faltantes` escribe `docs/prompts-faltantes-<saga>.md` con solo los que todavía no tienen imagen.
+Los prompts para generarlas están en `docs/prompts-imagenes.md` (Star Wars), `docs/prompts-imagenes-lotr.md` y `docs/prompts-imagenes-hp.md`. `npm run prompts:faltantes` escribe `docs/prompts-faltantes-<saga>.md` con solo los que todavía no tienen imagen.
 
 ### Ilustraciones incluidas (`--drawn`)
 
 Todo lo que todavía no tiene imagen tuya muestra una ilustración propia, `<id>--drawn.webp` (miniatura) y `<id>--drawn--full.webp` (ficha). Son un respaldo: apenas existe `<id>.webp`, esa gana sola y no hace falta borrar nada. `npm run prompts:faltantes` las sigue contando como faltantes.
 
-Se dibujan por código en `scripts/art/`: `bust.mjs` arma los retratos a partir de rasgos (`people-*.mjs`), `motifs.mjs` y `objects.mjs` tienen objetos, emblemas, naves y mundos, y `works.mjs` las escenas y tapas. Para regenerarlas (necesita Playwright):
+Se dibujan por código en `scripts/art/`: `bust.mjs` arma los retratos a partir de rasgos (`people-*.mjs`), `motifs.mjs` y `objects.mjs` tienen objetos, emblemas, naves y mundos, y `works.mjs` las escenas y tapas. Harry Potter tiene todo lo suyo en `people-hp.mjs` y `hp.mjs`. Para regenerarlas (necesita Playwright):
 
 ```bash
 node scripts/art/render.mjs                 # todas

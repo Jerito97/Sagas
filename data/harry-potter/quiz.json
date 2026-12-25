@@ -1,0 +1,840 @@
+[
+  {
+    "id": "q-house",
+    "difficulty": "easy",
+    "question": "Which house is Harry sorted into?",
+    "options": [
+      "Gryffindor",
+      "Slytherin",
+      "Hufflepuff",
+      "Ravenclaw"
+    ],
+    "answer": 0,
+    "explanation": "The Hat did consider Slytherin.",
+    "continuity": "canon",
+    "related": [
+      "gryffindor",
+      "the-sorting-hat"
+    ]
+  },
+  {
+    "id": "q-platform",
+    "difficulty": "easy",
+    "question": "Which platform does the Hogwarts Express leave from?",
+    "options": [
+      "Seven and a half",
+      "Nine and three-quarters",
+      "Ten and a quarter",
+      "Thirteen"
+    ],
+    "answer": 1,
+    "continuity": "canon",
+    "related": [
+      "platform-nine-and-three-quarters"
+    ]
+  },
+  {
+    "id": "q-owl",
+    "difficulty": "easy",
+    "question": "What is the name of Harry's owl?",
+    "options": [
+      "Errol",
+      "Pigwidgeon",
+      "Hedwig",
+      "Hermes"
+    ],
+    "answer": 2,
+    "explanation": "Errol, Pigwidgeon and Hermes belong to the Weasleys.",
+    "continuity": "canon",
+    "related": [
+      "hedwig"
+    ]
+  },
+  {
+    "id": "q-cupboard",
+    "difficulty": "easy",
+    "question": "Where does Harry sleep at the start of the story?",
+    "options": [
+      "In the cupboard under the stairs",
+      "In the attic",
+      "In the garage",
+      "On the kitchen floor"
+    ],
+    "answer": 0,
+    "continuity": "canon",
+    "related": [
+      "privet-drive"
+    ]
+  },
+  {
+    "id": "q-scar",
+    "difficulty": "easy",
+    "question": "What shape is Harry's scar?",
+    "options": [
+      "A star",
+      "A lightning bolt",
+      "A crescent moon",
+      "A snake"
+    ],
+    "answer": 1,
+    "continuity": "canon",
+    "related": [
+      "harry-potter"
+    ]
+  },
+  {
+    "id": "q-snitch",
+    "difficulty": "easy",
+    "question": "Which ball does the Seeker have to catch?",
+    "options": [
+      "The Quaffle",
+      "The Golden Snitch",
+      "A Bludger",
+      "The Remembrall"
+    ],
+    "answer": 1,
+    "continuity": "canon",
+    "related": [
+      "golden-snitch",
+      "quidditch"
+    ]
+  },
+  {
+    "id": "q-muggle",
+    "difficulty": "easy",
+    "question": "What do British wizards call people without magic?",
+    "options": [
+      "Squibs",
+      "Muggles",
+      "Goblins",
+      "Mortals"
+    ],
+    "answer": 1,
+    "explanation": "A Squib is someone without magic born to a magical family.",
+    "continuity": "canon",
+    "related": [
+      "muggle"
+    ]
+  },
+  {
+    "id": "q-hagrid-job",
+    "difficulty": "easy",
+    "question": "What is Hagrid's job at Hogwarts when Harry arrives?",
+    "options": [
+      "Caretaker",
+      "Librarian",
+      "Potions teacher",
+      "Gamekeeper"
+    ],
+    "answer": 3,
+    "explanation": "Keeper of Keys and Grounds.",
+    "continuity": "canon",
+    "related": [
+      "rubeus-hagrid"
+    ]
+  },
+  {
+    "id": "q-headmaster",
+    "difficulty": "easy",
+    "question": "Who is headmaster of Hogwarts when Harry arrives?",
+    "options": [
+      "Severus Snape",
+      "Cornelius Fudge",
+      "Albus Dumbledore",
+      "Horace Slughorn"
+    ],
+    "answer": 2,
+    "continuity": "canon",
+    "related": [
+      "albus-dumbledore"
+    ]
+  },
+  {
+    "id": "q-bank",
+    "difficulty": "easy",
+    "question": "Who runs Gringotts bank?",
+    "options": [
+      "Goblins",
+      "House-elves",
+      "Trolls",
+      "Centaurs"
+    ],
+    "answer": 0,
+    "continuity": "canon",
+    "related": [
+      "gringotts",
+      "goblin"
+    ]
+  },
+  {
+    "id": "q-newt-suitcase",
+    "difficulty": "easy",
+    "question": "What does Newt Scamander carry in his suitcase?",
+    "options": [
+      "Magical creatures",
+      "Stolen wands",
+      "Potion ingredients",
+      "Dragon eggs only"
+    ],
+    "answer": 0,
+    "continuity": "canon",
+    "related": [
+      "newt-scamander",
+      "fantastic-beasts"
+    ]
+  },
+  {
+    "id": "q-weasley-hair",
+    "difficulty": "easy",
+    "question": "What colour is the Weasleys' hair?",
+    "options": [
+      "Black",
+      "Blond",
+      "Brown",
+      "Red"
+    ],
+    "answer": 3,
+    "continuity": "canon",
+    "related": [
+      "the-burrow"
+    ]
+  },
+  {
+    "id": "q-slytherin-animal",
+    "difficulty": "easy",
+    "question": "What animal represents Slytherin?",
+    "options": [
+      "A lion",
+      "A serpent",
+      "An eagle",
+      "A badger"
+    ],
+    "answer": 1,
+    "continuity": "canon",
+    "related": [
+      "slytherin"
+    ]
+  },
+  {
+    "id": "q-erised",
+    "difficulty": "medium",
+    "question": "What does the Mirror of Erised show?",
+    "options": [
+      "Your deepest desire",
+      "The future",
+      "Your worst fear",
+      "The past"
+    ],
+    "answer": 0,
+    "explanation": "Read its name backwards.",
+    "continuity": "canon",
+    "related": [
+      "the-mirror-of-erised"
+    ]
+  },
+  {
+    "id": "q-patronus-harry",
+    "difficulty": "medium",
+    "question": "What shape does Harry's Patronus take?",
+    "options": [
+      "A dog",
+      "A phoenix",
+      "An otter",
+      "A stag"
+    ],
+    "answer": 3,
+    "continuity": "canon",
+    "related": [
+      "patronus"
+    ]
+  },
+  {
+    "id": "q-patronus-hermione",
+    "difficulty": "medium",
+    "question": "What shape does Hermione's Patronus take?",
+    "options": [
+      "An otter",
+      "A cat",
+      "A swan",
+      "A hare"
+    ],
+    "answer": 0,
+    "explanation": "The swan is Cho's and the hare is Luna's.",
+    "continuity": "canon",
+    "related": [
+      "patronus",
+      "hermione-granger"
+    ]
+  },
+  {
+    "id": "q-snitch-points",
+    "difficulty": "medium",
+    "question": "How many points is catching the Snitch worth?",
+    "options": [
+      "50",
+      "100",
+      "200",
+      "150"
+    ],
+    "answer": 3,
+    "continuity": "canon",
+    "related": [
+      "golden-snitch"
+    ]
+  },
+  {
+    "id": "q-polyjuice",
+    "difficulty": "medium",
+    "question": "How long does one dose of Polyjuice Potion last?",
+    "options": [
+      "One hour",
+      "Ten minutes",
+      "One day",
+      "One month"
+    ],
+    "answer": 0,
+    "explanation": "Brewing it is what takes a month.",
+    "continuity": "canon",
+    "related": [
+      "polyjuice-potion"
+    ]
+  },
+  {
+    "id": "q-boggart",
+    "difficulty": "medium",
+    "question": "Which spell works against a Boggart?",
+    "options": [
+      "Expelliarmus",
+      "Lumos",
+      "Riddikulus",
+      "Accio"
+    ],
+    "answer": 2,
+    "continuity": "canon",
+    "related": [
+      "boggart"
+    ]
+  },
+  {
+    "id": "q-buckbeak",
+    "difficulty": "medium",
+    "question": "What kind of creature is Buckbeak?",
+    "options": [
+      "A hippogriff",
+      "A thestral",
+      "A griffin",
+      "A phoenix"
+    ],
+    "answer": 0,
+    "continuity": "canon",
+    "related": [
+      "buckbeak",
+      "hippogriff"
+    ]
+  },
+  {
+    "id": "q-phoenix-tears",
+    "difficulty": "medium",
+    "question": "What do a phoenix's tears do?",
+    "options": [
+      "Reveal the truth",
+      "Grant wishes",
+      "Burn the skin",
+      "Heal wounds"
+    ],
+    "answer": 3,
+    "continuity": "canon",
+    "related": [
+      "fawkes",
+      "phoenix"
+    ]
+  },
+  {
+    "id": "q-lockhart-award",
+    "difficulty": "medium",
+    "question": "Which award is Gilderoy Lockhart proudest of?",
+    "options": [
+      "Witch Weekly's Most Charming Smile Award",
+      "Order of Merlin, First Class",
+      "Best-Dressed Wizard of the Year",
+      "The Triwizard Cup"
+    ],
+    "answer": 0,
+    "explanation": "He won it five times in a row.",
+    "continuity": "canon",
+    "related": [
+      "gilderoy-lockhart"
+    ]
+  },
+  {
+    "id": "q-third-school",
+    "difficulty": "medium",
+    "question": "Which three schools take part in the Triwizard Tournament?",
+    "options": [
+      "Hogwarts, Beauxbatons and Durmstrang",
+      "Hogwarts, Ilvermorny and Durmstrang",
+      "Hogwarts, Beauxbatons and Ilvermorny",
+      "Hogwarts, Castelobruxo and Mahoutokoro"
+    ],
+    "answer": 0,
+    "continuity": "canon",
+    "related": [
+      "triwizard-tournament"
+    ]
+  },
+  {
+    "id": "q-thestrals",
+    "difficulty": "medium",
+    "question": "Who can see thestrals?",
+    "options": [
+      "Those who are pure-blood",
+      "Those who are Seers",
+      "Those who have seen death",
+      "Those who are about to die"
+    ],
+    "answer": 2,
+    "continuity": "canon",
+    "related": [
+      "thestral"
+    ]
+  },
+  {
+    "id": "q-film-cuaron",
+    "difficulty": "medium",
+    "question": "Who directed the film of Prisoner of Azkaban?",
+    "options": [
+      "Chris Columbus",
+      "Alfonso Cuarón",
+      "Mike Newell",
+      "David Yates"
+    ],
+    "answer": 1,
+    "continuity": "canon",
+    "related": [
+      "prisoner-of-azkaban"
+    ]
+  },
+  {
+    "id": "q-fb-city",
+    "difficulty": "medium",
+    "question": "In which city does the first Fantastic Beasts film take place?",
+    "options": [
+      "London",
+      "Paris",
+      "New York",
+      "Berlin"
+    ],
+    "answer": 2,
+    "continuity": "canon",
+    "related": [
+      "fantastic-beasts"
+    ]
+  },
+  {
+    "id": "q-bertie-umbridge",
+    "difficulty": "medium",
+    "question": "What does Umbridge decorate her office with?",
+    "options": [
+      "Dragon skulls",
+      "House flags",
+      "Mirrors",
+      "Kitten plates"
+    ],
+    "answer": 3,
+    "continuity": "canon",
+    "related": [
+      "dolores-umbridge"
+    ]
+  },
+  {
+    "id": "q-mcgonagall-animal",
+    "difficulty": "medium",
+    "question": "What animal can McGonagall turn into?",
+    "options": [
+      "A cat",
+      "An owl",
+      "A dog",
+      "A stag"
+    ],
+    "answer": 0,
+    "continuity": "canon",
+    "related": [
+      "minerva-mcgonagall",
+      "animagus"
+    ]
+  },
+  {
+    "id": "q-harry-wand-core",
+    "difficulty": "hard",
+    "question": "What is the core of Harry's wand?",
+    "options": [
+      "Dragon heartstring",
+      "Unicorn hair",
+      "Veela hair",
+      "Phoenix feather"
+    ],
+    "answer": 3,
+    "explanation": "Holly and phoenix feather, eleven inches.",
+    "continuity": "canon",
+    "related": [
+      "wand"
+    ]
+  },
+  {
+    "id": "q-vault",
+    "difficulty": "hard",
+    "question": "Which Gringotts vault held the Philosopher's Stone?",
+    "options": [
+      "713",
+      "687",
+      "394",
+      "711"
+    ],
+    "answer": 0,
+    "explanation": "Number 687 is Harry's.",
+    "continuity": "canon",
+    "related": [
+      "gringotts",
+      "the-stone"
+    ]
+  },
+  {
+    "id": "q-nick-name",
+    "difficulty": "hard",
+    "question": "What is Nearly Headless Nick's full name?",
+    "options": [
+      "Sir Nicholas de Patil-Delaney",
+      "Sir Nicholas of Ravensworth",
+      "Sir Nicholas Cadogan-Smythe",
+      "Sir Nicholas de Mimsy-Porpington"
+    ],
+    "answer": 3,
+    "continuity": "canon",
+    "related": [
+      "nearly-headless-nick"
+    ]
+  },
+  {
+    "id": "q-flamel-age",
+    "difficulty": "hard",
+    "question": "Which age had Nicolas Flamel reached, according to Philosopher's Stone?",
+    "options": [
+      "500",
+      "713",
+      "1,001",
+      "665"
+    ],
+    "answer": 3,
+    "explanation": "His wife Perenelle was 658.",
+    "continuity": "canon",
+    "related": [
+      "nicolas-flamel"
+    ]
+  },
+  {
+    "id": "q-world-cup",
+    "difficulty": "hard",
+    "question": "What was the final score of the 1994 Quidditch World Cup?",
+    "options": [
+      "Bulgaria 170, Ireland 160",
+      "Ireland 170, Bulgaria 160",
+      "Ireland 150, Bulgaria 0",
+      "Ireland 200, Bulgaria 190"
+    ],
+    "answer": 1,
+    "explanation": "Krum caught the Snitch, but it was not enough.",
+    "continuity": "canon",
+    "related": [
+      "quidditch",
+      "viktor-krum"
+    ]
+  },
+  {
+    "id": "q-spew",
+    "difficulty": "hard",
+    "question": "What does S.P.E.W. stand for?",
+    "options": [
+      "Society for the Protection of Enslaved Wizards",
+      "Students for the Protection of Elves and Werewolves",
+      "Society for Peace Between Elves and Wizards",
+      "Society for the Promotion of Elfish Welfare"
+    ],
+    "answer": 3,
+    "continuity": "canon",
+    "related": [
+      "spew"
+    ]
+  },
+  {
+    "id": "q-slughorn-sweet",
+    "difficulty": "hard",
+    "question": "What is Slughorn's favourite treat?",
+    "options": [
+      "Lemon sherbets",
+      "Acid pops",
+      "Pumpkin pasties",
+      "Crystallised pineapple"
+    ],
+    "answer": 3,
+    "continuity": "canon",
+    "related": [
+      "horace-slughorn"
+    ]
+  },
+  {
+    "id": "q-dumbledore-names",
+    "difficulty": "hard",
+    "question": "Which of these is NOT one of Dumbledore's names?",
+    "options": [
+      "Ignatius",
+      "Percival",
+      "Wulfric",
+      "Brian"
+    ],
+    "answer": 0,
+    "explanation": "Albus Percival Wulfric Brian Dumbledore.",
+    "continuity": "canon",
+    "related": [
+      "albus-dumbledore"
+    ]
+  },
+  {
+    "id": "q-dragon-harry",
+    "difficulty": "hard",
+    "question": "Which dragon does Harry face in the first task?",
+    "options": [
+      "Swedish Short-Snout",
+      "Common Welsh Green",
+      "Hungarian Horntail",
+      "Chinese Fireball"
+    ],
+    "answer": 2,
+    "continuity": "canon",
+    "related": [
+      "dragon",
+      "goblet-of-fire"
+    ]
+  },
+  {
+    "id": "q-hagrid-dragon",
+    "difficulty": "hard",
+    "question": "What does Hagrid name his baby dragon?",
+    "options": [
+      "Aragog",
+      "Fluffy",
+      "Fang",
+      "Norbert"
+    ],
+    "answer": 3,
+    "explanation": "He turned out to be a she: Norberta.",
+    "continuity": "canon",
+    "related": [
+      "rubeus-hagrid",
+      "dragon"
+    ]
+  },
+  {
+    "id": "q-grimmauld",
+    "difficulty": "hard",
+    "question": "What is the number of the Black family house in Grimmauld Place?",
+    "options": [
+      "4",
+      "7",
+      "12",
+      "13"
+    ],
+    "answer": 2,
+    "continuity": "canon",
+    "related": [
+      "grimmauld-place"
+    ]
+  },
+  {
+    "id": "q-beedle-tale",
+    "difficulty": "hard",
+    "question": "Which of these is one of the Tales of Beedle the Bard?",
+    "options": [
+      "The Fountain of Fair Fortune",
+      "The Last Unicorn of Avalon",
+      "The Goblin's Bargain",
+      "The Witch Who Lost Her Shadow"
+    ],
+    "answer": 0,
+    "continuity": "canon",
+    "related": [
+      "tales-of-beedle-the-bard"
+    ]
+  },
+  {
+    "id": "q-fb-dates",
+    "difficulty": "hard",
+    "question": "In what year is the third Fantastic Beasts film set?",
+    "options": [
+      "1927",
+      "1939",
+      "1932",
+      "1945"
+    ],
+    "answer": 2,
+    "continuity": "canon",
+    "related": [
+      "secrets-of-dumbledore"
+    ]
+  },
+  {
+    "id": "q-grindelwald-duel",
+    "difficulty": "hard",
+    "question": "In what year did Dumbledore defeat Grindelwald?",
+    "options": [
+      "1945",
+      "1932",
+      "1939",
+      "1956"
+    ],
+    "answer": 0,
+    "explanation": "It is on his Chocolate Frog card.",
+    "continuity": "canon",
+    "related": [
+      "gellert-grindelwald"
+    ]
+  },
+  {
+    "id": "q-scabbers",
+    "difficulty": "medium",
+    "question": "Who is Ron's rat Scabbers really?",
+    "options": [
+      "Sirius Black",
+      "Peter Pettigrew",
+      "Barty Crouch Jr.",
+      "Regulus Black"
+    ],
+    "answer": 1,
+    "continuity": "canon",
+    "related": [
+      "peter-pettigrew"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "q-prince",
+    "difficulty": "medium",
+    "question": "Who is the Half-Blood Prince?",
+    "options": [
+      "Tom Riddle",
+      "Severus Snape",
+      "James Potter",
+      "Horace Slughorn"
+    ],
+    "answer": 1,
+    "explanation": "His mother's surname was Prince.",
+    "continuity": "canon",
+    "related": [
+      "severus-snape"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "q-moody-impostor",
+    "difficulty": "medium",
+    "question": "Who impersonates Moody for a whole year?",
+    "options": [
+      "Peter Pettigrew",
+      "Lucius Malfoy",
+      "Barty Crouch Jr.",
+      "Regulus Black"
+    ],
+    "answer": 2,
+    "continuity": "canon",
+    "related": [
+      "barty-crouch-jr"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "q-rab",
+    "difficulty": "hard",
+    "question": "Who is R.A.B.?",
+    "options": [
+      "Rubeus A. Bones",
+      "Regulus Arcturus Black",
+      "Rodolphus A. Black",
+      "Rufus A. Bagman"
+    ],
+    "answer": 1,
+    "continuity": "canon",
+    "related": [
+      "regulus-black"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "q-nagini-kill",
+    "difficulty": "medium",
+    "question": "Who kills Nagini?",
+    "options": [
+      "Ron Weasley",
+      "Harry Potter",
+      "Severus Snape",
+      "Neville Longbottom"
+    ],
+    "answer": 3,
+    "continuity": "canon",
+    "related": [
+      "neville-longbottom"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "q-ring-horcrux",
+    "difficulty": "hard",
+    "question": "Which object destroys most of the Horcruxes, directly or indirectly?",
+    "options": [
+      "Basilisk venom",
+      "The Elder Wand",
+      "Dragon fire",
+      "Phoenix tears"
+    ],
+    "answer": 0,
+    "explanation": "The fangs, and the sword that absorbed the venom.",
+    "continuity": "canon",
+    "related": [
+      "horcrux",
+      "basilisk"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "q-delphi",
+    "difficulty": "hard",
+    "question": "Who are Delphi's parents in Cursed Child?",
+    "options": [
+      "Lucius and Narcissa",
+      "Barty Crouch Jr. and Rita Skeeter",
+      "Voldemort and Bellatrix",
+      "Grindelwald and Queenie"
+    ],
+    "answer": 2,
+    "continuity": "canon",
+    "related": [
+      "delphini"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "q-killer-dumbledore",
+    "difficulty": "easy",
+    "question": "Who kills Dumbledore?",
+    "options": [
+      "Draco Malfoy",
+      "Lord Voldemort",
+      "Bellatrix Lestrange",
+      "Severus Snape"
+    ],
+    "answer": 3,
+    "continuity": "canon",
+    "related": [
+      "severus-snape"
+    ],
+    "spoiler": true
+  }
+]

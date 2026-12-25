@@ -3,13 +3,13 @@ import * as m from './motifs.mjs';
 const { at, box, dark, glow, many, orb } = m;
 
 /* ---------- Emblemas: estandarte con motivo propio (no son insignias oficiales) ---------- */
-const banner = (c, mark, trim = '#d9b14a') =>
+export const banner = (c, mark, trim = '#d9b14a') =>
   line('M64 62 H336', 12, '#6a4a2c') + mirror(orb(58, 62, 12, trim)) + wash('M88 66 H312 V286 L200 352 L88 286Z', c, 3) + line('M102 80 H298 V278 L200 336 L102 278Z', 4, trim, 'filter="url(#ink)"') + dark('M250 66 H312 V286 L250 322Z', 0.22) + at(mark, 200, 188, 0.62);
 const roundel = (c, mark, trim = '#c9cdd0') => orb(200, 200, 142, shade(c, -0.25), 3) + orb(200, 200, 126, c, 2.4) + `<circle cx="200" cy="200" r="134" fill="none" stroke="${trim}" stroke-width="7" filter="url(#ink)"/>` + dark('M250 86 C330 130 336 270 250 316 C290 240 290 160 250 86Z', 0.25) + at(mark, 200, 200, 0.62);
 const L = '#efe6d0';
 const wings = (c) => mirror(wash('M190 220 C150 200 120 150 62 110 C66 140 78 156 92 168 C80 168 74 166 66 164 C80 192 100 204 120 210 C112 214 106 214 98 214 C120 244 160 252 190 250Z', c, 2.6));
 const hexStar = (c) => [0, 60, 120].map((a) => `<rect x="186" y="80" width="28" height="240" fill="${c}" stroke="${INK}" stroke-width="2.4" transform="rotate(${a} 200 200)"/>`).join('') + orb(200, 200, 46, c);
-const skull = (c) => wash('M200 90 C130 90 104 140 112 196 C116 224 134 236 146 246 V290 H254 V246 C266 236 284 224 288 196 C296 140 270 90 200 90Z', c, 3) + mirror(ell(164, 188, 26, 28, INK)) + p('M200 214 l-14 26 h28Z', INK) + line('M176 262 V290 M200 262 V290 M224 262 V290', 5);
+export const skull = (c) => wash('M200 90 C130 90 104 140 112 196 C116 224 134 236 146 246 V290 H254 V246 C266 236 284 224 288 196 C296 140 270 90 200 90Z', c, 3) + mirror(ell(164, 188, 26, 28, INK)) + p('M200 214 l-14 26 h28Z', INK) + line('M176 262 V290 M200 262 V290 M224 262 V290', 5);
 
 export const emblems = {
   'lord-of-the-rings': {

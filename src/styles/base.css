@@ -337,6 +337,8 @@ ul { list-style: none; margin: 0; padding: 0; }
 .picker-lord-of-the-rings:not(.is-disabled) { border-color: #d9b35a; }
 .picker-lord-of-the-rings .picker-name { font-family: 'Iowan Old Style', Palatino, Georgia, serif; }
 .picker-star-wars { border-color: #3fd4ff; }
+.picker-harry-potter:not(.is-disabled) { border-color: #b0343a; }
+.picker-harry-potter .picker-name { font-family: 'Hoefler Text', Baskerville, Georgia, serif; font-style: italic; }
 
 /* ---------- Varios ---------- */
 .empty { color: var(--text-dim); text-align: center; padding: 40px 0; }

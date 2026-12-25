@@ -1,0 +1,794 @@
+[
+  {
+    "id": "hogwarts-founded",
+    "year": 990,
+    "order": 1,
+    "title": "Hogwarts is founded",
+    "description": "Gryffindor, Hufflepuff, Ravenclaw and Slytherin open a school in a hidden castle in Scotland.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "chamber-of-secrets-book"
+    ],
+    "needsReview": true,
+    "reviewNote": "The books only say \"over a thousand years ago\". 990 is an approximation."
+  },
+  {
+    "id": "triwizard-first",
+    "year": 1294,
+    "order": 2,
+    "title": "The first Triwizard Tournament",
+    "description": "The three great schools of Europe begin a friendly competition every five years.",
+    "continuity": "canon",
+    "importance": "minor",
+    "works": [
+      "goblet-of-fire-book"
+    ],
+    "needsReview": true,
+    "reviewNote": "Goblet of Fire says \"some seven hundred years ago\"; 1294 is that figure counted back."
+  },
+  {
+    "id": "nick-beheaded",
+    "year": 1492,
+    "order": 3,
+    "title": "Sir Nicholas is almost beheaded",
+    "description": "Forty-five blows with a blunt axe turn a nobleman into the ghost of Gryffindor Tower.",
+    "continuity": "canon",
+    "importance": "minor",
+    "works": [
+      "chamber-of-secrets-book"
+    ],
+    "characters": [
+      "nearly-headless-nick"
+    ]
+  },
+  {
+    "id": "statute-signed",
+    "year": 1692,
+    "order": 4,
+    "title": "The wizarding world goes into hiding",
+    "description": "The International Statute of Secrecy, signed in 1689, comes fully into force.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "quidditch-through-the-ages"
+    ]
+  },
+  {
+    "id": "ministry-founded",
+    "year": 1707,
+    "order": 5,
+    "title": "The Ministry of Magic is created",
+    "description": "Ulick Gamp becomes the first Minister for Magic.",
+    "continuity": "canon",
+    "importance": "minor",
+    "needsReview": true,
+    "reviewNote": "Some timelines give 1700 or simply \"the early 18th century\"."
+  },
+  {
+    "id": "triwizard-suspended",
+    "year": 1792,
+    "order": 6,
+    "title": "The Triwizard Tournament goes wrong",
+    "description": "A cockatrice escapes and injures the judges. The tournament will not be held again for two centuries.",
+    "continuity": "canon",
+    "importance": "minor",
+    "works": [
+      "goblet-of-fire-book"
+    ]
+  },
+  {
+    "id": "dumbledore-born",
+    "year": 1881,
+    "order": 7,
+    "title": "Albus Dumbledore is born",
+    "description": "The eldest of three children, in a family that will not have an easy life.",
+    "continuity": "canon",
+    "importance": "minor",
+    "works": [
+      "deathly-hallows-book"
+    ],
+    "characters": [
+      "albus-dumbledore"
+    ]
+  },
+  {
+    "id": "legacy-rebellion",
+    "year": 1890,
+    "order": 8,
+    "title": "The goblin rebellion",
+    "description": "In the game Hogwarts Legacy, a new fifth-year student uncovers an ancient magic while a goblin leads a revolt.",
+    "continuity": "non-canon",
+    "importance": "minor",
+    "works": [
+      "hogwarts-legacy"
+    ],
+    "era": "statute-era"
+  },
+  {
+    "id": "dumbledore-meets-grindelwald",
+    "year": 1899,
+    "order": 9,
+    "title": "Two brilliant young men meet",
+    "description": "Dumbledore and Grindelwald plan a new world together for one summer, until a duel ends with the death of Ariana.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "deathly-hallows-book"
+    ],
+    "characters": [
+      "albus-dumbledore",
+      "gellert-grindelwald",
+      "ariana-dumbledore",
+      "aberforth-dumbledore"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "newt-in-new-york",
+    "year": 1926,
+    "order": 10,
+    "title": "Newt Scamander arrives in New York",
+    "description": "A suitcase is swapped, a Niffler escapes and the American wizards discover something much worse on the loose.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "fantastic-beasts"
+    ],
+    "characters": [
+      "newt-scamander",
+      "tina-goldstein",
+      "queenie-goldstein",
+      "jacob-kowalski"
+    ]
+  },
+  {
+    "id": "riddle-born",
+    "year": 1926,
+    "order": 11,
+    "title": "Tom Riddle is born",
+    "description": "On December 31, in a London orphanage, a dying young witch names her son after his father.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "half-blood-prince-book"
+    ],
+    "characters": [
+      "merope-gaunt",
+      "lord-voldemort"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "paris-rally",
+    "year": 1927,
+    "order": 12,
+    "title": "Grindelwald gathers his followers",
+    "description": "A speech in a Paris cemetery divides the wizarding world, and a family, in two.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "crimes-of-grindelwald"
+    ],
+    "characters": [
+      "gellert-grindelwald",
+      "newt-scamander",
+      "leta-lestrange",
+      "queenie-goldstein"
+    ]
+  },
+  {
+    "id": "bhutan-election",
+    "year": 1932,
+    "order": 13,
+    "title": "An election in the mountains",
+    "description": "The leaders of the wizarding world meet in Bhutan to choose their Supreme Mugwump, and Grindelwald wants the post.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "secrets-of-dumbledore"
+    ],
+    "characters": [
+      "gellert-grindelwald",
+      "albus-dumbledore",
+      "newt-scamander"
+    ]
+  },
+  {
+    "id": "riddle-at-hogwarts",
+    "year": 1938,
+    "order": 14,
+    "title": "Tom Riddle enters Hogwarts",
+    "description": "Dumbledore visits an orphanage to deliver a letter and finds a boy who already knows how to hurt people.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "half-blood-prince",
+      "half-blood-prince-book"
+    ],
+    "characters": [
+      "lord-voldemort",
+      "albus-dumbledore"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "chamber-opened-first",
+    "year": 1943,
+    "order": 15,
+    "title": "The Chamber is opened for the first time",
+    "description": "A student dies and the wrong person is blamed: Hagrid is expelled.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "chamber-of-secrets",
+      "chamber-of-secrets-book"
+    ],
+    "characters": [
+      "rubeus-hagrid",
+      "moaning-myrtle",
+      "lord-voldemort"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "dumbledore-defeats-grindelwald",
+    "year": 1945,
+    "order": 16,
+    "title": "Dumbledore defeats Grindelwald",
+    "description": "The duel that ends the war in Europe becomes the most famous in history.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "philosophers-stone-book",
+      "deathly-hallows-book"
+    ],
+    "characters": [
+      "albus-dumbledore",
+      "gellert-grindelwald"
+    ]
+  },
+  {
+    "id": "first-war-begins",
+    "year": 1970,
+    "order": 17,
+    "title": "The First Wizarding War begins",
+    "description": "A wizard who calls himself Lord Voldemort starts recruiting followers. Eleven years of terror follow.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "philosophers-stone-book"
+    ],
+    "characters": [
+      "lord-voldemort"
+    ]
+  },
+  {
+    "id": "marauders-start",
+    "year": 1971,
+    "order": 18,
+    "title": "Six first-years on the same train",
+    "description": "James, Sirius, Remus, Peter, Lily and Severus begin Hogwarts in the same year.",
+    "continuity": "canon",
+    "importance": "minor",
+    "works": [
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "characters": [
+      "james-potter",
+      "sirius-black",
+      "remus-lupin",
+      "peter-pettigrew",
+      "lily-potter",
+      "severus-snape"
+    ]
+  },
+  {
+    "id": "regulus-dies",
+    "year": 1979,
+    "order": 19,
+    "title": "Regulus Black changes sides",
+    "description": "He steals a locket from Voldemort at the cost of his life, and nobody finds out for almost twenty years.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "deathly-hallows-book"
+    ],
+    "characters": [
+      "regulus-black",
+      "kreacher"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "prophecy-made",
+    "year": 1980,
+    "order": 20,
+    "title": "A prophecy in a pub",
+    "description": "Trelawney foretells the birth of the one with the power to defeat the Dark Lord. Someone is listening at the door.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book"
+    ],
+    "characters": [
+      "sybill-trelawney",
+      "albus-dumbledore",
+      "severus-snape"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "harry-born",
+    "year": 1980,
+    "order": 21,
+    "title": "Harry Potter is born",
+    "description": "July 31. The day before, another boy was born: Neville Longbottom.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "order-of-the-phoenix-book"
+    ],
+    "characters": [
+      "harry-potter",
+      "james-potter",
+      "lily-potter",
+      "neville-longbottom"
+    ]
+  },
+  {
+    "id": "night-in-godrics-hollow",
+    "year": 1981,
+    "order": 22,
+    "title": "The night in Godric's Hollow",
+    "description": "On October 31, Voldemort kills James and Lily Potter, but his curse fails against their baby son. The war ends overnight.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "harry-potter-series"
+    ],
+    "characters": [
+      "lord-voldemort",
+      "james-potter",
+      "lily-potter",
+      "harry-potter"
+    ]
+  },
+  {
+    "id": "sirius-to-azkaban",
+    "year": 1981,
+    "order": 23,
+    "title": "Sirius Black is sent to Azkaban",
+    "description": "He is accused of betraying the Potters and of killing thirteen people with a single curse.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book"
+    ],
+    "characters": [
+      "sirius-black",
+      "peter-pettigrew"
+    ]
+  },
+  {
+    "id": "letters-from-no-one",
+    "year": 1991,
+    "order": 24,
+    "title": "The letters from no one",
+    "description": "Hundreds of letters arrive at Privet Drive until a giant knocks down the door to deliver one in person.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "harry-potter-series"
+    ],
+    "characters": [
+      "harry-potter",
+      "rubeus-hagrid",
+      "vernon-dursley"
+    ]
+  },
+  {
+    "id": "harry-sorted",
+    "year": 1991,
+    "order": 25,
+    "title": "Harry is sorted into Gryffindor",
+    "description": "September 1, 1991: a train, a new friend, and a hat that has its doubts.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "harry-potter-series"
+    ],
+    "characters": [
+      "harry-potter",
+      "ron-weasley",
+      "hermione-granger",
+      "draco-malfoy"
+    ]
+  },
+  {
+    "id": "defence-of-the-stone",
+    "year": 1992,
+    "order": 26,
+    "title": "Beneath the trapdoor",
+    "description": "Harry, Ron and Hermione pass seven protections, and Harry faces Quirrell and what he hides under his turban.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "harry-potter-series"
+    ],
+    "characters": [
+      "harry-potter",
+      "ron-weasley",
+      "hermione-granger",
+      "quirinus-quirrell",
+      "lord-voldemort"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "chamber-reopened",
+    "year": 1992,
+    "order": 27,
+    "title": "\"The Chamber of Secrets has been opened\"",
+    "description": "A message on the wall and a petrified cat on Halloween night.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "chamber-of-secrets",
+      "chamber-of-secrets-book"
+    ],
+    "characters": [
+      "argus-filch",
+      "harry-potter",
+      "ron-weasley",
+      "hermione-granger"
+    ]
+  },
+  {
+    "id": "basilisk-killed",
+    "year": 1993,
+    "order": 28,
+    "title": "Harry kills the basilisk",
+    "description": "With a sword from a hat and the help of a phoenix, he saves Ginny and destroys Riddle's diary.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "chamber-of-secrets",
+      "chamber-of-secrets-book"
+    ],
+    "characters": [
+      "harry-potter",
+      "ginny-weasley",
+      "fawkes",
+      "gilderoy-lockhart"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "sirius-escapes",
+    "year": 1993,
+    "order": 29,
+    "title": "Sirius Black escapes from Azkaban",
+    "description": "The first person ever to do it. The Ministry sends Dementors to guard Hogwarts.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book"
+    ],
+    "characters": [
+      "sirius-black",
+      "cornelius-fudge"
+    ]
+  },
+  {
+    "id": "shrieking-shack-truth",
+    "year": 1994,
+    "order": 30,
+    "title": "The truth in the Shrieking Shack",
+    "description": "Sirius is innocent, the traitor is alive, and there are three hours to go back and put things right.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book"
+    ],
+    "characters": [
+      "sirius-black",
+      "remus-lupin",
+      "peter-pettigrew",
+      "harry-potter",
+      "hermione-granger",
+      "buckbeak"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "quidditch-world-cup",
+    "year": 1994,
+    "order": 31,
+    "title": "The Quidditch World Cup",
+    "description": "Ireland beats Bulgaria even though Krum catches the Snitch. That night, the Dark Mark appears in the sky.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "goblet-of-fire",
+      "goblet-of-fire-book"
+    ],
+    "characters": [
+      "viktor-krum",
+      "harry-potter",
+      "arthur-weasley"
+    ]
+  },
+  {
+    "id": "four-champions",
+    "year": 1994,
+    "order": 32,
+    "title": "Four names come out of the Goblet",
+    "description": "There should have been three champions.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "goblet-of-fire",
+      "goblet-of-fire-book"
+    ],
+    "characters": [
+      "harry-potter",
+      "cedric-diggory",
+      "fleur-delacour",
+      "viktor-krum"
+    ]
+  },
+  {
+    "id": "voldemort-returns",
+    "year": 1995,
+    "order": 33,
+    "title": "Voldemort returns",
+    "description": "In the graveyard of Little Hangleton, Cedric is killed and the Dark Lord regains his body.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "goblet-of-fire",
+      "goblet-of-fire-book"
+    ],
+    "characters": [
+      "lord-voldemort",
+      "harry-potter",
+      "cedric-diggory",
+      "peter-pettigrew"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "da-founded",
+    "year": 1995,
+    "order": 34,
+    "title": "Dumbledore's Army is formed",
+    "description": "At a meeting in the Hog's Head, a group of students asks Harry to teach them to defend themselves.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book"
+    ],
+    "characters": [
+      "harry-potter",
+      "hermione-granger",
+      "ron-weasley",
+      "neville-longbottom",
+      "luna-lovegood",
+      "ginny-weasley"
+    ]
+  },
+  {
+    "id": "weasley-twins-leave",
+    "year": 1996,
+    "order": 35,
+    "title": "The twins leave school in style",
+    "description": "Fred and George say goodbye to Umbridge with fireworks, a swamp and two brooms.",
+    "continuity": "canon",
+    "importance": "minor",
+    "works": [
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book"
+    ],
+    "characters": [
+      "fred-weasley",
+      "george-weasley",
+      "dolores-umbridge"
+    ]
+  },
+  {
+    "id": "department-of-mysteries",
+    "year": 1996,
+    "order": 36,
+    "title": "The battle at the Department of Mysteries",
+    "description": "Six students against a dozen Death Eaters. Sirius dies, and the Ministry finally admits that Voldemort is back.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book"
+    ],
+    "characters": [
+      "harry-potter",
+      "sirius-black",
+      "bellatrix-lestrange",
+      "albus-dumbledore",
+      "lord-voldemort"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "astronomy-tower",
+    "year": 1997,
+    "order": 37,
+    "title": "The Astronomy Tower",
+    "description": "Death Eaters enter the castle, Draco lowers his wand and Snape kills Dumbledore.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "half-blood-prince",
+      "half-blood-prince-book"
+    ],
+    "characters": [
+      "albus-dumbledore",
+      "severus-snape",
+      "draco-malfoy",
+      "harry-potter"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "seven-potters",
+    "year": 1997,
+    "order": 38,
+    "title": "The seven Potters",
+    "description": "Six friends drink Polyjuice Potion so that Harry can leave Privet Drive alive. Not everyone arrives.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "deathly-hallows-part-1",
+      "deathly-hallows-book"
+    ],
+    "characters": [
+      "harry-potter",
+      "alastor-moody",
+      "hedwig",
+      "george-weasley"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "ministry-falls",
+    "year": 1997,
+    "order": 39,
+    "title": "The Ministry falls",
+    "description": "The news interrupts Bill and Fleur's wedding, and the trio goes on the run.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "deathly-hallows-part-1",
+      "deathly-hallows-book"
+    ],
+    "characters": [
+      "kingsley-shacklebolt",
+      "bill-weasley",
+      "fleur-delacour",
+      "harry-potter"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "escape-from-malfoy-manor",
+    "year": 1998,
+    "order": 40,
+    "title": "Escape from Malfoy Manor",
+    "description": "Dobby appears in the cellar and gets everyone out, but does not survive.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "deathly-hallows-part-1",
+      "deathly-hallows-book"
+    ],
+    "characters": [
+      "dobby",
+      "harry-potter",
+      "bellatrix-lestrange",
+      "hermione-granger"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "battle-of-hogwarts",
+    "year": 1998,
+    "order": 41,
+    "title": "The Battle of Hogwarts",
+    "description": "On May 2, 1998, both sides meet at the school. It is the last battle of the war.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "characters": [
+      "harry-potter",
+      "lord-voldemort",
+      "minerva-mcgonagall",
+      "neville-longbottom"
+    ]
+  },
+  {
+    "id": "voldemort-falls",
+    "year": 1998,
+    "order": 42,
+    "title": "The fall of Voldemort",
+    "description": "Harry returns from death, Neville kills Nagini and Voldemort's last curse turns against him.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "characters": [
+      "harry-potter",
+      "lord-voldemort",
+      "neville-longbottom",
+      "nagini",
+      "molly-weasley"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "nineteen-years-later",
+    "year": 2017,
+    "order": 43,
+    "title": "Nineteen years later",
+    "description": "On platform nine and three-quarters, Harry and Ginny see their children off to school.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "cursed-child"
+    ],
+    "characters": [
+      "harry-potter",
+      "ginny-weasley",
+      "ron-weasley",
+      "hermione-granger",
+      "albus-severus-potter"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "time-turner-affair",
+    "year": 2020,
+    "order": 44,
+    "title": "Albus and Scorpius travel in time",
+    "description": "They try to save Cedric Diggory and discover how fragile the present is.",
+    "continuity": "canon",
+    "importance": "major",
+    "works": [
+      "cursed-child"
+    ],
+    "characters": [
+      "albus-severus-potter",
+      "scorpius-malfoy",
+      "delphini"
+    ],
+    "spoiler": true
+  }
+]

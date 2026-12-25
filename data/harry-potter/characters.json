@@ -1,0 +1,1877 @@
+[
+  {
+    "id": "harry-potter",
+    "name": "Harry Potter",
+    "species": "Wizard",
+    "homeworld": "privet-drive",
+    "affiliations": [
+      "gryffindor",
+      "dumbledores-army"
+    ],
+    "role": "The Boy Who Lived",
+    "born": 1980,
+    "continuity": "canon",
+    "summary": "An orphan raised by relatives who hide the truth from him: he is a wizard, and the only person known to have survived the Killing Curse.",
+    "spoilerSummary": "Harry carries a fragment of Voldemort's soul. He lets himself be killed to destroy it, returns and defeats Voldemort. He later becomes an Auror and marries Ginny.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series",
+      "cursed-child"
+    ],
+    "forceSensitive": true,
+    "aliases": [
+      "The Boy Who Lived"
+    ],
+    "spoilerAliases": [
+      "The Chosen One"
+    ]
+  },
+  {
+    "id": "ron-weasley",
+    "name": "Ron Weasley",
+    "species": "Wizard",
+    "homeworld": "the-burrow",
+    "affiliations": [
+      "gryffindor",
+      "dumbledores-army"
+    ],
+    "role": "Harry's best friend",
+    "born": 1980,
+    "continuity": "canon",
+    "summary": "The youngest Weasley son: funny, loyal, brilliant at chess and tired of hand-me-downs.",
+    "spoilerSummary": "He leaves his friends during the hunt for the Horcruxes, comes back and destroys the locket. He marries Hermione.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series",
+      "cursed-child"
+    ],
+    "forceSensitive": true,
+    "aliases": [
+      "Ronald Bilius Weasley"
+    ]
+  },
+  {
+    "id": "hermione-granger",
+    "name": "Hermione Granger",
+    "species": "Witch",
+    "affiliations": [
+      "gryffindor",
+      "dumbledores-army"
+    ],
+    "role": "The brightest witch of her age",
+    "born": 1979,
+    "continuity": "canon",
+    "summary": "The daughter of two dentists, who arrives at Hogwarts having already read all the books, and who saves her friends more often than they would admit.",
+    "spoilerSummary": "She changes her parents' memories to protect them, is tortured at Malfoy Manor and helps win the war. She marries Ron and becomes Minister for Magic in Cursed Child.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series",
+      "cursed-child"
+    ],
+    "forceSensitive": true
+  },
+  {
+    "id": "albus-dumbledore",
+    "name": "Albus Dumbledore",
+    "species": "Wizard",
+    "homeworld": "hogwarts-castle",
+    "affiliations": [
+      "gryffindor",
+      "the-order",
+      "wizengamot"
+    ],
+    "role": "Headmaster of Hogwarts",
+    "born": 1881,
+    "continuity": "canon",
+    "summary": "Headmaster of Hogwarts and the only wizard Voldemort ever feared, with a taste for sherbet lemons and half-answers.",
+    "spoilerSummary": "He was dying from a curse and arranged his own death at Snape's hands. In his youth he loved Grindelwald and shared his dream of power, until it cost his sister her life.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series",
+      "crimes-of-grindelwald",
+      "secrets-of-dumbledore",
+      "cursed-child",
+      "tales-of-beedle-the-bard"
+    ],
+    "aliases": [
+      "Albus Percival Wulfric Brian Dumbledore"
+    ]
+  },
+  {
+    "id": "severus-snape",
+    "name": "Severus Snape",
+    "species": "Wizard",
+    "homeworld": "spinners-end",
+    "affiliations": [
+      "slytherin",
+      "the-order"
+    ],
+    "role": "Potions Master",
+    "born": 1960,
+    "continuity": "canon",
+    "summary": "The cold and sarcastic Potions teacher, head of Slytherin, who seems to hate Harry from the first class.",
+    "spoilerSummary": "Once a Death Eater, he turned spy after Voldemort targeted Lily, whom he had loved since childhood. He killed Dumbledore at Dumbledore's own request and protected Harry to the end.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series",
+      "cursed-child",
+      "hogwarts-mystery"
+    ],
+    "spoilerAliases": [
+      "The Half-Blood Prince"
+    ]
+  },
+  {
+    "id": "rubeus-hagrid",
+    "name": "Rubeus Hagrid",
+    "species": "Half-giant",
+    "homeworld": "hagrids-hut",
+    "affiliations": [
+      "gryffindor",
+      "the-order"
+    ],
+    "role": "Keeper of Keys and Grounds",
+    "born": 1928,
+    "continuity": "canon",
+    "summary": "The enormous, tender-hearted gamekeeper who brings Harry his letter and never met a monster he did not want to adopt.",
+    "spoilerSummary": "He was expelled in 1943 for a crime committed by Tom Riddle. He carries Harry's body back to the castle in the final battle.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series",
+      "cursed-child",
+      "hogwarts-mystery"
+    ]
+  },
+  {
+    "id": "minerva-mcgonagall",
+    "name": "Minerva McGonagall",
+    "species": "Witch",
+    "homeworld": "hogwarts-castle",
+    "affiliations": [
+      "gryffindor",
+      "the-order"
+    ],
+    "role": "Head of Gryffindor",
+    "born": 1935,
+    "continuity": "canon",
+    "summary": "Transfiguration teacher, deputy headmistress and an Animagus who can turn into a tabby cat. Strict, fair and secretly mad about Quidditch.",
+    "spoilerSummary": "She leads the defence of the castle in the Battle of Hogwarts and becomes headmistress.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series",
+      "cursed-child",
+      "hogwarts-mystery",
+      "crimes-of-grindelwald"
+    ],
+    "needsReview": true,
+    "reviewNote": "Her birth year follows the older official material; the Fantastic Beasts films show her teaching in 1927, which contradicts it."
+  },
+  {
+    "id": "lord-voldemort",
+    "name": "Lord Voldemort",
+    "species": "Wizard",
+    "affiliations": [
+      "slytherin",
+      "death-eaters"
+    ],
+    "role": "The Dark Lord",
+    "born": 1926,
+    "continuity": "canon",
+    "summary": "The dark wizard whose name people are still afraid to say. He vanished the night he tried to kill Harry.",
+    "spoilerSummary": "Born Tom Riddle, the last heir of Slytherin, he split his soul into Horcruxes to escape death. His own rebounding curse kills him in 1998.",
+    "appearsIn": [
+      "philosophers-stone-book",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix-book",
+      "half-blood-prince-book",
+      "deathly-hallows-book",
+      "philosophers-stone",
+      "chamber-of-secrets",
+      "goblet-of-fire",
+      "order-of-the-phoenix",
+      "half-blood-prince",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "harry-potter-series",
+      "cursed-child"
+    ],
+    "aliases": [
+      "You-Know-Who",
+      "He Who Must Not Be Named"
+    ],
+    "spoilerAliases": [
+      "Tom Marvolo Riddle"
+    ]
+  },
+  {
+    "id": "ginny-weasley",
+    "name": "Ginny Weasley",
+    "species": "Witch",
+    "homeworld": "the-burrow",
+    "affiliations": [
+      "gryffindor",
+      "dumbledores-army"
+    ],
+    "role": "The youngest Weasley",
+    "born": 1981,
+    "continuity": "canon",
+    "summary": "The only girl among seven siblings, shy at first and then one of the toughest people in the castle.",
+    "spoilerSummary": "She was possessed by Riddle's diary in her first year. She marries Harry and plays professional Quidditch.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series",
+      "cursed-child"
+    ],
+    "forceSensitive": true
+  },
+  {
+    "id": "neville-longbottom",
+    "name": "Neville Longbottom",
+    "species": "Wizard",
+    "affiliations": [
+      "gryffindor",
+      "dumbledores-army"
+    ],
+    "role": "Herbology enthusiast",
+    "born": 1980,
+    "continuity": "canon",
+    "summary": "A clumsy, forgetful boy raised by a fearsome grandmother, who turns out to have more courage than almost anyone.",
+    "spoilerSummary": "The prophecy could have meant him instead of Harry. He leads the resistance at Hogwarts and kills Nagini with the sword of Gryffindor.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series"
+    ],
+    "forceSensitive": true
+  },
+  {
+    "id": "luna-lovegood",
+    "name": "Luna Lovegood",
+    "species": "Witch",
+    "affiliations": [
+      "ravenclaw",
+      "dumbledores-army"
+    ],
+    "role": "A Ravenclaw apart",
+    "born": 1981,
+    "continuity": "canon",
+    "summary": "Dreamy, honest and unbothered by what anyone thinks, she believes in creatures nobody else has seen.",
+    "spoilerSummary": "She is imprisoned at Malfoy Manor during the war and fights in the Battle of Hogwarts.",
+    "appearsIn": [
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "forceSensitive": true
+  },
+  {
+    "id": "draco-malfoy",
+    "name": "Draco Malfoy",
+    "species": "Wizard",
+    "homeworld": "malfoy-manor",
+    "affiliations": [
+      "slytherin",
+      "inquisitorial-squad"
+    ],
+    "role": "Harry's rival at school",
+    "born": 1980,
+    "continuity": "canon",
+    "summary": "Rich, arrogant and proud of his pure blood, he is Harry's rival from the first train ride.",
+    "spoilerSummary": "Voldemort orders him to kill Dumbledore and he cannot do it. He becomes the unknowing master of the Elder Wand.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series",
+      "cursed-child"
+    ],
+    "forceSensitive": true
+  },
+  {
+    "id": "sirius-black",
+    "name": "Sirius Black",
+    "species": "Wizard",
+    "homeworld": "grimmauld-place",
+    "affiliations": [
+      "gryffindor",
+      "the-order",
+      "marauders"
+    ],
+    "role": "Fugitive",
+    "born": 1959,
+    "continuity": "canon",
+    "summary": "A prisoner who does what nobody had ever done: escape from Azkaban. He was the best friend of Harry's father.",
+    "spoilerSummary": "Harry's godfather, and innocent of the crime that sent him to prison. He dies at the Department of Mysteries, killed by his cousin Bellatrix.",
+    "appearsIn": [
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "spoilerAliases": [
+      "Padfoot",
+      "Snuffles"
+    ]
+  },
+  {
+    "id": "remus-lupin",
+    "name": "Remus Lupin",
+    "species": "Wizard",
+    "affiliations": [
+      "gryffindor",
+      "the-order",
+      "marauders"
+    ],
+    "role": "Defence teacher",
+    "born": 1960,
+    "continuity": "canon",
+    "summary": "A tired, kind man in patched robes, and the best Defence Against the Dark Arts teacher Harry ever has.",
+    "spoilerSummary": "He is a werewolf, bitten as a child. He marries Tonks, and both die in the Battle of Hogwarts.",
+    "appearsIn": [
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "spoilerAliases": [
+      "Moony"
+    ]
+  },
+  {
+    "id": "peter-pettigrew",
+    "name": "Peter Pettigrew",
+    "species": "Wizard",
+    "affiliations": [
+      "gryffindor",
+      "marauders"
+    ],
+    "role": "The Marauders' fourth friend",
+    "born": 1960,
+    "continuity": "canon",
+    "summary": "The small, anxious friend who followed James and Sirius everywhere at school. Remembered as a hero of the first war.",
+    "spoilerSummary": "He betrayed the Potters, framed Sirius and lived for twelve years as Ron's rat Scabbers. He later brings Voldemort back.",
+    "appearsIn": [
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "spoilerAliases": [
+      "Wormtail",
+      "Scabbers"
+    ]
+  },
+  {
+    "id": "james-potter",
+    "name": "James Potter",
+    "species": "Wizard",
+    "homeworld": "godrics-hollow",
+    "affiliations": [
+      "gryffindor",
+      "the-order",
+      "marauders"
+    ],
+    "role": "Harry's father",
+    "born": 1960,
+    "continuity": "canon",
+    "summary": "A talented, cocky Gryffindor who grew up to fight Voldemort. He died protecting his family.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "spoilerAliases": [
+      "Prongs"
+    ],
+    "died": 1981
+  },
+  {
+    "id": "lily-potter",
+    "name": "Lily Potter",
+    "species": "Witch",
+    "homeworld": "godrics-hollow",
+    "affiliations": [
+      "gryffindor",
+      "the-order"
+    ],
+    "role": "Harry's mother",
+    "born": 1960,
+    "continuity": "canon",
+    "summary": "A gifted Muggle-born witch, remembered for her kindness and her green eyes. She died saving her son.",
+    "spoilerSummary": "Her sacrifice gave Harry the protection that broke Voldemort. She was Snape's first friend and the love of his life.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "aliases": [
+      "Lily Evans"
+    ],
+    "died": 1981
+  },
+  {
+    "id": "arthur-weasley",
+    "name": "Arthur Weasley",
+    "species": "Wizard",
+    "homeworld": "the-burrow",
+    "affiliations": [
+      "gryffindor",
+      "the-order",
+      "ministry-of-magic"
+    ],
+    "role": "Ministry employee",
+    "born": 1950,
+    "continuity": "canon",
+    "summary": "Head of the family and of a tiny Ministry office, fascinated by plugs, batteries and everything Muggle.",
+    "spoilerSummary": "He survives an attack by Nagini at the Department of Mysteries.",
+    "appearsIn": [
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ]
+  },
+  {
+    "id": "molly-weasley",
+    "name": "Molly Weasley",
+    "species": "Witch",
+    "homeworld": "the-burrow",
+    "affiliations": [
+      "gryffindor",
+      "the-order"
+    ],
+    "role": "Mother of seven",
+    "born": 1949,
+    "continuity": "canon",
+    "summary": "Mother of seven, excellent cook and author of the loudest Howlers in Britain. She treats Harry as one of her own.",
+    "spoilerSummary": "She kills Bellatrix in the Battle of Hogwarts.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series"
+    ]
+  },
+  {
+    "id": "fred-weasley",
+    "name": "Fred Weasley",
+    "species": "Wizard",
+    "homeworld": "the-burrow",
+    "affiliations": [
+      "gryffindor",
+      "dumbledores-army"
+    ],
+    "role": "Half of the Weasley twins",
+    "born": 1978,
+    "continuity": "canon",
+    "summary": "With his twin George, the best customer and best competitor of every joke shop in the wizarding world.",
+    "spoilerSummary": "He dies in the Battle of Hogwarts.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series"
+    ],
+    "forceSensitive": true
+  },
+  {
+    "id": "george-weasley",
+    "name": "George Weasley",
+    "species": "Wizard",
+    "homeworld": "the-burrow",
+    "affiliations": [
+      "gryffindor",
+      "dumbledores-army"
+    ],
+    "role": "The other half",
+    "born": 1978,
+    "continuity": "canon",
+    "summary": "Fred's twin and business partner. Their mother still mixes them up.",
+    "spoilerSummary": "He loses an ear escaping from Privet Drive, and his twin in the final battle. He keeps the shop open.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series"
+    ],
+    "forceSensitive": true
+  },
+  {
+    "id": "percy-weasley",
+    "name": "Percy Weasley",
+    "species": "Wizard",
+    "homeworld": "the-burrow",
+    "affiliations": [
+      "gryffindor",
+      "ministry-of-magic"
+    ],
+    "role": "The ambitious one",
+    "born": 1976,
+    "continuity": "canon",
+    "summary": "Prefect, Head Boy and firm believer in rules, reports and promotions.",
+    "spoilerSummary": "He breaks with his family to side with the Ministry, and returns in time to fight beside them.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "goblet-of-fire-book",
+      "half-blood-prince-book",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series"
+    ],
+    "forceSensitive": true
+  },
+  {
+    "id": "bill-weasley",
+    "name": "Bill Weasley",
+    "species": "Wizard",
+    "homeworld": "shell-cottage",
+    "affiliations": [
+      "gryffindor",
+      "the-order"
+    ],
+    "role": "Curse-breaker",
+    "born": 1970,
+    "continuity": "canon",
+    "summary": "The eldest Weasley: long hair, a fang earring and a job breaking curses for Gringotts.",
+    "spoilerSummary": "He is mauled by the werewolf Greyback and marries Fleur.",
+    "appearsIn": [
+      "goblet-of-fire-book",
+      "order-of-the-phoenix-book",
+      "half-blood-prince-book",
+      "deathly-hallows-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2"
+    ]
+  },
+  {
+    "id": "charlie-weasley",
+    "name": "Charlie Weasley",
+    "species": "Wizard",
+    "affiliations": [
+      "gryffindor",
+      "the-order"
+    ],
+    "role": "Dragon keeper",
+    "born": 1972,
+    "continuity": "canon",
+    "summary": "The second Weasley brother, who left a promising Quidditch career to work with dragons in Romania.",
+    "appearsIn": [
+      "goblet-of-fire-book",
+      "order-of-the-phoenix-book",
+      "deathly-hallows-book",
+      "hogwarts-mystery"
+    ]
+  },
+  {
+    "id": "fleur-delacour",
+    "name": "Fleur Delacour",
+    "species": "Part-Veela witch",
+    "affiliations": [
+      "beauxbatons",
+      "the-order"
+    ],
+    "role": "Beauxbatons champion",
+    "born": 1977,
+    "continuity": "canon",
+    "summary": "The champion of the French school in the Triwizard Tournament, with a Veela grandmother and a very high opinion of French food.",
+    "spoilerSummary": "She marries Bill Weasley and shelters the trio at Shell Cottage.",
+    "appearsIn": [
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "half-blood-prince-book",
+      "deathly-hallows-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2"
+    ],
+    "forceSensitive": true
+  },
+  {
+    "id": "viktor-krum",
+    "name": "Viktor Krum",
+    "species": "Wizard",
+    "affiliations": [
+      "durmstrang"
+    ],
+    "role": "Durmstrang champion",
+    "born": 1976,
+    "continuity": "canon",
+    "summary": "A world-famous Bulgarian Seeker while still at school, sullen on the ground and unbeatable in the air.",
+    "spoilerSummary": "During the third task he is placed under the Imperius Curse.",
+    "appearsIn": [
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "deathly-hallows-book"
+    ],
+    "forceSensitive": true
+  },
+  {
+    "id": "cedric-diggory",
+    "name": "Cedric Diggory",
+    "species": "Wizard",
+    "affiliations": [
+      "hufflepuff"
+    ],
+    "role": "Hogwarts champion",
+    "born": 1977,
+    "continuity": "canon",
+    "summary": "Captain of the Hufflepuff team, handsome, fair and modest: exactly the champion Hogwarts wanted.",
+    "spoilerSummary": "He takes the Triwizard Cup together with Harry and is murdered on Voldemort's orders.",
+    "appearsIn": [
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "cursed-child"
+    ],
+    "forceSensitive": true
+  },
+  {
+    "id": "cho-chang",
+    "name": "Cho Chang",
+    "species": "Witch",
+    "affiliations": [
+      "ravenclaw",
+      "dumbledores-army"
+    ],
+    "role": "Ravenclaw Seeker",
+    "born": 1979,
+    "continuity": "canon",
+    "summary": "The Seeker of the Ravenclaw team and Harry's first crush.",
+    "appearsIn": [
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ],
+    "forceSensitive": true
+  },
+  {
+    "id": "alastor-moody",
+    "name": "Alastor \"Mad-Eye\" Moody",
+    "species": "Wizard",
+    "affiliations": [
+      "the-order",
+      "aurors"
+    ],
+    "role": "Retired Auror",
+    "continuity": "canon",
+    "summary": "A legendary hunter of dark wizards who lost a leg, an eye and a piece of his nose along the way. His motto: constant vigilance.",
+    "spoilerSummary": "The Moody who teaches in Goblet of Fire is an impostor. The real one dies during Harry's escape from Privet Drive.",
+    "appearsIn": [
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-book"
+    ]
+  },
+  {
+    "id": "nymphadora-tonks",
+    "name": "Nymphadora Tonks",
+    "species": "Witch",
+    "affiliations": [
+      "hufflepuff",
+      "the-order",
+      "aurors"
+    ],
+    "role": "Auror and Metamorphmagus",
+    "born": 1973,
+    "continuity": "canon",
+    "summary": "A young Auror who can change her appearance at will and trip over anything. Please do not call her Nymphadora.",
+    "spoilerSummary": "She marries Lupin and has a son, Teddy. She dies in the Battle of Hogwarts.",
+    "appearsIn": [
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ]
+  },
+  {
+    "id": "kingsley-shacklebolt",
+    "name": "Kingsley Shacklebolt",
+    "species": "Wizard",
+    "affiliations": [
+      "the-order",
+      "aurors"
+    ],
+    "role": "Senior Auror",
+    "continuity": "canon",
+    "summary": "A calm, deep-voiced Auror who works inside the Ministry and for the Order at the same time.",
+    "spoilerSummary": "He becomes Minister for Magic after the war.",
+    "appearsIn": [
+      "order-of-the-phoenix-book",
+      "half-blood-prince-book",
+      "deathly-hallows-book",
+      "order-of-the-phoenix",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2"
+    ]
+  },
+  {
+    "id": "dolores-umbridge",
+    "name": "Dolores Umbridge",
+    "species": "Witch",
+    "affiliations": [
+      "ministry-of-magic",
+      "inquisitorial-squad"
+    ],
+    "role": "Senior Undersecretary",
+    "continuity": "canon",
+    "summary": "A Ministry official in pink, with a little girl's voice, a collection of kitten plates and a frightening love of rules.",
+    "spoilerSummary": "She takes over Hogwarts, tortures students with a blood quill and later leads the persecution of Muggle-borns.",
+    "appearsIn": [
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-book"
+    ]
+  },
+  {
+    "id": "cornelius-fudge",
+    "name": "Cornelius Fudge",
+    "species": "Wizard",
+    "affiliations": [
+      "ministry-of-magic"
+    ],
+    "role": "Minister for Magic",
+    "continuity": "canon",
+    "summary": "The Minister for Magic during Harry's school years, in a lime-green bowler hat, always more worried about his job than about the truth.",
+    "spoilerSummary": "He refuses to accept Voldemort's return and is forced to resign in 1996.",
+    "appearsIn": [
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince-book"
+    ]
+  },
+  {
+    "id": "lucius-malfoy",
+    "name": "Lucius Malfoy",
+    "species": "Wizard",
+    "homeworld": "malfoy-manor",
+    "affiliations": [
+      "slytherin",
+      "death-eaters"
+    ],
+    "role": "Head of the Malfoy family",
+    "born": 1954,
+    "continuity": "canon",
+    "summary": "Rich, elegant and influential, with a cane, a cold voice and excellent connections in the Ministry.",
+    "spoilerSummary": "He slipped Riddle's diary into Ginny's cauldron. Failure sends him to Azkaban and costs him Voldemort's favour.",
+    "appearsIn": [
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ]
+  },
+  {
+    "id": "narcissa-malfoy",
+    "name": "Narcissa Malfoy",
+    "species": "Witch",
+    "homeworld": "malfoy-manor",
+    "affiliations": [
+      "slytherin"
+    ],
+    "role": "Draco's mother",
+    "born": 1955,
+    "continuity": "canon",
+    "summary": "Born into the Black family and proud of it, she cares about one thing more than blood: her son.",
+    "spoilerSummary": "She lies to Voldemort, telling him Harry is dead, to be able to reach Draco.",
+    "appearsIn": [
+      "goblet-of-fire-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ]
+  },
+  {
+    "id": "bellatrix-lestrange",
+    "name": "Bellatrix Lestrange",
+    "species": "Witch",
+    "affiliations": [
+      "slytherin",
+      "death-eaters"
+    ],
+    "role": "Voldemort's most devoted follower",
+    "born": 1951,
+    "continuity": "canon",
+    "summary": "The most fanatical of the Death Eaters, imprisoned for torturing two Aurors until they lost their minds.",
+    "spoilerSummary": "She kills Sirius and Dobby, and is killed by Molly Weasley. She has a daughter with Voldemort, Delphi, in Cursed Child.",
+    "appearsIn": [
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "cursed-child"
+    ]
+  },
+  {
+    "id": "dobby",
+    "name": "Dobby",
+    "species": "House-elf",
+    "role": "A free elf",
+    "continuity": "canon",
+    "summary": "A house-elf in a filthy pillowcase who tries to save Harry's life in the most dangerous ways possible.",
+    "spoilerSummary": "Harry tricks Lucius into freeing him. He dies saving Harry and his friends from Malfoy Manor.",
+    "appearsIn": [
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix-book",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-book"
+    ]
+  },
+  {
+    "id": "kreacher",
+    "name": "Kreacher",
+    "species": "House-elf",
+    "homeworld": "grimmauld-place",
+    "role": "Servant of the House of Black",
+    "continuity": "canon",
+    "summary": "The ancient, muttering elf of Grimmauld Place, loyal to a mistress who is now a screaming portrait.",
+    "spoilerSummary": "He betrays Sirius, but Harry's kindness wins him over, and he leads the elves of Hogwarts in the final battle.",
+    "appearsIn": [
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-book"
+    ]
+  },
+  {
+    "id": "quirinus-quirrell",
+    "name": "Quirinus Quirrell",
+    "species": "Wizard",
+    "homeworld": "hogwarts-castle",
+    "affiliations": [
+      "ravenclaw"
+    ],
+    "role": "Defence teacher",
+    "continuity": "canon",
+    "summary": "The stuttering teacher in a purple turban who seems afraid of his own subject.",
+    "spoilerSummary": "He carries Voldemort on the back of his head and dies trying to take the Stone.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "harry-potter-series"
+    ]
+  },
+  {
+    "id": "gilderoy-lockhart",
+    "name": "Gilderoy Lockhart",
+    "species": "Wizard",
+    "affiliations": [
+      "ravenclaw"
+    ],
+    "role": "Celebrity author",
+    "born": 1964,
+    "continuity": "canon",
+    "summary": "Five-time winner of a magazine's Most Charming Smile Award, author of many books and hero of all of them.",
+    "spoilerSummary": "He stole other people's adventures and wiped their memories. His own spell backfires and he loses his.",
+    "appearsIn": [
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "order-of-the-phoenix-book"
+    ]
+  },
+  {
+    "id": "sybill-trelawney",
+    "name": "Sybill Trelawney",
+    "species": "Witch",
+    "homeworld": "hogwarts-castle",
+    "affiliations": [
+      "ravenclaw"
+    ],
+    "role": "Divination teacher",
+    "continuity": "canon",
+    "summary": "A dramatic Divination teacher in shawls and enormous glasses who predicts a student's death every year.",
+    "spoilerSummary": "She made two real prophecies without remembering them, one of them about Harry and Voldemort.",
+    "appearsIn": [
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "goblet-of-fire-book",
+      "half-blood-prince-book",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "hogwarts-mystery"
+    ]
+  },
+  {
+    "id": "horace-slughorn",
+    "name": "Horace Slughorn",
+    "species": "Wizard",
+    "homeworld": "hogwarts-castle",
+    "affiliations": [
+      "slytherin"
+    ],
+    "role": "Potions teacher",
+    "continuity": "canon",
+    "summary": "A retired Potions teacher who loves comfort, crystallised pineapple and collecting promising students.",
+    "spoilerSummary": "He told the young Tom Riddle about Horcruxes and has been ashamed of it ever since.",
+    "appearsIn": [
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ]
+  },
+  {
+    "id": "filius-flitwick",
+    "name": "Filius Flitwick",
+    "species": "Wizard",
+    "homeworld": "hogwarts-castle",
+    "affiliations": [
+      "ravenclaw"
+    ],
+    "role": "Charms teacher",
+    "continuity": "canon",
+    "summary": "The tiny Charms teacher who stands on a pile of books to see his class, and a duelling champion in his youth.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series",
+      "hogwarts-mystery"
+    ]
+  },
+  {
+    "id": "pomona-sprout",
+    "name": "Pomona Sprout",
+    "species": "Witch",
+    "homeworld": "hogwarts-castle",
+    "affiliations": [
+      "hufflepuff"
+    ],
+    "role": "Herbology teacher",
+    "continuity": "canon",
+    "summary": "Head of Hufflepuff, always with earth on her robes and a dangerous plant in her hands.",
+    "appearsIn": [
+      "philosophers-stone-book",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series",
+      "hogwarts-mystery"
+    ]
+  },
+  {
+    "id": "argus-filch",
+    "name": "Argus Filch",
+    "species": "Squib",
+    "homeworld": "hogwarts-castle",
+    "affiliations": [
+      "inquisitorial-squad"
+    ],
+    "role": "Caretaker",
+    "continuity": "canon",
+    "summary": "The bitter caretaker who patrols the corridors with his cat, Mrs Norris, and misses the days of hanging students by their thumbs.",
+    "spoilerSummary": "He is a Squib, born to a wizarding family without magic.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series",
+      "hogwarts-mystery"
+    ]
+  },
+  {
+    "id": "rita-skeeter",
+    "name": "Rita Skeeter",
+    "species": "Witch",
+    "role": "Reporter",
+    "born": 1951,
+    "continuity": "canon",
+    "summary": "The Daily Prophet reporter with a Quick-Quotes Quill that never lets the truth ruin a good story.",
+    "spoilerSummary": "She is an unregistered Animagus who spies in the form of a beetle.",
+    "appearsIn": [
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix-book",
+      "deathly-hallows-book"
+    ]
+  },
+  {
+    "id": "barty-crouch-jr",
+    "name": "Barty Crouch Jr.",
+    "species": "Wizard",
+    "affiliations": [
+      "death-eaters"
+    ],
+    "role": "Son of a Ministry official",
+    "continuity": "canon",
+    "summary": "The son of a powerful Ministry man, sent to Azkaban by his own father after the first war.",
+    "spoilerSummary": "He escaped and spends a whole year disguised as Moody to deliver Harry to Voldemort. A Dementor takes his soul.",
+    "appearsIn": [
+      "goblet-of-fire",
+      "goblet-of-fire-book"
+    ]
+  },
+  {
+    "id": "regulus-black",
+    "name": "Regulus Black",
+    "species": "Wizard",
+    "homeworld": "grimmauld-place",
+    "affiliations": [
+      "slytherin",
+      "death-eaters"
+    ],
+    "role": "Sirius's younger brother",
+    "born": 1961,
+    "continuity": "canon",
+    "summary": "The brother who did everything his family expected, and died very young.",
+    "spoilerSummary": "He is the R.A.B. of the note: he turned against Voldemort and died stealing the locket Horcrux.",
+    "appearsIn": [
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "deathly-hallows-book"
+    ],
+    "needsReview": true,
+    "reviewNote": "Birth year deduced from his age; official sources only imply it."
+  },
+  {
+    "id": "walburga-black",
+    "name": "Walburga Black",
+    "species": "Witch",
+    "homeworld": "grimmauld-place",
+    "affiliations": [
+      "slytherin"
+    ],
+    "role": "Mother of Sirius and Regulus",
+    "continuity": "canon",
+    "summary": "She survives as a life-size portrait in the hall of Grimmauld Place that screams insults at every visitor.",
+    "appearsIn": [
+      "order-of-the-phoenix-book",
+      "deathly-hallows-book"
+    ]
+  },
+  {
+    "id": "cygnus-black",
+    "name": "Cygnus Black",
+    "species": "Wizard",
+    "role": "Father of the three Black sisters",
+    "continuity": "canon",
+    "summary": "A member of the ancient House of Black, known only from the family tapestry. Father of Bellatrix, Andromeda and Narcissa.",
+    "appearsIn": [
+      "order-of-the-phoenix-book"
+    ]
+  },
+  {
+    "id": "andromeda-tonks",
+    "name": "Andromeda Tonks",
+    "species": "Witch",
+    "affiliations": [
+      "slytherin"
+    ],
+    "role": "The sister who left",
+    "continuity": "canon",
+    "summary": "Sister of Bellatrix and Narcissa, burned off the family tapestry for marrying a Muggle-born.",
+    "spoilerSummary": "She raises her grandson Teddy after the war.",
+    "appearsIn": [
+      "deathly-hallows-book"
+    ]
+  },
+  {
+    "id": "petunia-dursley",
+    "name": "Petunia Dursley",
+    "species": "Muggle",
+    "homeworld": "privet-drive",
+    "role": "Harry's aunt",
+    "continuity": "canon",
+    "summary": "Lily's sister, who keeps a spotless house, spies on the neighbours and hides anything abnormal in the cupboard.",
+    "spoilerSummary": "As a child she wrote to Dumbledore begging to be admitted to Hogwarts.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "goblet-of-fire-book",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-book",
+      "harry-potter-series"
+    ]
+  },
+  {
+    "id": "vernon-dursley",
+    "name": "Vernon Dursley",
+    "species": "Muggle",
+    "homeworld": "privet-drive",
+    "role": "Harry's uncle",
+    "continuity": "canon",
+    "summary": "Director of a drill company, enormous of moustache and short of patience, who will not hear the word magic in his house.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "goblet-of-fire-book",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-book",
+      "harry-potter-series"
+    ]
+  },
+  {
+    "id": "dudley-dursley",
+    "name": "Dudley Dursley",
+    "species": "Muggle",
+    "homeworld": "privet-drive",
+    "role": "Harry's cousin",
+    "born": 1980,
+    "continuity": "canon",
+    "summary": "Harry's spoiled cousin, who counts his birthday presents to check there are more than last year.",
+    "spoilerSummary": "He makes peace with Harry before leaving Privet Drive.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "goblet-of-fire-book",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-book",
+      "harry-potter-series"
+    ]
+  },
+  {
+    "id": "garrick-ollivander",
+    "name": "Garrick Ollivander",
+    "species": "Wizard",
+    "homeworld": "diagon-alley",
+    "role": "Wandmaker",
+    "continuity": "canon",
+    "summary": "The finest wandmaker in Britain, who remembers every wand he has ever sold.",
+    "spoilerSummary": "Voldemort kidnaps him to learn about the Elder Wand.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "goblet-of-fire-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "harry-potter-series"
+    ]
+  },
+  {
+    "id": "nicolas-flamel",
+    "name": "Nicolas Flamel",
+    "species": "Wizard",
+    "role": "Alchemist",
+    "continuity": "canon",
+    "summary": "The celebrated alchemist, more than six hundred years old, who made the only known Philosopher's Stone.",
+    "spoilerSummary": "He agrees to have the Stone destroyed and to die once his affairs are in order.",
+    "appearsIn": [
+      "philosophers-stone-book",
+      "crimes-of-grindelwald"
+    ]
+  },
+  {
+    "id": "aberforth-dumbledore",
+    "name": "Aberforth Dumbledore",
+    "species": "Wizard",
+    "homeworld": "hogsmeade",
+    "affiliations": [
+      "gryffindor",
+      "the-order"
+    ],
+    "role": "Barman of the Hog's Head",
+    "continuity": "canon",
+    "summary": "The gruff barman of the shabbiest pub in Hogsmeade, who prefers goats to people.",
+    "spoilerSummary": "He is Albus's brother and has never forgiven him for their sister's death. He smuggles Harry into the castle before the battle.",
+    "appearsIn": [
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "secrets-of-dumbledore"
+    ]
+  },
+  {
+    "id": "kendra-dumbledore",
+    "name": "Kendra Dumbledore",
+    "species": "Witch",
+    "homeworld": "godrics-hollow",
+    "role": "Mother of the Dumbledores",
+    "continuity": "canon",
+    "summary": "A proud, reserved woman who moved her three children to Godric's Hollow and kept a family secret.",
+    "spoilerSummary": "She was hiding Ariana, and died in an accident caused by her daughter's uncontrolled magic.",
+    "appearsIn": [
+      "deathly-hallows-book"
+    ]
+  },
+  {
+    "id": "ariana-dumbledore",
+    "name": "Ariana Dumbledore",
+    "species": "Witch",
+    "homeworld": "godrics-hollow",
+    "role": "The younger sister",
+    "continuity": "canon",
+    "summary": "The youngest of the Dumbledores, whom almost nobody ever saw.",
+    "spoilerSummary": "Traumatised by an attack as a child, she could not control her magic. She died in a three-way duel between her brothers and Grindelwald.",
+    "appearsIn": [
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ]
+  },
+  {
+    "id": "merope-gaunt",
+    "name": "Merope Gaunt",
+    "species": "Witch",
+    "homeworld": "little-hangleton",
+    "role": "A daughter of the Gaunts",
+    "continuity": "canon",
+    "summary": "A mistreated young woman from the last, ruined family descended from Salazar Slytherin.",
+    "spoilerSummary": "She enchanted a rich Muggle, Tom Riddle, and died after giving birth to the son who would be Voldemort.",
+    "appearsIn": [
+      "half-blood-prince-book"
+    ]
+  },
+  {
+    "id": "gellert-grindelwald",
+    "name": "Gellert Grindelwald",
+    "species": "Wizard",
+    "homeworld": "nurmengard",
+    "affiliations": [
+      "grindelwalds-followers"
+    ],
+    "role": "Dark wizard",
+    "born": 1883,
+    "continuity": "canon",
+    "summary": "The most feared dark wizard before Voldemort, charming, visionary and convinced that wizards should rule for the greater good.",
+    "spoilerSummary": "He was once Dumbledore's closest friend, and more. Dumbledore defeats him in 1945 and he ends his days in his own prison.",
+    "appearsIn": [
+      "fantastic-beasts",
+      "crimes-of-grindelwald",
+      "secrets-of-dumbledore",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book"
+    ]
+  },
+  {
+    "id": "newt-scamander",
+    "name": "Newt Scamander",
+    "species": "Wizard",
+    "affiliations": [
+      "hufflepuff"
+    ],
+    "role": "Magizoologist",
+    "born": 1897,
+    "continuity": "canon",
+    "summary": "A shy magizoologist more comfortable with beasts than with people, who carries a whole reserve in his suitcase.",
+    "spoilerSummary": "He marries Tina, and his grandson will marry Luna Lovegood.",
+    "appearsIn": [
+      "fantastic-beasts",
+      "crimes-of-grindelwald",
+      "secrets-of-dumbledore"
+    ]
+  },
+  {
+    "id": "tina-goldstein",
+    "name": "Tina Goldstein",
+    "species": "Witch",
+    "affiliations": [
+      "macusa",
+      "aurors"
+    ],
+    "role": "American Auror",
+    "born": 1901,
+    "continuity": "canon",
+    "summary": "An Auror in New York, dismissed for doing the right thing in the wrong way, who arrests Newt and then helps him.",
+    "appearsIn": [
+      "fantastic-beasts",
+      "crimes-of-grindelwald",
+      "secrets-of-dumbledore"
+    ]
+  },
+  {
+    "id": "queenie-goldstein",
+    "name": "Queenie Goldstein",
+    "species": "Witch",
+    "affiliations": [
+      "macusa"
+    ],
+    "role": "Tina's sister",
+    "born": 1903,
+    "continuity": "canon",
+    "summary": "A natural mind-reader with a warm heart, who falls in love with a man her country's laws forbid her to marry.",
+    "spoilerSummary": "She joins Grindelwald hoping to change those laws, and finally returns to marry Jacob.",
+    "appearsIn": [
+      "fantastic-beasts",
+      "crimes-of-grindelwald",
+      "secrets-of-dumbledore"
+    ]
+  },
+  {
+    "id": "jacob-kowalski",
+    "name": "Jacob Kowalski",
+    "species": "Muggle",
+    "role": "Baker",
+    "continuity": "canon",
+    "summary": "A factory worker who dreams of opening a bakery and picks up the wrong suitcase.",
+    "spoilerSummary": "His memory is erased at the end of the first film, but love and his friends bring it back.",
+    "appearsIn": [
+      "fantastic-beasts",
+      "crimes-of-grindelwald",
+      "secrets-of-dumbledore"
+    ]
+  },
+  {
+    "id": "credence-barebone",
+    "name": "Credence Barebone",
+    "species": "Wizard",
+    "role": "A troubled young man",
+    "continuity": "canon",
+    "summary": "A frightened young man raised by a fanatic who wants to bring back the witch hunts.",
+    "spoilerSummary": "He is an Obscurial, and the son of Aberforth Dumbledore.",
+    "appearsIn": [
+      "fantastic-beasts",
+      "crimes-of-grindelwald",
+      "secrets-of-dumbledore"
+    ],
+    "spoilerAliases": [
+      "Aurelius Dumbledore"
+    ]
+  },
+  {
+    "id": "theseus-scamander",
+    "name": "Theseus Scamander",
+    "species": "Wizard",
+    "affiliations": [
+      "ministry-of-magic",
+      "aurors"
+    ],
+    "role": "War hero and Auror",
+    "continuity": "canon",
+    "summary": "Newt's older brother: head of the British Aurors, war hero and enthusiastic hugger.",
+    "appearsIn": [
+      "crimes-of-grindelwald",
+      "secrets-of-dumbledore"
+    ]
+  },
+  {
+    "id": "leta-lestrange",
+    "name": "Leta Lestrange",
+    "species": "Witch",
+    "affiliations": [
+      "slytherin",
+      "ministry-of-magic"
+    ],
+    "role": "A Lestrange apart",
+    "continuity": "canon",
+    "summary": "Newt's closest friend at school and his brother's fiancée, haunted by something she has never told.",
+    "spoilerSummary": "She confesses to having caused her baby brother's death, and dies fighting Grindelwald.",
+    "appearsIn": [
+      "crimes-of-grindelwald"
+    ]
+  },
+  {
+    "id": "albus-severus-potter",
+    "name": "Albus Severus Potter",
+    "species": "Wizard",
+    "affiliations": [
+      "slytherin"
+    ],
+    "role": "Harry's younger son",
+    "born": 2006,
+    "continuity": "canon",
+    "summary": "A boy who has to live up to three famous names and would rather not.",
+    "spoilerSummary": "He is sorted into Slytherin, and his attempt to repair the past almost destroys the present.",
+    "appearsIn": [
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "cursed-child"
+    ],
+    "forceSensitive": true
+  },
+  {
+    "id": "scorpius-malfoy",
+    "name": "Scorpius Malfoy",
+    "species": "Wizard",
+    "homeworld": "malfoy-manor",
+    "affiliations": [
+      "slytherin"
+    ],
+    "role": "Albus's best friend",
+    "born": 2006,
+    "continuity": "canon",
+    "summary": "Draco's son: bookish, awkward, funny and nothing like the rumours about him.",
+    "appearsIn": [
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "cursed-child"
+    ],
+    "forceSensitive": true
+  },
+  {
+    "id": "delphini",
+    "name": "Delphi",
+    "species": "Witch",
+    "role": "A young woman with a cause",
+    "continuity": "canon",
+    "summary": "A young witch who befriends Albus and encourages him to right an old wrong.",
+    "spoilerSummary": "She is the daughter of Voldemort and Bellatrix, and wants to bring her father back.",
+    "appearsIn": [
+      "cursed-child"
+    ]
+  },
+  {
+    "id": "peeves",
+    "name": "Peeves",
+    "species": "Poltergeist",
+    "homeworld": "hogwarts-castle",
+    "role": "Resident nuisance",
+    "continuity": "canon",
+    "summary": "The castle's poltergeist, who throws things, sings rude songs and obeys almost no one.",
+    "spoilerSummary": "He takes part in the Battle of Hogwarts and makes up a victory song.",
+    "appearsIn": [
+      "philosophers-stone-book",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix-book",
+      "half-blood-prince-book",
+      "deathly-hallows-book",
+      "harry-potter-series",
+      "hogwarts-legacy",
+      "hogwarts-mystery"
+    ]
+  },
+  {
+    "id": "nearly-headless-nick",
+    "name": "Nearly Headless Nick",
+    "species": "Ghost",
+    "homeworld": "hogwarts-castle",
+    "affiliations": [
+      "gryffindor"
+    ],
+    "role": "Gryffindor ghost",
+    "continuity": "canon",
+    "summary": "The ghost of Gryffindor Tower, bitter about the half inch of skin that keeps his head on and him out of the Headless Hunt.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix-book",
+      "half-blood-prince-book",
+      "deathly-hallows-book",
+      "harry-potter-series",
+      "hogwarts-legacy",
+      "hogwarts-mystery"
+    ],
+    "aliases": [
+      "Sir Nicholas de Mimsy-Porpington"
+    ],
+    "died": 1492
+  },
+  {
+    "id": "moaning-myrtle",
+    "name": "Moaning Myrtle",
+    "species": "Ghost",
+    "homeworld": "hogwarts-castle",
+    "affiliations": [
+      "ravenclaw"
+    ],
+    "role": "Ghost of the girls' bathroom",
+    "continuity": "canon",
+    "summary": "A weepy, easily offended ghost who haunts a bathroom nobody uses.",
+    "spoilerSummary": "She was killed by the basilisk in 1943, the first victim of the Chamber.",
+    "appearsIn": [
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "goblet-of-fire-book",
+      "half-blood-prince-book",
+      "goblet-of-fire",
+      "cursed-child"
+    ],
+    "aliases": [
+      "Myrtle Warren"
+    ]
+  },
+  {
+    "id": "hedwig",
+    "name": "Hedwig",
+    "species": "Snowy owl",
+    "homeworld": "privet-drive",
+    "role": "Harry's owl",
+    "continuity": "canon",
+    "summary": "A snowy owl, Hagrid's present for Harry's eleventh birthday, and his only company during the summers.",
+    "spoilerSummary": "She is killed during the escape from Privet Drive.",
+    "appearsIn": [
+      "philosophers-stone",
+      "philosophers-stone-book",
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-book",
+      "harry-potter-series"
+    ]
+  },
+  {
+    "id": "fawkes",
+    "name": "Fawkes",
+    "species": "Phoenix",
+    "homeworld": "hogwarts-castle",
+    "role": "Dumbledore's phoenix",
+    "continuity": "canon",
+    "summary": "The scarlet and gold phoenix who lives in the headmaster's office, whose tears can heal.",
+    "spoilerSummary": "He gave the feathers for the wands of both Harry and Voldemort. He leaves Hogwarts after Dumbledore's death.",
+    "appearsIn": [
+      "chamber-of-secrets",
+      "chamber-of-secrets-book",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix-book",
+      "half-blood-prince-book",
+      "order-of-the-phoenix"
+    ]
+  },
+  {
+    "id": "buckbeak",
+    "name": "Buckbeak",
+    "species": "Hippogriff",
+    "homeworld": "hagrids-hut",
+    "role": "A proud hippogriff",
+    "continuity": "canon",
+    "summary": "A gray hippogriff in Hagrid's care: bow first, and never, ever insult him.",
+    "spoilerSummary": "Condemned to death because of Draco, he is saved with the Time-Turner.",
+    "appearsIn": [
+      "prisoner-of-azkaban",
+      "prisoner-of-azkaban-book",
+      "order-of-the-phoenix-book",
+      "half-blood-prince-book",
+      "deathly-hallows-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2"
+    ],
+    "aliases": [
+      "Witherwings"
+    ]
+  },
+  {
+    "id": "nagini",
+    "name": "Nagini",
+    "species": "Snake",
+    "role": "Voldemort's snake",
+    "continuity": "canon",
+    "summary": "The enormous snake that never leaves Voldemort's side.",
+    "spoilerSummary": "She is a Horcrux, killed by Neville. The Fantastic Beasts films reveal that she was once a woman under a blood curse.",
+    "appearsIn": [
+      "goblet-of-fire",
+      "goblet-of-fire-book",
+      "order-of-the-phoenix",
+      "order-of-the-phoenix-book",
+      "half-blood-prince",
+      "half-blood-prince-book",
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "deathly-hallows-book",
+      "crimes-of-grindelwald"
+    ]
+  }
+]

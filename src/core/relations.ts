@@ -38,3 +38,19 @@ export function kinOf(id: string, relations: Relation[]): Kin {
 export function hiddenCount(relations: Relation[], members: Set<string>): number {
   return relations.filter((r) => r.spoiler && members.has(r.from) && members.has(r.to)).length;
 }
+
+/**
+ * Integrantes de un árbol que se pueden mostrar: si todos los lazos que alguien tiene ahí son spoilers,
+ * su sola presencia delataría el parentesco, así que se oculta (salvo `keep`, el personaje desde el que se entró).
+ */
+export function visibleMembers(tree: { members: string[]; kind: 'family' | 'lineage' }, relations: Relation[], spoilers: boolean, keep?: string): string[] {
+  if (spoilers) return tree.members;
+  const inside = new Set(tree.members);
+  const links = relations.filter((r) => (r.type === 'master') === (tree.kind === 'lineage') && inside.has(r.from) && inside.has(r.to));
+  const shown = tree.members.filter((id) => {
+    const own = links.filter((r) => r.from === id || r.to === id);
+    return id === keep || !own.length || own.some((r) => !r.spoiler);
+  });
+  // Si no quedaría árbol (todo es spoiler), se muestran los nombres sueltos.
+  return shown.length > 1 ? shown : tree.members;
+}

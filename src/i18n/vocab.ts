@@ -15,6 +15,7 @@ export function vocab(saga: Saga) {
     kindSub: { ...e.kindSub, ...l.kindSub } as typeof e.kindSub,
     singular: { ...e.singular, ...l.singular } as typeof e.singular,
     factionKinds: { ...e.factionKinds, ...l.factionKinds } as typeof e.factionKinds,
+    shipKinds: { ...e.shipKinds, ...l.shipKinds } as typeof e.shipKinds,
     categories: { ...e.categories, ...l.categories } as typeof e.categories,
   };
   return {

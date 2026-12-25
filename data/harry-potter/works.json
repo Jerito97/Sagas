@@ -1,0 +1,790 @@
+[
+  {
+    "id": "philosophers-stone",
+    "title": "Harry Potter and the Philosopher's Stone",
+    "type": "film",
+    "continuity": "canon",
+    "era": "school-years",
+    "inUniverseStart": 1991,
+    "inUniverseEnd": 1992,
+    "chronoOrder": 12,
+    "releaseDate": "2001-11-16",
+    "creators": [
+      "Chris Columbus"
+    ],
+    "summary": "On his eleventh birthday an orphan learns that he is a wizard, that he is famous, and that a place is waiting for him at Hogwarts. Released in the US as the Sorcerer's Stone.",
+    "spoilerSummary": "Professor Quirrell, not Snape, is after the Stone: Voldemort has been living on the back of his head. Harry stops him, and Dumbledore has the Stone destroyed.",
+    "essential": true,
+    "entryPoint": true,
+    "related": [
+      "philosophers-stone-book",
+      "chamber-of-secrets"
+    ]
+  },
+  {
+    "id": "chamber-of-secrets",
+    "title": "Harry Potter and the Chamber of Secrets",
+    "type": "film",
+    "continuity": "canon",
+    "era": "school-years",
+    "inUniverseStart": 1992,
+    "inUniverseEnd": 1993,
+    "chronoOrder": 22,
+    "releaseDate": "2002-11-15",
+    "creators": [
+      "Chris Columbus"
+    ],
+    "summary": "In Harry's second year someone opens a legendary hidden chamber, and students start turning up petrified.",
+    "spoilerSummary": "The voice behind the attacks is a memory of Tom Riddle, the young Voldemort, preserved in a diary that has been possessing Ginny Weasley. Harry kills the basilisk and destroys the diary.",
+    "essential": true,
+    "related": [
+      "chamber-of-secrets-book",
+      "philosophers-stone",
+      "prisoner-of-azkaban"
+    ]
+  },
+  {
+    "id": "prisoner-of-azkaban",
+    "title": "Harry Potter and the Prisoner of Azkaban",
+    "type": "film",
+    "continuity": "canon",
+    "era": "school-years",
+    "inUniverseStart": 1993,
+    "inUniverseEnd": 1994,
+    "chronoOrder": 32,
+    "releaseDate": "2004-06-04",
+    "creators": [
+      "Alfonso Cuarón"
+    ],
+    "summary": "A dangerous prisoner escapes from the wizard jail, apparently looking for Harry, and the soul-draining Dementors are posted around the school.",
+    "spoilerSummary": "Sirius Black is innocent. The real traitor is Peter Pettigrew, who has spent twelve years disguised as Ron's rat Scabbers. Harry and Hermione turn back time to save Sirius and Buckbeak, but Pettigrew escapes.",
+    "essential": true,
+    "related": [
+      "prisoner-of-azkaban-book",
+      "chamber-of-secrets",
+      "goblet-of-fire"
+    ]
+  },
+  {
+    "id": "goblet-of-fire",
+    "title": "Harry Potter and the Goblet of Fire",
+    "type": "film",
+    "continuity": "canon",
+    "era": "school-years",
+    "inUniverseStart": 1994,
+    "inUniverseEnd": 1995,
+    "chronoOrder": 42,
+    "releaseDate": "2005-11-18",
+    "creators": [
+      "Mike Newell"
+    ],
+    "summary": "Hogwarts hosts a deadly contest between three schools, and Harry's name comes out of the Goblet even though he never entered.",
+    "spoilerSummary": "The Triwizard Cup is a trap set by Barty Crouch Jr., who has impersonated Moody all year. Cedric Diggory is killed and Voldemort regains a body using Harry's blood.",
+    "essential": true,
+    "related": [
+      "goblet-of-fire-book",
+      "prisoner-of-azkaban",
+      "order-of-the-phoenix"
+    ]
+  },
+  {
+    "id": "order-of-the-phoenix",
+    "title": "Harry Potter and the Order of the Phoenix",
+    "type": "film",
+    "continuity": "canon",
+    "era": "second-war",
+    "inUniverseStart": 1995,
+    "inUniverseEnd": 1996,
+    "chronoOrder": 52,
+    "releaseDate": "2007-07-11",
+    "creators": [
+      "David Yates"
+    ],
+    "summary": "The Ministry denies the danger and sends its own teacher to take over Hogwarts, so the students begin training in secret.",
+    "spoilerSummary": "Voldemort lures Harry to the Department of Mysteries with a false vision. Sirius is killed by Bellatrix, and Harry learns the prophecy that ties him to Voldemort.",
+    "essential": true,
+    "related": [
+      "order-of-the-phoenix-book",
+      "goblet-of-fire",
+      "half-blood-prince"
+    ]
+  },
+  {
+    "id": "half-blood-prince",
+    "title": "Harry Potter and the Half-Blood Prince",
+    "type": "film",
+    "continuity": "canon",
+    "era": "second-war",
+    "inUniverseStart": 1996,
+    "inUniverseEnd": 1997,
+    "chronoOrder": 62,
+    "releaseDate": "2009-07-15",
+    "creators": [
+      "David Yates"
+    ],
+    "summary": "With war spreading outside, Dumbledore begins private lessons about Voldemort's past while Harry relies on an old, scribbled-over potions book.",
+    "spoilerSummary": "Dumbledore teaches Harry that Voldemort split his soul into Horcruxes. Snape, who is the Half-Blood Prince, kills Dumbledore on top of the Astronomy Tower.",
+    "essential": true,
+    "related": [
+      "half-blood-prince-book",
+      "order-of-the-phoenix",
+      "deathly-hallows-part-1"
+    ]
+  },
+  {
+    "id": "deathly-hallows-part-1",
+    "title": "Harry Potter and the Deathly Hallows: Part 1",
+    "type": "film",
+    "continuity": "canon",
+    "era": "second-war",
+    "inUniverseStart": 1997,
+    "inUniverseEnd": 1998,
+    "chronoOrder": 72,
+    "releaseDate": "2010-11-19",
+    "creators": [
+      "David Yates"
+    ],
+    "summary": "Harry, Ron and Hermione leave school behind and go on the run, hunting the objects that keep Voldemort alive.",
+    "spoilerSummary": "The trio steals the locket from the Ministry and destroys it. Dobby dies rescuing them from Malfoy Manor, and Voldemort takes the Elder Wand from Dumbledore's tomb.",
+    "essential": true,
+    "related": [
+      "deathly-hallows-book",
+      "deathly-hallows-part-2"
+    ]
+  },
+  {
+    "id": "deathly-hallows-part-2",
+    "title": "Harry Potter and the Deathly Hallows: Part 2",
+    "type": "film",
+    "continuity": "canon",
+    "era": "second-war",
+    "inUniverseStart": 1998,
+    "inUniverseEnd": 2017,
+    "chronoOrder": 73,
+    "releaseDate": "2011-07-15",
+    "creators": [
+      "David Yates"
+    ],
+    "summary": "The search ends where everything began: at Hogwarts, with the whole wizarding world choosing sides.",
+    "spoilerSummary": "Snape's memories reveal that he protected Harry out of love for Lily, and that Harry himself carries a piece of Voldemort's soul. Harry gives himself up, survives, and defeats Voldemort. Fred, Lupin, Tonks and Snape are among the dead.",
+    "essential": true,
+    "related": [
+      "deathly-hallows-book",
+      "deathly-hallows-part-1"
+    ]
+  },
+  {
+    "id": "philosophers-stone-book",
+    "title": "Harry Potter and the Philosopher's Stone",
+    "type": "book",
+    "continuity": "canon",
+    "era": "school-years",
+    "inUniverseStart": 1991,
+    "inUniverseEnd": 1992,
+    "chronoOrder": 11,
+    "releaseDate": "1997-06-26",
+    "creators": [
+      "J. K. Rowling"
+    ],
+    "summary": "The book that started it all: a boy in a cupboard under the stairs gets a letter that changes his life. Published in the US as the Sorcerer's Stone.",
+    "spoilerSummary": "Professor Quirrell, not Snape, is after the Stone: Voldemort has been living on the back of his head. Harry stops him, and Dumbledore has the Stone destroyed.",
+    "essential": true,
+    "entryPoint": true,
+    "related": [
+      "philosophers-stone",
+      "chamber-of-secrets-book"
+    ]
+  },
+  {
+    "id": "chamber-of-secrets-book",
+    "title": "Harry Potter and the Chamber of Secrets",
+    "type": "book",
+    "continuity": "canon",
+    "era": "school-years",
+    "inUniverseStart": 1992,
+    "inUniverseEnd": 1993,
+    "chronoOrder": 21,
+    "releaseDate": "1998-07-02",
+    "creators": [
+      "J. K. Rowling"
+    ],
+    "summary": "A house-elf warns Harry not to go back to Hogwarts. He goes anyway, and a fifty-year-old mystery wakes up with him there.",
+    "spoilerSummary": "The voice behind the attacks is a memory of Tom Riddle, the young Voldemort, preserved in a diary that has been possessing Ginny Weasley. Harry kills the basilisk and destroys the diary.",
+    "essential": true,
+    "related": [
+      "chamber-of-secrets",
+      "prisoner-of-azkaban-book"
+    ]
+  },
+  {
+    "id": "prisoner-of-azkaban-book",
+    "title": "Harry Potter and the Prisoner of Azkaban",
+    "type": "book",
+    "continuity": "canon",
+    "era": "school-years",
+    "inUniverseStart": 1993,
+    "inUniverseEnd": 1994,
+    "chronoOrder": 31,
+    "releaseDate": "1999-07-08",
+    "creators": [
+      "J. K. Rowling"
+    ],
+    "summary": "Sirius Black has escaped from Azkaban, and the more Harry learns about him, the closer it gets to his own family.",
+    "spoilerSummary": "Sirius Black is innocent. The real traitor is Peter Pettigrew, who has spent twelve years disguised as Ron's rat Scabbers. Harry and Hermione turn back time to save Sirius and Buckbeak, but Pettigrew escapes.",
+    "essential": true,
+    "related": [
+      "prisoner-of-azkaban",
+      "goblet-of-fire-book"
+    ]
+  },
+  {
+    "id": "goblet-of-fire-book",
+    "title": "Harry Potter and the Goblet of Fire",
+    "type": "book",
+    "continuity": "canon",
+    "era": "school-years",
+    "inUniverseStart": 1994,
+    "inUniverseEnd": 1995,
+    "chronoOrder": 41,
+    "releaseDate": "2000-07-08",
+    "creators": [
+      "J. K. Rowling"
+    ],
+    "summary": "From the Quidditch World Cup to the Triwizard Tournament: the book where the series grows up and its world opens wide.",
+    "spoilerSummary": "The Triwizard Cup is a trap set by Barty Crouch Jr., who has impersonated Moody all year. Cedric Diggory is killed and Voldemort regains a body using Harry's blood.",
+    "essential": true,
+    "related": [
+      "goblet-of-fire",
+      "order-of-the-phoenix-book"
+    ]
+  },
+  {
+    "id": "order-of-the-phoenix-book",
+    "title": "Harry Potter and the Order of the Phoenix",
+    "type": "book",
+    "continuity": "canon",
+    "era": "second-war",
+    "inUniverseStart": 1995,
+    "inUniverseEnd": 1996,
+    "chronoOrder": 51,
+    "releaseDate": "2003-06-21",
+    "creators": [
+      "J. K. Rowling"
+    ],
+    "summary": "Isolated, angry and called a liar by the newspapers, Harry finds allies in a secret society and in his own classmates. The longest book of the series.",
+    "spoilerSummary": "Voldemort lures Harry to the Department of Mysteries with a false vision. Sirius is killed by Bellatrix, and Harry learns the prophecy that ties him to Voldemort.",
+    "essential": true,
+    "related": [
+      "order-of-the-phoenix",
+      "half-blood-prince-book"
+    ]
+  },
+  {
+    "id": "half-blood-prince-book",
+    "title": "Harry Potter and the Half-Blood Prince",
+    "type": "book",
+    "continuity": "canon",
+    "era": "second-war",
+    "inUniverseStart": 1996,
+    "inUniverseEnd": 1997,
+    "chronoOrder": 61,
+    "releaseDate": "2005-07-16",
+    "creators": [
+      "J. K. Rowling"
+    ],
+    "summary": "Dumbledore takes Harry through memories of the boy who became Voldemort, in the calm before the storm.",
+    "spoilerSummary": "Dumbledore teaches Harry that Voldemort split his soul into Horcruxes. Snape, who is the Half-Blood Prince, kills Dumbledore on top of the Astronomy Tower.",
+    "essential": true,
+    "related": [
+      "half-blood-prince",
+      "deathly-hallows-book"
+    ]
+  },
+  {
+    "id": "deathly-hallows-book",
+    "title": "Harry Potter and the Deathly Hallows",
+    "type": "book",
+    "continuity": "canon",
+    "era": "second-war",
+    "inUniverseStart": 1997,
+    "inUniverseEnd": 2017,
+    "chronoOrder": 71,
+    "releaseDate": "2007-07-21",
+    "creators": [
+      "J. K. Rowling"
+    ],
+    "summary": "There is no school year this time: three friends, a nearly impossible task and a fairy tale that may be true.",
+    "spoilerSummary": "Harry destroys the Horcruxes with his friends' help, learns that he is one himself, and walks to his death. He returns and defeats Voldemort in the Battle of Hogwarts. An epilogue shows the families nineteen years later.",
+    "essential": true,
+    "related": [
+      "deathly-hallows-part-1",
+      "deathly-hallows-part-2",
+      "tales-of-beedle-the-bard"
+    ]
+  },
+  {
+    "id": "harry-potter-series",
+    "title": "Harry Potter",
+    "type": "series",
+    "continuity": "canon",
+    "era": "school-years",
+    "inUniverseStart": 1991,
+    "inUniverseEnd": 1992,
+    "chronoOrder": 13,
+    "releaseDate": "2026-12-25",
+    "releaseEnd": "2027-02-07",
+    "seasons": [
+      {
+        "n": 1,
+        "title": "Philosopher's Stone",
+        "releaseDate": "2026-12-25",
+        "inUniverseStart": 1991,
+        "inUniverseEnd": 1992
+      }
+    ],
+    "creators": [
+      "Francesca Gardiner",
+      "Mark Mylod"
+    ],
+    "summary": "A new television adaptation of the novels with a new cast. The first season has eight episodes and covers Philosopher's Stone.",
+    "essential": false,
+    "related": [
+      "philosophers-stone-book",
+      "philosophers-stone"
+    ],
+    "needsReview": true,
+    "reviewNote": "It premiered on December 25, 2026 with two episodes; the finale is announced for February 7, 2027. Check the end date and later seasons."
+  },
+  {
+    "id": "fantastic-beasts",
+    "title": "Fantastic Beasts and Where to Find Them",
+    "type": "film",
+    "continuity": "canon",
+    "era": "grindelwald-era",
+    "inUniverseStart": 1926,
+    "inUniverseEnd": 1926,
+    "releaseDate": "2016-11-18",
+    "creators": [
+      "David Yates"
+    ],
+    "summary": "Magizoologist Newt Scamander arrives in New York with a suitcase full of magical creatures, and some of them get out.",
+    "spoilerSummary": "The dark force attacking the city is an Obscurus living in Credence Barebone, and the Auror Percival Graves turns out to be Gellert Grindelwald in disguise.",
+    "essential": false,
+    "entryPoint": true,
+    "related": [
+      "crimes-of-grindelwald",
+      "fantastic-beasts-book"
+    ]
+  },
+  {
+    "id": "crimes-of-grindelwald",
+    "title": "Fantastic Beasts: The Crimes of Grindelwald",
+    "type": "film",
+    "continuity": "canon",
+    "era": "grindelwald-era",
+    "inUniverseStart": 1927,
+    "inUniverseEnd": 1927,
+    "releaseDate": "2018-11-16",
+    "creators": [
+      "David Yates"
+    ],
+    "summary": "Grindelwald escapes and gathers followers in Paris, and Dumbledore asks Newt to go where he cannot.",
+    "spoilerSummary": "Leta Lestrange dies holding Grindelwald back, Queenie joins him, and he tells Credence that he is really Aurelius Dumbledore.",
+    "essential": false,
+    "related": [
+      "fantastic-beasts",
+      "secrets-of-dumbledore"
+    ]
+  },
+  {
+    "id": "secrets-of-dumbledore",
+    "title": "Fantastic Beasts: The Secrets of Dumbledore",
+    "type": "film",
+    "continuity": "canon",
+    "era": "grindelwald-era",
+    "inUniverseStart": 1932,
+    "inUniverseEnd": 1932,
+    "releaseDate": "2022-04-15",
+    "creators": [
+      "David Yates"
+    ],
+    "summary": "Unable to fight Grindelwald himself, Dumbledore sends Newt and an unlikely team to stop him from taking power over the wizarding world.",
+    "spoilerSummary": "Credence is the son of Aberforth. The blood pact between Dumbledore and Grindelwald breaks, and the magical qilin exposes Grindelwald's fraud. Jacob and Queenie marry.",
+    "essential": false,
+    "related": [
+      "crimes-of-grindelwald"
+    ]
+  },
+  {
+    "id": "cursed-child",
+    "title": "Harry Potter and the Cursed Child",
+    "type": "special",
+    "continuity": "canon",
+    "era": "after-the-war",
+    "inUniverseStart": 2017,
+    "inUniverseEnd": 2020,
+    "releaseDate": "2016-07-30",
+    "creators": [
+      "Jack Thorne",
+      "J. K. Rowling",
+      "John Tiffany"
+    ],
+    "summary": "A stage play in which Harry's younger son, Albus, struggles with a famous surname and finds a friend nobody expected: Scorpius Malfoy. The script was also published as a book.",
+    "spoilerSummary": "Albus and Scorpius use a Time-Turner to save Cedric and create darker timelines. Delphi, who manipulates them, is the daughter of Voldemort and Bellatrix.",
+    "essential": false,
+    "related": [
+      "deathly-hallows-book"
+    ],
+    "reviewNote": "Officially presented as the eighth story, although many fans do not count it as canon."
+  },
+  {
+    "id": "fantastic-beasts-book",
+    "title": "Fantastic Beasts and Where to Find Them (textbook)",
+    "type": "book",
+    "continuity": "canon",
+    "era": null,
+    "inUniverseStart": null,
+    "inUniverseEnd": null,
+    "releaseDate": "2001-03-12",
+    "creators": [
+      "J. K. Rowling"
+    ],
+    "summary": "Newt Scamander's Hogwarts textbook on magical creatures, written for charity as if it were Harry's own copy, scribbles included.",
+    "essential": false,
+    "related": [
+      "fantastic-beasts",
+      "quidditch-through-the-ages"
+    ]
+  },
+  {
+    "id": "quidditch-through-the-ages",
+    "title": "Quidditch Through the Ages",
+    "type": "book",
+    "continuity": "canon",
+    "era": null,
+    "inUniverseStart": null,
+    "inUniverseEnd": null,
+    "releaseDate": "2001-03-12",
+    "creators": [
+      "J. K. Rowling"
+    ],
+    "summary": "The history of the wizarding sport, from its muddy origins to the modern game, presented as a volume from the Hogwarts library.",
+    "essential": false,
+    "related": [
+      "quidditch"
+    ]
+  },
+  {
+    "id": "tales-of-beedle-the-bard",
+    "title": "The Tales of Beedle the Bard",
+    "type": "book",
+    "continuity": "canon",
+    "era": null,
+    "inUniverseStart": null,
+    "inUniverseEnd": null,
+    "releaseDate": "2008-12-04",
+    "creators": [
+      "J. K. Rowling"
+    ],
+    "summary": "Five wizarding fairy tales with notes by Dumbledore, including the story of three brothers who met Death on the road.",
+    "essential": false,
+    "related": [
+      "deathly-hallows-book",
+      "the-hallows"
+    ]
+  },
+  {
+    "id": "incomplete-guide-to-hogwarts",
+    "title": "Hogwarts: An Incomplete and Unreliable Guide",
+    "type": "book",
+    "continuity": "canon",
+    "era": null,
+    "inUniverseStart": null,
+    "inUniverseEnd": null,
+    "releaseDate": "2016-09-06",
+    "creators": [
+      "J. K. Rowling"
+    ],
+    "summary": "Short pieces about the castle itself: the train, the Sorting, the portraits, the ghosts and the secrets of the grounds.",
+    "essential": false,
+    "fringe": true
+  },
+  {
+    "id": "power-politics-and-poltergeists",
+    "title": "Short Stories from Hogwarts of Power, Politics and Pesky Poltergeists",
+    "type": "book",
+    "continuity": "canon",
+    "era": null,
+    "inUniverseStart": null,
+    "inUniverseEnd": null,
+    "releaseDate": "2016-09-06",
+    "creators": [
+      "J. K. Rowling"
+    ],
+    "summary": "Background stories on Umbridge, Slughorn, Quirrell, Peeves and the men and women who have run the Ministry.",
+    "essential": false,
+    "fringe": true
+  },
+  {
+    "id": "heroism-hardship-and-hobbies",
+    "title": "Short Stories from Hogwarts of Heroism, Hardship and Dangerous Hobbies",
+    "type": "book",
+    "continuity": "canon",
+    "era": null,
+    "inUniverseStart": null,
+    "inUniverseEnd": null,
+    "releaseDate": "2016-09-06",
+    "creators": [
+      "J. K. Rowling"
+    ],
+    "summary": "Background stories on McGonagall, Lupin, Trelawney and Kettleburn, a teacher with too much love for dangerous beasts.",
+    "essential": false,
+    "fringe": true
+  },
+  {
+    "id": "return-to-hogwarts",
+    "title": "Harry Potter 20th Anniversary: Return to Hogwarts",
+    "type": "special",
+    "continuity": "non-canon",
+    "era": null,
+    "inUniverseStart": null,
+    "inUniverseEnd": null,
+    "releaseDate": "2022-01-01",
+    "summary": "The film cast reunites on the original sets to look back at ten years of making the eight films. A documentary, not a story.",
+    "essential": false,
+    "fringe": true,
+    "related": [
+      "philosophers-stone"
+    ]
+  },
+  {
+    "id": "hogwarts-legacy",
+    "title": "Hogwarts Legacy",
+    "type": "game",
+    "continuity": "non-canon",
+    "era": "statute-era",
+    "inUniverseStart": 1890,
+    "inUniverseEnd": 1891,
+    "releaseDate": "2023-02-10",
+    "summary": "An open-world adventure in the 1890s: a new fifth-year student explores the castle and its surroundings while a goblin rebellion brews.",
+    "essential": false,
+    "entryPoint": true
+  },
+  {
+    "id": "hogwarts-mystery",
+    "title": "Harry Potter: Hogwarts Mystery",
+    "type": "game",
+    "continuity": "non-canon",
+    "era": "years-of-peace",
+    "inUniverseStart": 1984,
+    "inUniverseEnd": 1991,
+    "releaseDate": "2018-04-25",
+    "summary": "A mobile game about a student who starts at Hogwarts in 1984, years before Harry, and investigates the disappearance of an older brother.",
+    "essential": false
+  },
+  {
+    "id": "wizards-unite",
+    "title": "Harry Potter: Wizards Unite",
+    "type": "game",
+    "continuity": "non-canon",
+    "era": null,
+    "inUniverseStart": null,
+    "inUniverseEnd": null,
+    "releaseDate": "2019-06-21",
+    "summary": "A location-based mobile game about containing magic that had leaked into the Muggle world. It closed in January 2022.",
+    "essential": false,
+    "fringe": true
+  },
+  {
+    "id": "puzzles-and-spells",
+    "title": "Harry Potter: Puzzles & Spells",
+    "type": "game",
+    "continuity": "non-canon",
+    "era": null,
+    "inUniverseStart": null,
+    "inUniverseEnd": null,
+    "releaseDate": "2020-09-22",
+    "summary": "A match-three mobile game that retells moments of the films through puzzles.",
+    "essential": false,
+    "fringe": true
+  },
+  {
+    "id": "magic-awakened",
+    "title": "Harry Potter: Magic Awakened",
+    "type": "game",
+    "continuity": "non-canon",
+    "era": "after-the-war",
+    "inUniverseStart": 2008,
+    "inUniverseEnd": 2010,
+    "releaseDate": "2021-09-09",
+    "summary": "A card and duelling game with a storybook look, set at Hogwarts some years after the war.",
+    "essential": false,
+    "fringe": true,
+    "needsReview": true,
+    "reviewNote": "The date is the first launch, in China; it reached other regions in 2023. The years of the story are approximate."
+  },
+  {
+    "id": "quidditch-champions",
+    "title": "Harry Potter: Quidditch Champions",
+    "type": "game",
+    "continuity": "non-canon",
+    "era": null,
+    "inUniverseStart": null,
+    "inUniverseEnd": null,
+    "releaseDate": "2024-09-03",
+    "summary": "A standalone Quidditch game with matches from the Burrow's back garden to the World Cup.",
+    "essential": false
+  },
+  {
+    "id": "quidditch-world-cup-game",
+    "title": "Harry Potter: Quidditch World Cup",
+    "type": "game",
+    "continuity": "non-canon",
+    "era": null,
+    "inUniverseStart": null,
+    "inUniverseEnd": null,
+    "releaseDate": "2003-10",
+    "summary": "The first game devoted entirely to Quidditch, from house matches to national teams.",
+    "essential": false
+  },
+  {
+    "id": "lego-years-1-4",
+    "title": "LEGO Harry Potter: Years 1–4",
+    "type": "game",
+    "continuity": "non-canon",
+    "era": "school-years",
+    "inUniverseStart": 1991,
+    "inUniverseEnd": 1995,
+    "releaseDate": "2010-06",
+    "summary": "The first four years rebuilt in bricks, with a lot of silent comedy and a castle full of secrets.",
+    "essential": false
+  },
+  {
+    "id": "lego-years-5-7",
+    "title": "LEGO Harry Potter: Years 5–7",
+    "type": "game",
+    "continuity": "non-canon",
+    "era": "second-war",
+    "inUniverseStart": 1995,
+    "inUniverseEnd": 1998,
+    "releaseDate": "2011-11",
+    "summary": "The brick version of the last three books, from the return of the Order to the final battle.",
+    "essential": false
+  },
+  {
+    "id": "philosophers-stone-game",
+    "title": "Harry Potter and the Philosopher's Stone (game)",
+    "type": "game",
+    "continuity": "non-canon",
+    "era": "school-years",
+    "inUniverseStart": 1991,
+    "inUniverseEnd": 1992,
+    "releaseDate": "2001-11",
+    "summary": "The first game based on the films: classes, collectible cards and a castle to explore. Its versions differ from one console to another.",
+    "essential": false,
+    "related": [
+      "philosophers-stone"
+    ]
+  },
+  {
+    "id": "chamber-of-secrets-game",
+    "title": "Harry Potter and the Chamber of Secrets (game)",
+    "type": "game",
+    "continuity": "non-canon",
+    "era": "school-years",
+    "inUniverseStart": 1992,
+    "inUniverseEnd": 1993,
+    "releaseDate": "2002-11",
+    "summary": "A larger castle to roam at night, new spells and the hunt for whatever is attacking the students.",
+    "essential": false,
+    "related": [
+      "chamber-of-secrets"
+    ]
+  },
+  {
+    "id": "prisoner-of-azkaban-game",
+    "title": "Harry Potter and the Prisoner of Azkaban (game)",
+    "type": "game",
+    "continuity": "non-canon",
+    "era": "school-years",
+    "inUniverseStart": 1993,
+    "inUniverseEnd": 1994,
+    "releaseDate": "2004",
+    "summary": "The first in the series to let you play as Harry, Ron and Hermione, each with their own skills.",
+    "essential": false,
+    "related": [
+      "prisoner-of-azkaban"
+    ]
+  },
+  {
+    "id": "goblet-of-fire-game",
+    "title": "Harry Potter and the Goblet of Fire (game)",
+    "type": "game",
+    "continuity": "non-canon",
+    "era": "school-years",
+    "inUniverseStart": 1994,
+    "inUniverseEnd": 1995,
+    "releaseDate": "2005-11",
+    "summary": "An action game built around the three Triwizard tasks, with co-operative play.",
+    "essential": false,
+    "related": [
+      "goblet-of-fire"
+    ]
+  },
+  {
+    "id": "order-of-the-phoenix-game",
+    "title": "Harry Potter and the Order of the Phoenix (game)",
+    "type": "game",
+    "continuity": "non-canon",
+    "era": "second-war",
+    "inUniverseStart": 1995,
+    "inUniverseEnd": 1996,
+    "releaseDate": "2007-06",
+    "summary": "Recreates the castle of the films in detail as you recruit members for Dumbledore's Army.",
+    "essential": false,
+    "related": [
+      "order-of-the-phoenix"
+    ]
+  },
+  {
+    "id": "half-blood-prince-game",
+    "title": "Harry Potter and the Half-Blood Prince (game)",
+    "type": "game",
+    "continuity": "non-canon",
+    "era": "second-war",
+    "inUniverseStart": 1996,
+    "inUniverseEnd": 1997,
+    "releaseDate": "2009-06",
+    "summary": "Potion-making, duels and Quidditch in the same open castle.",
+    "essential": false,
+    "related": [
+      "half-blood-prince"
+    ]
+  },
+  {
+    "id": "deathly-hallows-1-game",
+    "title": "Harry Potter and the Deathly Hallows: Part 1 (game)",
+    "type": "game",
+    "continuity": "non-canon",
+    "era": "second-war",
+    "inUniverseStart": 1997,
+    "inUniverseEnd": 1998,
+    "releaseDate": "2010-11",
+    "summary": "Leaves the school behind for an action game about being hunted.",
+    "essential": false,
+    "fringe": true
+  },
+  {
+    "id": "deathly-hallows-2-game",
+    "title": "Harry Potter and the Deathly Hallows: Part 2 (game)",
+    "type": "game",
+    "continuity": "non-canon",
+    "era": "second-war",
+    "inUniverseStart": 1998,
+    "inUniverseEnd": 1998,
+    "releaseDate": "2011-07",
+    "summary": "The Battle of Hogwarts as an action game, playable with several characters.",
+    "essential": false,
+    "fringe": true
+  }
+]
