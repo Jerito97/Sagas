@@ -5,6 +5,8 @@ import { VitePWA } from 'vite-plugin-pwa';
 // base relativa: funciona en GitHub Pages (/<repo>/) y en cualquier hosting estático.
 export default defineConfig({
   base: './',
+  // Las miniaturas quedan como archivos: incrustadas inflarían el JS inicial.
+  build: { assetsInlineLimit: (file) => (/\/art\//.test(file) ? false : undefined) },
   plugins: [
     preact(),
     VitePWA({
@@ -34,7 +36,7 @@ export default defineConfig({
           {
             urlPattern: ({ request }) => request.destination === 'image',
             handler: 'CacheFirst',
-            options: { cacheName: 'sagas-images', expiration: { maxEntries: 600 } },
+            options: { cacheName: 'sagas-images', expiration: { maxEntries: 1500 } },
           },
         ],
       },

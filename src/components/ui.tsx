@@ -3,6 +3,7 @@ import { Link, useLocation } from 'wouter-preact';
 import { Icon } from './Icon';
 import { t } from '../i18n/en';
 
+/** `title` es la sección; el nombre de la ficha va grande en la página, no acá. */
 export function Header({ title, back, right }: { title: string; back?: string; right?: ComponentChildren }) {
   const [, navigate] = useLocation();
   return (

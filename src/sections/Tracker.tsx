@@ -2,9 +2,17 @@ import { useState } from 'preact/hooks';
 import { useSaga } from '../app/saga-context';
 import { Bar, Header, Panel, ProgressRing } from '../components/ui';
 import { Icon } from '../components/Icon';
-import { t } from '../i18n/en';
+import { LinkRows } from '../components/LinkRows';
+import type { Work } from '../core/schema';
+import { formatDate, t } from '../i18n/en';
 import { mainStat, pct, statsByContinuity, statsByType } from '../core/stats';
 import { exportAll, importAll, resetProgress } from '../core/storage';
+
+/** Fecha local (AAAA-MM-DD) de un instante guardado en UTC. */
+function localDay(iso: string) {
+  const d = new Date(iso);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
 
 export function Tracker() {
   const { data, progress } = useSaga();
@@ -13,6 +21,17 @@ export function Tracker() {
   const stat = mainStat(works, progress.seen);
   const byType = statsByType(works, progress.seen, saga.workTypes);
   const byCont = statsByContinuity(works, progress.seen);
+
+  const latest = Object.entries(progress.seen)
+    .sort((a, b) => b[1].localeCompare(a[1]))
+    .map(([id]) => data.worksById.get(id))
+    .filter((w) => !!w)
+    .slice(0, 5);
+  const top = works
+    .filter((w) => progress.ratings?.[w.id])
+    .sort((a, b) => progress.ratings![b.id] - progress.ratings![a.id] || a.title.localeCompare(b.title))
+    .slice(0, 5);
+  const row = (w: Work, extra: string) => ({ href: `/${saga.id}/works/${w.id}`, title: w.title, extra, art: { folder: 'works' as const, id: w.id } });
 
   function download() {
     const blob = new Blob([exportAll()], { type: 'application/json' });
@@ -42,6 +61,17 @@ export function Tracker() {
           </p>
         </div>
       </Panel>
+
+      {latest.length > 0 && (
+        <Panel title={t.progress.recent}>
+          <LinkRows items={latest.map((w) => row(w, formatDate(localDay(progress.seen[w.id]))))} />
+        </Panel>
+      )}
+      {top.length > 0 && (
+        <Panel title={t.progress.topRated}>
+          <LinkRows items={top.map((w) => row(w, '★'.repeat(progress.ratings![w.id])))} />
+        </Panel>
+      )}
 
       <Panel title={t.progress.byType}>
         <ul class="stat-list">

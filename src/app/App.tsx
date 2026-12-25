@@ -1,9 +1,8 @@
 import { Route, Router, Switch, useParams } from 'wouter-preact';
 import { useHashLocation } from 'wouter-preact/use-hash-location';
-import { useEffect } from 'preact/hooks';
-import { useLocation } from 'wouter-preact';
 import type { ComponentChildren } from 'preact';
 import { SagaProvider } from './saga-context';
+import { ScrollMemory } from './ScrollMemory';
 import { TabBar } from './TabBar';
 import { SagaPicker } from '../sections/SagaPicker';
 import { Home } from '../sections/Home';
@@ -17,6 +16,7 @@ import { Trees } from '../sections/Trees';
 import { TreeView } from '../sections/TreeView';
 import { Timeline } from '../sections/Timeline';
 import { Search } from '../sections/Search';
+import { Favorites } from '../sections/Favorites';
 import { Quiz } from '../sections/Quiz';
 import { EncyclopediaHub, EncyclopediaList } from '../sections/Encyclopedia';
 import { EntryDetail } from '../sections/EntryDetail';
@@ -35,16 +35,10 @@ function SagaShell({ children }: { children: ComponentChildren }) {
   );
 }
 
-function ScrollTop() {
-  const [loc] = useLocation();
-  useEffect(() => window.scrollTo(0, 0), [loc]);
-  return null;
-}
-
 export function App() {
   return (
     <Router hook={useHashLocation}>
-      <ScrollTop />
+      <ScrollMemory />
       <Switch>
         <Route path="/">
           <SagaPicker />
@@ -125,6 +119,11 @@ export function App() {
         <Route path="/:saga/quiz">
           <SagaShell>
             <Quiz />
+          </SagaShell>
+        </Route>
+        <Route path="/:saga/favorites">
+          <SagaShell>
+            <Favorites />
           </SagaShell>
         </Route>
         <Route path="/:saga/progress">

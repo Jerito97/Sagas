@@ -12,7 +12,8 @@
       "book",
       "comic",
       "game"
-    ]
+    ],
+    "cover": "a-new-hope"
   },
   {
     "id": "harry-potter",
@@ -73,6 +74,7 @@
         "technology": "Artifacts",
         "species": "Peoples & creatures"
       }
-    }
+    },
+    "cover": "the-return-of-the-king"
   }
 ]

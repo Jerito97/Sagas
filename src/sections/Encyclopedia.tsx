@@ -1,10 +1,12 @@
 import { Link } from 'wouter-preact';
 import { useSaga } from '../app/saga-context';
-import { Chips, Header, Panel, RowLink } from '../components/ui';
-import { EntryGlyph, kindIcon } from '../components/EntryGlyph';
+import { Chips, Header, Panel } from '../components/ui';
+import { LinkRows } from '../components/LinkRows';
+import { EntryGlyph } from '../components/EntryGlyph';
 import { SpoilerToggle } from '../components/SpoilerToggle';
 import { useSessionState } from '../core/session-state';
 import { encyclopediaKinds, shown, type EncyclopediaEntry, type EncyclopediaKind } from '../core/entities';
+import { dailyPick } from '../core/daily';
 import type { SagaData } from '../core/data';
 import { Region } from '../core/schema/encyclopedia';
 import { t } from '../i18n/en';
@@ -22,13 +24,16 @@ export function EncyclopediaHub() {
     <main class="page">
       <Header title={t.encyclopedia.title} back={base} />
       <Panel>
-        <div class="rows">
-          {encyclopediaKinds
+        <LinkRows
+          items={encyclopediaKinds
             .filter((k) => data[k].length > 0)
-            .map((k) => (
-              <RowLink href={`${base}/explore/${k}`} icon={kindIcon[k]} title={`${v.encyclopedia.kinds[k]} · ${count(k)}`} subtitle={v.encyclopedia.kindSub[k]} />
-            ))}
-        </div>
+            .map((k) => ({
+              href: `${base}/explore/${k}`,
+              title: `${v.encyclopedia.kinds[k]} · ${count(k)}`,
+              extra: v.encyclopedia.kindSub[k],
+              art: { folder: k, id: dailyPick(data[k].filter((x) => shown(x, !!progress.spoilers)), new Date())?.id ?? '' },
+            }))}
+        />
       </Panel>
     </main>
   );
@@ -111,7 +116,7 @@ export function EncyclopediaList({ kind }: { kind: EncyclopediaKind }) {
                   const sub = entrySub(data, kind, x);
                   return (
                     <Link href={`${base}/explore/${kind}/${x.id}`} class={`entry-row ${kind === 'glossary' ? 'is-term' : ''}`}>
-                      <EntryGlyph kind={kind} id={x.id} terrain={'terrain' in x ? x.terrain : undefined} size={kind === 'glossary' ? 32 : 44} />
+                      <EntryGlyph kind={kind} id={x.id} terrain={'terrain' in x ? x.terrain : undefined} size={56} />
                       <span class="entry-row-text">
                         <span class="entry-row-title">{x.name}</span>
                         {kind === 'glossary' ? <span class="entry-row-def">{x.summary}</span> : sub && <span class="entry-row-sub mono">{sub}</span>}

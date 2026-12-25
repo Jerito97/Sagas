@@ -9,6 +9,8 @@ export const SagaEntry = z
     name: z.string().min(1),
     tagline: z.string().optional(),
     enabled: z.boolean(),
+    /** Obra cuya ilustración se usa de portada en el selector de sagas. */
+    cover: Id.optional(),
     /** Id del formateador de años (ver src/core/calendar). */
     calendar: z.enum(['bby-aby', 'gregorian', 'ages']),
     /** Tipos de obra válidos en esta saga, en el orden en que aparecen los filtros. */

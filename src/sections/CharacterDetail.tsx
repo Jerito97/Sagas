@@ -2,6 +2,9 @@ import { Link } from 'wouter-preact';
 import { useSaga } from '../app/saga-context';
 import { Badge, Header, Panel } from '../components/ui';
 import { Avatar } from '../components/Avatar';
+import { FavButton } from '../components/FavButton';
+import { LinkRows } from '../components/LinkRows';
+import { Thumb } from '../components/Thumb';
 import { FullArt } from '../components/FullArt';
 import { fullArtFor } from '../core/art';
 import { Icon } from '../components/Icon';
@@ -42,7 +45,10 @@ export function CharacterDetail({ id }: { id: string }) {
     if (!p) return null;
     return (
       <li>
-        <Link href={`${base}/characters/${cid}`}>{p.name}</Link>
+        <Link href={`${base}/characters/${cid}`}>
+          <Thumb folder="characters" id={cid} size={34} />
+          {p.name}
+        </Link>
         {extra && <span class="dim"> · {extra}</span>}
       </li>
     );
@@ -62,7 +68,7 @@ export function CharacterDetail({ id }: { id: string }) {
 
   return (
     <main class="page detail">
-      <Header title={c.name} back={`${base}/characters`} />
+      <Header title={t.characters.title} back={`${base}/characters`} right={<FavButton id={c.id} name={c.name} />} />
       {full && <FullArt src={full} alt={c.name} />}
       <div class={full ? 'detail-hero no-thumb' : 'detail-hero'}>
         {!full && <Avatar character={c} size={112} />}
@@ -192,27 +198,13 @@ export function CharacterDetail({ id }: { id: string }) {
 
       {ships.length > 0 && (
         <Panel title={t.characters.ships}>
-          <ul class="related">
-            {ships.map((sh) => (
-              <li>
-                <Link href={`${base}/explore/ships/${sh.id}`}>{sh.name}</Link>
-              </li>
-            ))}
-          </ul>
+          <LinkRows items={ships.map((sh) => ({ href: `${base}/explore/ships/${sh.id}`, title: sh.name, extra: sh.model, art: { folder: 'ships', id: sh.id } }))} />
         </Panel>
       )}
 
       {works.length > 0 && (
         <Panel title={t.characters.appearsIn}>
-          <ul class="related">
-            {works.map((w) => (
-              <li>
-                <Link href={`${base}/works/${w.id}`}>
-                  {w.title} <span class="dim">· {t.typeSingular[w.type]}</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
+          <LinkRows items={works.map((w) => ({ href: `${base}/works/${w.id}`, title: w.title, extra: t.typeSingular[w.type], art: { folder: 'works', id: w.id } }))} />
         </Panel>
       )}
 

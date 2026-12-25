@@ -42,7 +42,10 @@ src/
   sections/   pantallas (Inicio, Obras, Ficha, Por dónde empezar, Progreso)
   sagas/      tema (variables CSS) y arte SVG de cada saga
   i18n/       todos los textos de la interfaz (en)
-scripts/validate.ts
+scripts/
+  validate.ts        control de los datos
+  missing-prompts.ts prompts de las imágenes que faltan
+  art/               ilustrador propio (SVG → WebP)
 ```
 
 ---
@@ -134,7 +137,7 @@ Hay dos tipos:
   "calendar": "bby-aby", "workTypes": ["film", "series", "animated", "book", "comic", "game"] }
 ```
 
-`calendar` define cómo se muestran los años: `bby-aby` (Star Wars), `gregorian` (Harry Potter) y `ages` (Edades de la Tierra Media, a definir). `workTypes` define qué tipos se aceptan y el orden de los filtros.
+`cover` (opcional) es el id de la obra cuya ilustración se usa de portada en el selector de sagas. `calendar` define cómo se muestran los años: `bby-aby` (Star Wars), `gregorian` (Harry Potter) y `ages` (Edades de la Tierra Media, a definir). `workTypes` define qué tipos se aceptan y el orden de los filtros.
 
 ## `characters.json`: personajes
 
@@ -287,17 +290,34 @@ Un solo número encadena las Edades: Tercera Edad = el año tal cual (T.A. 3019 
 
 ## Imágenes propias (opcional)
 
-Si dejás un archivo en `data/<saga>/art/<carpeta>/<id>.svg` (también sirve `.webp` o `.png`), la app lo usa en lugar del dibujo generado. Si no existe, sigue el dibujo automático.
+Si dejás un archivo en `data/<saga>/art/<carpeta>/<id>.svg` (también sirve `.webp` o `.png`), la app lo usa en lugar de la ilustración incluida.
 
 | Carpeta | Dónde se ve |
 |---|---|
-| `characters/` | avatar hexagonal del personaje (se recorta en hexágono) |
+| `characters/` | retratos, avatares y ficha del personaje |
 | `planets/`, `ships/`, `factions/`, `glossary/` | ícono en listas y fichas de la enciclopedia |
-| `works/` | póster cuadrado de la obra |
+| `works/` | ilustración cuadrada de la obra |
 
 Ej: `data/star-wars/art/characters/yoda.svg`. Una versión `<id>--spoiler.*` solo se muestra con "Spoilers on" (ej: `anakin-skywalker--spoiler.webp` con la imagen de Vader). Si además existe `<id>--full.*` (o `<id>--spoiler--full.*`), la ficha muestra esa imagen entera arriba; la de `<id>.*` queda como miniatura recortada en las listas. Usá formato cuadrado (viewBox `0 0 96 96`) y arte propio: nada de fotos, pósters ni logos oficiales.
 
 Los prompts para generarlas están en `docs/prompts-imagenes.md` (Star Wars) y `docs/prompts-imagenes-lotr.md`. `npm run prompts:faltantes` escribe `docs/prompts-faltantes-<saga>.md` con solo los que todavía no tienen imagen.
+
+### Ilustraciones incluidas (`--drawn`)
+
+Todo lo que todavía no tiene imagen tuya muestra una ilustración propia, `<id>--drawn.webp` (miniatura) y `<id>--drawn--full.webp` (ficha). Son un respaldo: apenas existe `<id>.webp`, esa gana sola y no hace falta borrar nada. `npm run prompts:faltantes` las sigue contando como faltantes.
+
+Se dibujan por código en `scripts/art/`: `bust.mjs` arma los retratos a partir de rasgos (`people-*.mjs`), `motifs.mjs` y `objects.mjs` tienen objetos, emblemas, naves y mundos, y `works.mjs` las escenas y tapas. Para regenerarlas (necesita Playwright):
+
+```bash
+node scripts/art/render.mjs                 # todas
+node scripts/art/render.mjs 'characters/yoda'  # solo las que coinciden
+```
+
+Una entidad nueva sin dibujo muestra un ícono hasta que tenga imagen (las obras de tipo libro de Star Wars reciben una tapa automática).
+
+## Favoritos, puntaje y notas
+
+El corazón de cada ficha guarda un favorito; en las obras se puede poner de 1 a 5 estrellas y una nota privada. Todo queda en el dispositivo y viaja en el respaldo de *Progress → Export*. Los respaldos viejos siguen sirviendo.
 
 ## Buscador
 

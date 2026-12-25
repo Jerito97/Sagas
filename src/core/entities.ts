@@ -1,3 +1,4 @@
+import type { ArtFolder } from './art';
 import type { SagaData } from './data';
 import type { Faction, GlossaryTerm, Planet, Ship } from './schema';
 
@@ -21,6 +22,8 @@ export interface EntityRef {
   href: string;
   /** Tipo legible ("Planet", "Film"...), para mostrar al lado. */
   kind: string;
+  /** Carpeta de su imagen, si es algo que se ilustra. */
+  folder?: ArtFolder;
   spoiler?: boolean;
 }
 
@@ -31,12 +34,12 @@ export interface EntityRef {
 export function resolveRef(data: SagaData, id: string, labels: Record<string, string>): EntityRef | null {
   const base = `/${data.saga.id}`;
   const w = data.worksById.get(id);
-  if (w) return { id, title: w.title, href: `${base}/works/${id}`, kind: labels[w.type] ?? w.type };
+  if (w) return { id, title: w.title, href: `${base}/works/${id}`, kind: labels[w.type] ?? w.type, folder: 'works' };
   const c = data.charactersById.get(id);
-  if (c) return { id, title: c.name, href: `${base}/characters/${id}`, kind: labels.character };
+  if (c) return { id, title: c.name, href: `${base}/characters/${id}`, kind: labels.character, folder: 'characters' };
   for (const kind of encyclopediaKinds) {
     const e = data[kind].find((x) => x.id === id);
-    if (e) return { id, title: e.name, href: `${base}/explore/${kind}/${id}`, kind: labels[kind], spoiler: e.spoiler };
+    if (e) return { id, title: e.name, href: `${base}/explore/${kind}/${id}`, kind: labels[kind], folder: kind, spoiler: e.spoiler };
   }
   const ev = data.timeline.find((x) => x.id === id);
   if (ev) return { id, title: ev.title, href: `${base}/timeline`, kind: labels.event, spoiler: ev.spoiler };

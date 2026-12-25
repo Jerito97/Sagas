@@ -6,6 +6,8 @@ import { WorkArt } from './WorkArt';
 import { Badge } from './ui';
 import { Icon } from './Icon';
 import { SeenButton } from './SeenButton';
+import { Stars } from './YourTake';
+import { useSaga } from '../app/saga-context';
 
 export function workYears(w: Work, cal: Calendar): string | null {
   return w.inUniverseStart === null || w.inUniverseEnd === null ? null : cal.range(w.inUniverseStart, w.inUniverseEnd);
@@ -36,6 +38,7 @@ export function WorkCard({
   index?: number;
 }) {
   const years = workYears(work, cal);
+  const rating = useSaga().progress.ratings?.[work.id];
   return (
     <article class={`work-card ${seen ? 'is-seen' : ''}`}>
       <Link href={href} class="work-card-link">
@@ -60,6 +63,7 @@ export function WorkCard({
           <p class="work-card-meta mono dim">
             <Icon name="calendar" size={13} /> {formatDate(work.releaseDate)}
           </p>
+          {rating ? <Stars value={rating} /> : null}
         </div>
       </Link>
       <SeenButton sagaId={sagaId} work={work} seen={seen} compact />

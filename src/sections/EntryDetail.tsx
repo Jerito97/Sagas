@@ -1,9 +1,10 @@
-import { Link } from 'wouter-preact';
 import type { ComponentChildren } from 'preact';
 import { useSaga } from '../app/saga-context';
 import { Badge, Header, Panel } from '../components/ui';
 import { Icon } from '../components/Icon';
 import { EntryGlyph } from '../components/EntryGlyph';
+import { FavButton } from '../components/FavButton';
+import { LinkRows, type RowItem } from '../components/LinkRows';
 import { FullArt } from '../components/FullArt';
 import { fullArtFor } from '../core/art';
 import { SpoilerToggle } from '../components/SpoilerToggle';
@@ -47,20 +48,9 @@ export function EntryDetail({ kind, id }: { kind: EncyclopediaKind; id: string }
   const labels = { ...t.typeSingular, ...v.refKinds };
   const cal = data.calendar;
   const char = (cid: string) => data.charactersById.get(cid);
-  const linkList = (items: { href: string; title: string; extra?: string }[]) => (
-    <ul class="related">
-      {items.map((i) => (
-        <li>
-          <Link href={i.href}>
-            {i.title}
-            {i.extra && <span class="dim"> · {i.extra}</span>}
-          </Link>
-        </li>
-      ))}
-    </ul>
-  );
+  const linkList = (items: RowItem[]) => <LinkRows items={items} />;
   const people = (ids: string[]) =>
-    linkList(ids.map(char).filter((c) => !!c).map((c) => ({ href: `${base}/characters/${c!.id}`, title: c!.name })));
+    linkList(ids.map(char).filter((c) => !!c).map((c) => ({ href: `${base}/characters/${c!.id}`, title: c!.name, art: { folder: 'characters' as const, id: c!.id } })));
 
   const facts: [string, ComponentChildren][] = [];
   if ('region' in e && e.region) facts.push([enc.region, e.region]);
@@ -87,7 +77,7 @@ export function EntryDetail({ kind, id }: { kind: EncyclopediaKind; id: string }
 
   return (
     <main class="page detail">
-      <Header title={e.name} back={back} />
+      <Header title={enc.kinds[kind]} back={back} right={<FavButton id={e.id} name={e.name} />} />
       {full && <FullArt src={full} alt={e.name} />}
       <div class={full ? 'detail-hero no-thumb' : 'detail-hero'}>
         {!full && <EntryGlyph kind={kind} id={e.id} terrain={'terrain' in e ? e.terrain : undefined} size={104} />}
@@ -132,19 +122,19 @@ export function EntryDetail({ kind, id }: { kind: EncyclopediaKind; id: string }
 
       {leaders.length > 0 && <Panel title={enc.leaders}>{people(leaders)}</Panel>}
       {owners.length > 0 && <Panel title={enc.owners}>{people(owners)}</Panel>}
-      {usedBy.length > 0 && <Panel title={enc.usedBy}>{linkList(usedBy.map((r) => ({ href: r!.href, title: r!.title })))}</Panel>}
+      {usedBy.length > 0 && <Panel title={enc.usedBy}>{linkList(usedBy.map((r) => ({ href: r!.href, title: r!.title, art: r!.folder && { folder: r!.folder, id: r!.id } })))}</Panel>}
       {natives.length > 0 && <Panel title={enc.natives}>{people(natives.map((c) => c.id))}</Panel>}
       {members.length > 0 && <Panel title={enc.members}>{people(members.map((c) => c.id))}</Panel>}
 
       {works.length > 0 && (
-        <Panel title={enc.seenIn}>{linkList(works.map((w) => ({ href: `${base}/works/${w.id}`, title: w.title, extra: t.typeSingular[w.type] })))}</Panel>
+        <Panel title={enc.seenIn}>{linkList(works.map((w) => ({ href: `${base}/works/${w.id}`, title: w.title, extra: t.typeSingular[w.type], art: { folder: 'works', id: w.id } })))}</Panel>
       )}
 
-      {related.length > 0 && <Panel title={enc.related}>{linkList(related.map((r) => ({ href: r!.href, title: r!.title, extra: r!.kind })))}</Panel>}
+      {related.length > 0 && <Panel title={enc.related}>{linkList(related.map((r) => ({ href: r!.href, title: r!.title, extra: r!.kind, art: r!.folder && { folder: r!.folder, id: r!.id } })))}</Panel>}
 
       {mentioned.length > 0 && (
         <Panel title={enc.mentionedIn}>
-          {linkList(mentioned.map((b) => ({ href: `${base}/explore/${b.kind}/${b.entry.id}`, title: b.entry.name, extra: enc.singular[b.kind] })))}
+          {linkList(mentioned.map((b) => ({ href: `${base}/explore/${b.kind}/${b.entry.id}`, title: b.entry.name, extra: enc.singular[b.kind], art: { folder: b.kind, id: b.entry.id } })))}
         </Panel>
       )}
 

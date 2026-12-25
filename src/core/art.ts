@@ -1,6 +1,8 @@
+import { pickArt } from './art-pick';
+
 /**
- * Arte propio opcional: si existe `data/<saga>/art/<carpeta>/<id>.svg` (o .webp/.png),
- * se usa en lugar del dibujo generado. Solo se cargan las URLs; cada archivo baja cuando se muestra.
+ * Arte propio en `data/<saga>/art/<carpeta>/` (.svg, .webp o .png). Ver art-pick.ts para los nombres.
+ * Solo se cargan las URLs; cada archivo baja cuando se muestra.
  */
 const files = import.meta.glob<string>('/data/*/art/*/*.{svg,webp,png}', { query: '?url', import: 'default', eager: true });
 
@@ -12,17 +14,17 @@ for (const [path, url] of Object.entries(files)) {
   if (m) index.set(`${m[1]}/${m[2]}/${m[3]}`, url);
 }
 
-/** Con spoilers activados, `<id>--spoiler.*` tiene prioridad (ej: Anakin → su imagen como Vader). */
+const pick = (sagaId: string, folder: ArtFolder, id: string, spoilers: boolean) =>
+  pickArt((k) => index.has(k), `${sagaId}/${folder}/${id}`, spoilers);
+
+/** Miniatura para listas y tarjetas. */
 export function artFor(sagaId: string, folder: ArtFolder, id: string, spoilers = false): string | undefined {
-  return (spoilers && index.get(`${sagaId}/${folder}/${id}--spoiler`)) || index.get(`${sagaId}/${folder}/${id}`);
+  const key = pick(sagaId, folder, id, spoilers);
+  return key && index.get(key);
 }
 
-/**
- * Imagen entera para la ficha (`<id>--full.*`), sin el recorte de la miniatura.
- * Con spoilers activados y una variante `--spoiler`, solo vale `<id>--spoiler--full`.
- */
+/** Imagen grande de la misma variante que muestra la miniatura; undefined si no existe. */
 export function fullArtFor(sagaId: string, folder: ArtFolder, id: string, spoilers = false): string | undefined {
-  const key = `${sagaId}/${folder}/${id}`;
-  if (spoilers && index.has(`${key}--spoiler`)) return index.get(`${key}--spoiler--full`);
-  return index.get(`${key}--full`);
+  const key = pick(sagaId, folder, id, spoilers);
+  return key && index.get(`${key}--full`);
 }

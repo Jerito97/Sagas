@@ -31,9 +31,10 @@ function hash(id: string) {
 
 /** Arte propio: los planetas se dibujan como esferas generativas; el resto usa su ícono en un hexágono. */
 export function EntryGlyph({ kind, id, terrain, size = 44 }: { kind: EncyclopediaKind; id: string; terrain?: string; size?: number }) {
-  const saga = useSaga().data.saga;
+  const { data, progress } = useSaga();
+  const saga = data.saga;
   const sagaId = saga.id;
-  const art = artFor(sagaId, kind as ArtFolder, id);
+  const art = artFor(sagaId, kind as ArtFolder, id, !!progress.spoilers);
   if (art) return <img class="entry-glyph art-img" src={art} width={size} height={size} alt="" loading="lazy" />;
   if (kind === 'planets' && saga.labels?.placeGlyph === 'map') {
     return (
@@ -67,5 +68,3 @@ export function EntryGlyph({ kind, id, terrain, size = 44 }: { kind: Encyclopedi
     </span>
   );
 }
-
-export const kindIcon = icons;

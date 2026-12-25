@@ -1,6 +1,9 @@
+import { Link } from 'wouter-preact';
 import { useSaga } from '../app/saga-context';
 import { Chips, Header } from '../components/ui';
 import { CharacterRow } from '../components/CharacterRow';
+import { Icon } from '../components/Icon';
+import { Thumb } from '../components/Thumb';
 import { t } from '../i18n/en';
 import { vocab } from '../i18n/vocab';
 import { useSessionState } from '../core/session-state';
@@ -12,6 +15,7 @@ export function Characters() {
   const { saga, characters } = data;
   const [q, setQ] = useSessionState(`${saga.id}:chars:q`, '');
   const [group, setGroup] = useSessionState<'all' | 'force' | 'others'>(`${saga.id}:chars:group`, 'all');
+  const [view, setView] = useSessionState<'grid' | 'list'>('chars:view', 'grid');
   const needle = norm(q.trim());
   const list = characters
     .filter((c) => group === 'all' || (group === 'force') === !!c.forceSensitive)
@@ -24,7 +28,15 @@ export function Characters() {
 
   return (
     <main class="page">
-      <Header title={t.characters.title} back={`/${saga.id}`} />
+      <Header
+        title={t.characters.title}
+        back={`/${saga.id}`}
+        right={
+          <button class="icon-btn" aria-label={view === 'grid' ? t.characters.viewList : t.characters.viewGrid} onClick={() => setView(view === 'grid' ? 'list' : 'grid')}>
+            <Icon name={view === 'grid' ? 'list' : 'grid'} />
+          </button>
+        }
+      />
       <div class="filters">
         <input
           class="search-input"
@@ -46,12 +58,23 @@ export function Characters() {
         />
         <p class="count mono">{t.characters.count(list.length)}</p>
       </div>
-      <div class="list">
-        {list.map((c) => (
-          <CharacterRow character={c} href={`/${saga.id}/characters/${c.id}`} />
-        ))}
-        {!list.length && <p class="empty">{t.characters.empty}</p>}
-      </div>
+      {view === 'grid' ? (
+        <div class="portraits">
+          {list.map((c) => (
+            <Link href={`/${saga.id}/characters/${c.id}`} class="portrait" key={c.id}>
+              <Thumb folder="characters" id={c.id} size={160} />
+              <span class="portrait-name">{c.name}</span>
+            </Link>
+          ))}
+        </div>
+      ) : (
+        <div class="list">
+          {list.map((c) => (
+            <CharacterRow character={c} href={`/${saga.id}/characters/${c.id}`} key={c.id} />
+          ))}
+        </div>
+      )}
+      {!list.length && <p class="empty">{t.characters.empty}</p>}
     </main>
   );
 }

@@ -1,10 +1,14 @@
 import { useState } from 'preact/hooks';
-import { Link } from 'wouter-preact';
 import { useSaga } from '../app/saga-context';
 import { Badge, Header, Panel } from '../components/ui';
 import { WorkArt } from '../components/WorkArt';
 import { SeenButton } from '../components/SeenButton';
 import { VerdictBadge, workYears } from '../components/WorkCard';
+import { FavButton } from '../components/FavButton';
+import { LinkRows } from '../components/LinkRows';
+import { YourTake } from '../components/YourTake';
+import { Zoomable } from '../components/FullArt';
+import { fullArtFor } from '../core/art';
 import { Icon } from '../components/Icon';
 import { CharacterRow } from '../components/CharacterRow';
 import { EventCard } from '../components/EventCard';
@@ -27,14 +31,21 @@ export function WorkDetail({ id }: { id: string }) {
   }
 
   const era = work.era ? erasById.get(work.era) : null;
+  const full = fullArtFor(saga.id, 'works', work.id);
   const years = workYears(work, calendar);
   const related = (work.related ?? []).map((r) => worksById.get(r)).filter((w) => !!w);
 
   return (
     <main class="page detail">
-      <Header title={work.title} back={back} />
+      <Header title={t.works.title} back={back} right={<FavButton id={work.id} name={work.title} />} />
       <div class="detail-hero">
-        <WorkArt work={work} size={128} />
+        {full ? (
+          <Zoomable src={full} alt={work.title}>
+            <WorkArt work={work} size={128} />
+          </Zoomable>
+        ) : (
+          <WorkArt work={work} size={128} />
+        )}
         <div class="detail-head">
           {work.episode && <p class="mono dim">{t.works.episode(work.episode)}</p>}
           <h2 class="detail-title">{work.title}</h2>
@@ -89,6 +100,8 @@ export function WorkDetail({ id }: { id: string }) {
           </div>
         )}
       </Panel>
+
+      <YourTake key={work.id} workId={work.id} />
 
       {work.authorNote?.text && (
         <Panel class="author-note" title={t.works.authorNote}>
@@ -156,15 +169,7 @@ export function WorkDetail({ id }: { id: string }) {
 
       {related.length > 0 && (
         <Panel title={t.works.related}>
-          <ul class="related">
-            {related.map((r) => (
-              <li>
-                <Link href={`/${saga.id}/works/${r!.id}`}>
-                  {r!.title} <span class="dim">· {t.typeSingular[r!.type]}</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
+          <LinkRows items={related.map((r) => ({ href: `/${saga.id}/works/${r.id}`, title: r.title, extra: t.typeSingular[r.type], art: { folder: 'works', id: r.id } }))} />
         </Panel>
       )}
     </main>

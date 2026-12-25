@@ -11,6 +11,12 @@ export interface Progress {
   quiz: Record<string, QuizRecord>;
   /** Mostrar revelaciones de la trama (alias, relaciones, resúmenes con spoilers). */
   spoilers?: boolean;
+  /** Favoritos de cualquier tipo: id → fecha ISO. */
+  favorites?: Record<string, string>;
+  /** Puntaje personal de una obra, de 1 a 5. */
+  ratings?: Record<string, number>;
+  /** Nota privada de una obra. */
+  notes?: Record<string, string>;
 }
 
 export interface QuizRecord {
@@ -26,9 +32,22 @@ const PREFIX = 'sagas:v1:';
 const empty = (): Progress => ({ version: 1, seen: {}, order: null, quiz: {} });
 const listeners = new Set<() => void>();
 
+const isMap = (x: unknown, type: string) => typeof x === 'object' && x !== null && Object.values(x).every((v) => typeof v === type);
+const isMapOrMissing = (x: unknown, type: string) => x === undefined || isMap(x, type);
+
 function isProgress(x: unknown): x is Progress {
   const p = x as Progress;
-  return !!p && p.version === 1 && typeof p.seen === 'object' && p.seen !== null && typeof p.quiz === 'object';
+  return (
+    !!p &&
+    p.version === 1 &&
+    typeof p.seen === 'object' &&
+    p.seen !== null &&
+    typeof p.quiz === 'object' &&
+    p.quiz !== null &&
+    isMapOrMissing(p.favorites, 'string') &&
+    isMapOrMissing(p.ratings, 'number') &&
+    isMapOrMissing(p.notes, 'string')
+  );
 }
 
 export function readProgress(sagaId: string): Progress {
@@ -57,6 +76,27 @@ export function toggleSeen(sagaId: string, workId: string) {
     else seen[workId] = new Date().toISOString();
     return { ...p, seen };
   });
+}
+
+/** Copia de un mapa con la clave puesta, o sin ella si el valor está vacío. */
+function withKey<T>(map: Record<string, T> | undefined, id: string, value: T | null): Record<string, T> {
+  const next = { ...map };
+  if (value) next[id] = value;
+  else delete next[id];
+  return next;
+}
+
+export function toggleFavorite(sagaId: string, id: string) {
+  updateProgress(sagaId, (p) => ({ ...p, favorites: withKey(p.favorites, id, p.favorites?.[id] ? null : new Date().toISOString()) }));
+}
+
+/** Puntaje de 1 a 5; 0 lo borra. */
+export function setRating(sagaId: string, workId: string, stars: number) {
+  updateProgress(sagaId, (p) => ({ ...p, ratings: withKey(p.ratings, workId, Math.max(0, Math.min(5, Math.round(stars)))) }));
+}
+
+export function setNote(sagaId: string, workId: string, text: string) {
+  updateProgress(sagaId, (p) => ({ ...p, notes: withKey(p.notes, workId, text.trim()) }));
 }
 
 export function setOrder(sagaId: string, orderId: string) {
