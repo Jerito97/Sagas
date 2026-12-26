@@ -1,5 +1,7 @@
 import type { ComponentChildren } from 'preact';
 import { useRef, useState } from 'preact/hooks';
+import { artFor, type ArtFolder } from '../core/art';
+import { useSaga } from '../app/saga-context';
 import { t } from '../i18n/en';
 import { Icon } from './Icon';
 
@@ -40,10 +42,21 @@ export function Zoomable({ src, alt, class: cls, children }: { src: string; alt:
 /** Imagen entera arriba de la ficha; la miniatura recortada queda para las listas. */
 export function FullArt({ src, alt }: { src: string; alt: string }) {
   return (
-    <figure class="detail-art">
+    <figure class="detail-art hero-art">
       <Zoomable src={src} alt={alt}>
         <img src={src} alt={alt} decoding="async" />
       </Zoomable>
     </figure>
   );
+}
+
+/** La propia imagen, ampliada y desenfocada: tiñe el fondo de la ficha con sus colores. */
+export function Backdrop({ folder, id }: { folder: ArtFolder; id: string }) {
+  const { data, progress } = useSaga();
+  const src = artFor(data.saga.id, folder, id, !!progress.spoilers);
+  return src ? (
+    <div class="backdrop" aria-hidden="true">
+      <img src={src} alt="" />
+    </div>
+  ) : null;
 }

@@ -1,18 +1,27 @@
 /**
- * Registro de sagas: cada una aporta su tema (variables CSS bajo [data-saga="<id>"]) y su arte (SVG).
- * Para sumar una saga: crear src/sagas/<id>/ con theme.css y Hero.tsx, e importarlos acá.
+ * Registro de sagas: cada una aporta su tema (variables CSS bajo [data-saga="<id>"]) y su escena de cabecera.
+ * Para sumar una saga: crear src/sagas/<id>/ con theme.css y scene.webp (ver scripts/art/scenes.mjs), e importarlos acá.
  */
-import type { ComponentType } from 'preact';
 import './star-wars/theme.css';
-import { StarWarsHero } from './star-wars/Hero';
+import starWars from './star-wars/scene.webp';
 import './lord-of-the-rings/theme.css';
-import { LotrHero } from './lord-of-the-rings/Hero';
+import lotr from './lord-of-the-rings/scene.webp';
 import './harry-potter/theme.css';
-import { HpHero } from './harry-potter/Hero';
+import hp from './harry-potter/scene.webp';
 
-/** Ilustración de cabecera del inicio de cada saga. */
-export const sagaHeroes: Record<string, ComponentType<{ name: string; tagline?: string }>> = {
-  'star-wars': StarWarsHero,
-  'lord-of-the-rings': LotrHero,
-  'harry-potter': HpHero,
+export type AmbientMode = 'stars' | 'embers' | 'candles';
+
+export interface SagaLook {
+  /** Imagen de cabecera del inicio y del selector de sagas. */
+  scene: string;
+  /** Partículas que flotan sobre la escena. */
+  ambient: AmbientMode;
+  /** Forma del retrato chico en las listas. */
+  avatar: 'hex' | 'round';
+}
+
+export const sagaLooks: Record<string, SagaLook | undefined> = {
+  'star-wars': { scene: starWars, ambient: 'stars', avatar: 'hex' },
+  'lord-of-the-rings': { scene: lotr, ambient: 'embers', avatar: 'round' },
+  'harry-potter': { scene: hp, ambient: 'candles', avatar: 'round' },
 };

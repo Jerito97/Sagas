@@ -7,7 +7,7 @@ import { VerdictBadge, workYears } from '../components/WorkCard';
 import { FavButton } from '../components/FavButton';
 import { LinkRows } from '../components/LinkRows';
 import { YourTake } from '../components/YourTake';
-import { Zoomable } from '../components/FullArt';
+import { Backdrop, Zoomable } from '../components/FullArt';
 import { fullArtFor } from '../core/art';
 import { Icon } from '../components/Icon';
 import { CharacterRow } from '../components/CharacterRow';
@@ -37,11 +37,12 @@ export function WorkDetail({ id }: { id: string }) {
 
   return (
     <main class="page detail">
+      <Backdrop folder="works" id={work.id} />
       <Header title={t.works.title} back={back} right={<FavButton id={work.id} name={work.title} />} />
       <div class="detail-hero">
         {full ? (
-          <Zoomable src={full} alt={work.title}>
-            <WorkArt work={work} size={128} />
+          <Zoomable class="hero-art" src={full} alt={work.title}>
+            <img class="work-art art-img" src={full} width={200} height={200} alt="" decoding="async" />
           </Zoomable>
         ) : (
           <WorkArt work={work} size={128} />

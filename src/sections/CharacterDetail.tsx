@@ -5,7 +5,7 @@ import { Avatar } from '../components/Avatar';
 import { FavButton } from '../components/FavButton';
 import { LinkRows } from '../components/LinkRows';
 import { Thumb } from '../components/Thumb';
-import { FullArt } from '../components/FullArt';
+import { Backdrop, FullArt } from '../components/FullArt';
 import { fullArtFor } from '../core/art';
 import { Icon } from '../components/Icon';
 import { SpoilerToggle } from '../components/SpoilerToggle';
@@ -68,6 +68,7 @@ export function CharacterDetail({ id }: { id: string }) {
 
   return (
     <main class="page detail">
+      <Backdrop folder="characters" id={c.id} />
       <Header title={t.characters.title} back={`${base}/characters`} right={<FavButton id={c.id} name={c.name} />} />
       {full && <FullArt src={full} alt={c.name} />}
       <div class={full ? 'detail-hero no-thumb' : 'detail-hero'}>

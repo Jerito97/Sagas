@@ -1,50 +1,46 @@
 /* ==========================================================
-   Harry Potter — biblioteca de noche: azul tinta, borgoña y luz de velas.
+   Harry Potter — castillo de noche: tinta, borgoña y luz de velas.
    Solo variables y adornos: la estructura vive en base.css.
    ========================================================== */
 [data-saga='harry-potter'] {
-  --bg: #0e0d18;
-  --bg-2: #1a1828;
-  --panel: rgba(31, 27, 44, 0.9);
-  --panel-border: rgba(230, 184, 92, 0.28);
-  --panel-glow: rgba(230, 184, 92, 0.06);
-  --text: #f4ecdc;
-  --text-dim: #b3aabd;
-  --accent: #e6b85c;
-  --accent-soft: rgba(230, 184, 92, 0.13);
-  --amber: #e0685f;
-  --amber-soft: rgba(224, 104, 95, 0.15);
-  --radius: 10px;
-  --font-display: 'Hoefler Text', 'Baskerville', 'Palatino Linotype', Georgia, serif;
-  --font-body: 'Hoefler Text', 'Baskerville', 'Palatino Linotype', Georgia, serif;
-  --font-mono: 'Hoefler Text', 'Baskerville', 'Palatino Linotype', Georgia, serif;
+  --bg: #0b0a14;
+  --bg-2: #1a1729;
+  --surface: rgba(190, 175, 240, 0.065);
+  --surface-2: rgba(190, 175, 240, 0.115);
+  --line: rgba(230, 200, 140, 0.16);
+  --panel-border: rgba(230, 190, 110, 0.32);
+  --text: #f5eede;
+  --text-dim: #aca5bd;
+  --accent: #ecc273;
+  --accent-soft: rgba(236, 194, 115, 0.13);
+  --amber: #ea7a6b;
+  --amber-soft: rgba(234, 122, 107, 0.16);
+  --on-amber: #230806;
+  --radius: 18px;
+  --chip-radius: 999px;
+  --art-radius: 12px;
+  --art-radius-lg: 20px;
+  --portrait-radius: 60px 60px 12px 12px; /* ventana de arco */
+  --display-weight: 600;
+  --font-display: 'Cormorant Garamond', 'Hoefler Text', Baskerville, Georgia, serif;
+  --font-body: 'Spectral', 'Hoefler Text', Baskerville, Georgia, serif;
+  --font-mono: 'Spectral', 'Hoefler Text', Baskerville, Georgia, serif;
+  --hero-size: clamp(66px, 19.5vw, 84px);
+  --tree-size: 14.5px;
+  --scene-pos: 46% 40%;
+  --wash:
+    radial-gradient(ellipse 90% 40% at 80% 0, rgba(80, 74, 160, 0.26), transparent),
+    radial-gradient(ellipse 90% 45% at 0 100%, rgba(130, 40, 46, 0.2), transparent);
 }
-
-[data-saga='harry-potter'] body {
-  background:
-    radial-gradient(ellipse at 50% -10%, rgba(230, 184, 92, 0.12), transparent 50%),
-    radial-gradient(ellipse at 100% 60%, rgba(140, 38, 46, 0.16), transparent 55%),
-    radial-gradient(ellipse at 0% 110%, rgba(52, 78, 140, 0.2), transparent 60%),
-    var(--bg);
-  background-attachment: fixed;
-}
-
-/* Lomo encuadernado: un filete borgoña arriba de cada panel */
-[data-saga='harry-potter'] .panel { box-shadow: inset 0 3px 0 -1px rgba(176, 52, 58, 0.75), inset 0 0 0 4px rgba(230, 184, 92, 0.04); }
-[data-saga='harry-potter'] .panel-title,
-[data-saga='harry-potter'] .topbar-title { letter-spacing: 0.02em; font-style: italic; }
-[data-saga='harry-potter'] .mono { font-size: 0.92em; letter-spacing: 0.02em; font-variant-numeric: lining-nums; }
-[data-saga='harry-potter'] .tabbar { background: rgba(12, 11, 20, 0.95); }
-[data-saga='harry-potter'] .btn-primary { box-shadow: 0 0 14px rgba(224, 104, 95, 0.3); }
-[data-saga='harry-potter'] .glyph-places { background: linear-gradient(160deg, rgba(110, 130, 200, 0.35), rgba(110, 130, 200, 0.06)); color: #b9c4f0; }
-
-[data-saga='harry-potter'] .hero-title {
-  font-size: 42px;
-  line-height: 1;
-  letter-spacing: 0.02em;
-  text-transform: none;
+[data-saga='harry-potter'] :is(.hero-title, .topbar-title, .panel-title, .detail-title, .era-title, .next-title, .discover-title, .quiz-question, .quiz-level-name, .quiz-feedback-title, .tree-card-name, .entry-group-title, .event-card.is-major .event-title) { font-style: italic; }
+[data-saga='harry-potter'] .hero-title { line-height: 0.84; color: #fff3d6; }
+[data-saga='harry-potter'] .mono { font-size: 0.92em; letter-spacing: 0; font-variant-numeric: lining-nums; }
+[data-saga='harry-potter'] .detail > .panel > .summary:first-child::first-letter {
+  float: left;
+  font-family: var(--font-display);
   font-style: italic;
-  color: #fbe9b8;
-  text-shadow: 0 0 18px rgba(255, 176, 60, 0.5), 0 1px 0 #000;
+  font-size: 3.1em;
+  line-height: 0.76;
+  padding: 0.09em 0.1em 0 0;
+  color: var(--accent);
 }
-[data-saga='harry-potter'] .hero-tagline { color: var(--accent); letter-spacing: 0.24em; }

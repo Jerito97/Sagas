@@ -4,6 +4,7 @@ import type { ComponentChildren } from 'preact';
 import { SagaProvider } from './saga-context';
 import { ScrollMemory } from './ScrollMemory';
 import { TabBar } from './TabBar';
+import { aroundNav } from './transition';
 import { SagaPicker } from '../sections/SagaPicker';
 import { Home } from '../sections/Home';
 import { Works } from '../sections/Works';
@@ -37,7 +38,7 @@ function SagaShell({ children }: { children: ComponentChildren }) {
 
 export function App() {
   return (
-    <Router hook={useHashLocation}>
+    <Router hook={useHashLocation} aroundNav={aroundNav}>
       <ScrollMemory />
       <Switch>
         <Route path="/">

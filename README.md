@@ -4,7 +4,7 @@ Guía personal (PWA, instalable en iPhone) de mis sagas favoritas. Incluye **Sta
 
 - Sin cuentas ni backend: el progreso se guarda en el dispositivo (localStorage) y se puede exportar/importar desde **Progress**.
 - Funciona offline una vez abierta.
-- Todo el arte es propio (CSS/SVG). Sin logos, pósters ni tipografías oficiales.
+- Todo el arte es propio (CSS/SVG/shaders). Sin logos, pósters ni tipografías oficiales: las que se usan son libres (OFL).
 
 ## Uso rápido
 
@@ -329,6 +329,6 @@ No necesita datos propios: indexa obras, personajes, sucesos, eras, árboles, pl
 1. Entrada en `data/sagas.json` (con `enabled: false` mientras se arma).
 2. Carpeta `data/<id>/` con sus JSON.
 3. `src/sagas/<id>/theme.css`: variables bajo `[data-saga='<id>']` (copiá las de Star Wars como base).
-4. `src/sagas/<id>/Hero.tsx` (arte de cabecera), registrado en `src/sagas/index.ts`.
+4. `src/sagas/<id>/scene.webp` (imagen de cabecera), registrada en `src/sagas/index.ts` junto con sus partículas (`stars`, `embers` o `candles`). Las tres actuales se calculan con shaders propios: `PLAYWRIGHT=<ruta> node scripts/art/scenes.mjs [saga]`.
 5. Si hace falta, un calendario nuevo en `src/core/calendar`.
 

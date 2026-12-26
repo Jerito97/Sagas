@@ -4,6 +4,7 @@ import { sagas } from '../core/data';
 import { fullArtFor } from '../core/art';
 import { readProgress } from '../core/storage';
 import { t } from '../i18n/en';
+import { sagaLooks } from '../sagas';
 import { Icon } from '../components/Icon';
 
 export function SagaPicker() {
@@ -23,7 +24,7 @@ export function SagaPicker() {
         {[...sagas]
           .sort((a, b) => Number(b.enabled) - Number(a.enabled))
           .map((s) => {
-            const cover = s.cover && fullArtFor(s.id, 'works', s.cover);
+            const cover = sagaLooks[s.id]?.scene ?? (s.cover && fullArtFor(s.id, 'works', s.cover));
             const seen = Object.keys(readProgress(s.id).seen).length;
             const body = (
               <>

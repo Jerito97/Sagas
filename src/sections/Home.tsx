@@ -4,6 +4,7 @@ import { useSaga } from '../app/saga-context';
 import { Bar, Panel, ProgressRing, RowLink } from '../components/ui';
 import { Icon } from '../components/Icon';
 import { SeenButton } from '../components/SeenButton';
+import { Backdrop } from '../components/FullArt';
 import { Thumb } from '../components/Thumb';
 import { WorkArt } from '../components/WorkArt';
 import { workYears } from '../components/WorkCard';
@@ -14,13 +15,13 @@ import { nextUp, resolveOrder } from '../core/orders';
 import { encyclopediaKinds } from '../core/entities';
 import { dailyPick, discoverPool } from '../core/daily';
 import type { ArtFolder } from '../core/art';
-import { sagaHeroes } from '../sagas';
+import { Hero } from '../components/Hero';
+import { fullArtFor } from '../core/art';
 
 export function Home() {
   const { data, progress } = useSaga();
   const { saga, works, orders } = data;
   const v = vocab(saga);
-  const Hero = sagaHeroes[saga.id];
   const stat = mainStat(works, progress.seen);
   const order = orders.find((o) => o.id === progress.order) ?? null;
   const items = order ? resolveOrder(order, works) : [];
@@ -33,6 +34,7 @@ export function Home() {
   const pool = useMemo(() => discoverPool(data, !!progress.spoilers), [data, progress.spoilers]);
   const [step, setStep] = useState(0);
   const pick = dailyPick(pool, new Date(), step);
+  const pickArt = pick && fullArtFor(saga.id, pick.folder, pick.id, !!progress.spoilers);
   const kindLabel = (f: ArtFolder) => (f === 'characters' ? v.refKinds.character : v.refKinds[f as keyof typeof v.refKinds]);
   // Cada colección se ilustra con una entrada distinta cada día.
   const cover = (folder: ArtFolder) => dailyPick(pool.filter((p) => p.folder === folder), new Date())?.id ?? '';
@@ -42,22 +44,17 @@ export function Home() {
   ];
 
   const startPanel = (
-    <Panel class="start-panel">
+    <section class="start-panel">
       <div class="start-head">
-        <span class="start-icon">
-          <Icon name="start" size={26} />
-        </span>
-        <div>
-          <h2 class="panel-title">{order ? t.home.watchOrders : t.home.whereToStart}</h2>
-          <p class="panel-sub">{t.home.whereToStartSub}</p>
-        </div>
+        <h2 class="panel-title">{order ? t.home.watchOrders : t.home.whereToStart}</h2>
+        <p class="panel-sub">{t.home.whereToStartSub}</p>
       </div>
       <div class="rows">
         {orders.map((o) => (
           <RowLink href={`${base}/start/${o.id}`} icon={o.icon ?? 'star'} title={o.name} subtitle={o.description} />
         ))}
       </div>
-    </Panel>
+    </section>
   );
 
   return (
@@ -66,10 +63,11 @@ export function Home() {
         <Icon name="sagas" size={16} />
         {t.allSagas}
       </Link>
-      {Hero ? <Hero name={saga.name} tagline={saga.tagline} /> : <h1>{saga.name}</h1>}
+      <Hero sagaId={saga.id} name={saga.name} tagline={saga.tagline} />
 
       {order && next && (
         <section class="panel next-panel" aria-label={t.home.whatsNext}>
+          <Backdrop folder="works" id={next.id} />
           <Link href={`${base}/works/${next.id}`} class="next-link">
             <WorkArt work={next} size={104} />
             <span class="next-body">
@@ -111,15 +109,15 @@ export function Home() {
       </Link>
 
       {pick && (
-        <section class="panel discover" aria-label={t.home.discover}>
+        <section class="discover" aria-label={t.home.discover}>
           <div class="discover-head">
             <h2 class="panel-title">{t.home.discover}</h2>
             <button class="link-btn" onClick={() => setStep(step + 1)}>
               <Icon name="shuffle" size={16} /> {t.home.another}
             </button>
           </div>
-          <Link href={pick.href} class="discover-link">
-            <Thumb folder={pick.folder} id={pick.id} size={104} />
+          <Link href={pick.href} class="discover-link" key={pick.id}>
+            {pickArt ? <img class="thumb discover-art" src={pickArt} alt="" loading="lazy" decoding="async" /> : <Thumb folder={pick.folder} id={pick.id} size={104} />}
             <span class="discover-text">
               <span class="discover-kind mono">{kindLabel(pick.folder)}</span>
               <span class="discover-title">{pick.title}</span>

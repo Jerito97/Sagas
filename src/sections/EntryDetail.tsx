@@ -5,7 +5,7 @@ import { Icon } from '../components/Icon';
 import { EntryGlyph } from '../components/EntryGlyph';
 import { FavButton } from '../components/FavButton';
 import { LinkRows, type RowItem } from '../components/LinkRows';
-import { FullArt } from '../components/FullArt';
+import { Backdrop, FullArt } from '../components/FullArt';
 import { fullArtFor } from '../core/art';
 import { SpoilerToggle } from '../components/SpoilerToggle';
 import { backlinks, resolveRef, shown, type EncyclopediaKind } from '../core/entities';
@@ -34,6 +34,7 @@ export function EntryDetail({ kind, id }: { kind: EncyclopediaKind; id: string }
   if (!shown(e, spoilers)) {
     return (
       <main class="page detail">
+      <Backdrop folder={kind} id={e.id} />
         <Header title={enc.singular[kind]} back={back} />
         <Panel>
           <p class="dim">{enc.spoilerEntry}</p>

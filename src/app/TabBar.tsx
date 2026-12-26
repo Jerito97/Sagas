@@ -12,13 +12,15 @@ export function TabBar({ sagaId }: { sagaId: string }) {
     { href: `${base}/timeline`, icon: 'clock', label: t.tabs.timeline, match: (p: string) => p.startsWith(`${base}/timeline`) },
     { href: `${base}/search`, icon: 'search', label: t.tabs.search, match: (p: string) => p.startsWith(`${base}/search`) },
   ];
+  const current = tabs.findIndex((tab) => tab.match(loc));
   return (
     <nav class="tabbar" aria-label={t.labels.sections}>
-      {tabs.map((tab) => {
-        const active = tab.match(loc);
+      <span class={`tab-pill ${current < 0 ? 'is-off' : ''}`} style={{ transform: `translateX(${Math.max(current, 0) * 100}%)` }} />
+      {tabs.map((tab, i) => {
+        const active = i === current;
         return (
           <Link href={tab.href} class={`tab ${active ? 'is-active' : ''}`} aria-current={active ? 'page' : undefined}>
-            <Icon name={tab.icon} size={24} />
+            <Icon name={tab.icon} size={22} />
             <span>{tab.label}</span>
           </Link>
         );
