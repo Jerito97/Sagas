@@ -1,6 +1,6 @@
 # Prompts que faltan — Harry Potter
 
-Faltan **234** imágenes (ya hay 0). Este archivo se regenera con `npm run prompts:faltantes`; el completo es `docs/prompts-imagenes-hp.md`.
+Faltan **230** imágenes (ya hay 4). Este archivo se regenera con `npm run prompts:faltantes`; el completo es `docs/prompts-imagenes-hp.md`.
 
 Copiá cada prompt tal cual en el generador. Guardá cada imagen con el **nombre de archivo** que figura arriba del prompt y mandámelas en tandas (o subilas a la carpeta indicada). La marca de agua no importa: la recorto yo.
 
@@ -13,7 +13,7 @@ Copiá cada prompt tal cual en el generador. Guardá cada imagen con el **nombre
 
 | Sección | Faltan | Ya hay |
 |---|---|---|
-| Personajes | 78 | 0 |
+| Personajes | 74 | 4 |
 | Lugares | 28 | 0 |
 | Obras | 44 | 0 |
 | Casas y grupos | 18 | 0 |
@@ -21,26 +21,6 @@ Copiá cada prompt tal cual en el generador. Guardá cada imagen con el **nombre
 | Hechizos, objetos y criaturas | 57 | 0 |
 
 ## Personajes → `data/harry-potter/art/characters/`
-
-### Aberforth Dumbledore — `aberforth-dumbledore.webp`
-```
-Square 1:1 image. Head-and-shoulders portrait of Aberforth Dumbledore, a tall thin old man with long gray stringy hair and beard, dirty glasses, bright blue eyes, barman apron. The face is perfectly centered horizontally and vertically, looking at the viewer or slightly to the side, and the head fills about half of the image height. Simple, softly blurred background in muted tones with no busy details. Nothing important near the edges or corners (the image will be cropped into a hexagon). Ink and watercolor illustration on warm parchment, in the spirit of a classic illustrated fantasy novel, soft painted edges, muted palette of ink blue, burgundy and candlelight gold. Stylized character design, not a photo and not a portrait of any real actor. No text, no lettering, no logo, no watermark, no border.
-```
-
-### Alastor "Mad-Eye" Moody — `alastor-moody.webp`
-```
-Square 1:1 image. Head-and-shoulders portrait of Alastor "Mad-Eye" Moody, a grizzled heavily scarred man with gray mane, one normal dark eye and one large electric-blue magical eye on a strap, leather coat. The face is perfectly centered horizontally and vertically, looking at the viewer or slightly to the side, and the head fills about half of the image height. Simple, softly blurred background in muted tones with no busy details. Nothing important near the edges or corners (the image will be cropped into a hexagon). Ink and watercolor illustration on warm parchment, in the spirit of a classic illustrated fantasy novel, soft painted edges, muted palette of ink blue, burgundy and candlelight gold. Stylized character design, not a photo and not a portrait of any real actor. No text, no lettering, no logo, no watermark, no border.
-```
-
-### Albus Dumbledore — `albus-dumbledore.webp`
-```
-Square 1:1 image. Head-and-shoulders portrait of Albus Dumbledore, a very old wizard with long silver beard and hair, half-moon spectacles, twinkling blue eyes, purple robes and a tasselled hat. The face is perfectly centered horizontally and vertically, looking at the viewer or slightly to the side, and the head fills about half of the image height. Simple, softly blurred background in muted tones with no busy details. Nothing important near the edges or corners (the image will be cropped into a hexagon). Ink and watercolor illustration on warm parchment, in the spirit of a classic illustrated fantasy novel, soft painted edges, muted palette of ink blue, burgundy and candlelight gold. Stylized character design, not a photo and not a portrait of any real actor. No text, no lettering, no logo, no watermark, no border.
-```
-
-### Albus Severus Potter — `albus-severus-potter.webp`
-```
-Square 1:1 image. Head-and-shoulders portrait of Albus Severus Potter, a teenage boy with messy black hair, green eyes, moody expression, school robe with a green and silver tie. The face is perfectly centered horizontally and vertically, looking at the viewer or slightly to the side, and the head fills about half of the image height. Simple, softly blurred background in muted tones with no busy details. Nothing important near the edges or corners (the image will be cropped into a hexagon). Ink and watercolor illustration on warm parchment, in the spirit of a classic illustrated fantasy novel, soft painted edges, muted palette of ink blue, burgundy and candlelight gold. Stylized character design, not a photo and not a portrait of any real actor. No text, no lettering, no logo, no watermark, no border.
-```
 
 ### Andromeda Tonks — `andromeda-tonks.webp`
 ```
